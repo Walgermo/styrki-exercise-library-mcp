@@ -46,16 +46,19 @@ claude mcp add --transport http --scope user styrki-exercises https://styrki.com
 
 ## Run it locally
 
-The local server reads the data file in this package. It makes no network requests.
+The local server reads the data file in this repository. It makes no network requests.
 
 ```bash
-claude mcp add --scope user styrki-exercises -- npx -y styrki-exercise-library-mcp
+git clone https://github.com/Walgermo/styrki-exercise-library-mcp.git
+cd styrki-exercise-library-mcp
+npm install && npm run build
+claude mcp add --scope user styrki-exercises -- node "$PWD/dist/index.js"
 ```
 
 For Claude Desktop, Cursor and other apps with a settings file:
 
 ```json
-{ "mcpServers": { "styrki-exercises": { "command": "npx", "args": ["-y", "styrki-exercise-library-mcp"] } } }
+{ "mcpServers": { "styrki-exercises": { "command": "node", "args": ["/full/path/to/styrki-exercise-library-mcp/dist/index.js"] } } }
 ```
 
 ## Three things to ask
