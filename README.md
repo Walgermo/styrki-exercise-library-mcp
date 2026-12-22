@@ -8,7 +8,7 @@ Free and read-only, with no account and no key. You can use it in two ways:
 | | Exercises | Needs |
 |---|---|---|
 | [Hosted](#use-the-hosted-server) | The whole Styrki library | One address |
-| [Local](#run-it-locally) | 169 exercises, works offline | Node.js 22 or newer |
+| [Local](#run-it-locally) | 754 exercises, works offline | Node.js 22 or newer |
 
 You can also skip MCP and [use the JSON file](#use-the-data-without-mcp).
 
@@ -63,16 +63,15 @@ For Claude Desktop, Cursor and other apps with a settings file:
 
 ## Three things to ask
 
-These are answers from the local server. The hosted one knows more exercises, so its lists are longer.
+These are answers from the local server. The hosted one may list them in a different order.
 
 **"The bench is taken. What can I do with dumbbells?"** uses `find_similar_exercises`:
-[Dumbbell Incline Press](https://styrki.com/exercise-library/incline-dumbbell-press?utm_source=github), [Decline Dumbbell Fly](https://styrki.com/exercise-library/decline-dumbbell-fly?utm_source=github),
-[Dumbbell Flyes](https://styrki.com/exercise-library/dumbbell-flyes?utm_source=github) and [Single-Arm Flat Dumbbell Fly](https://styrki.com/exercise-library/single-arm-flat-dumbbell-fly?utm_source=github).
+[Dumbbell Incline Press](https://styrki.com/exercise-library/incline-dumbbell-press?utm_source=github), [Dumbbell Chest Press](https://styrki.com/exercise-library/dumbbell-chest-press?utm_source=github), [Dumbbell Decline Chest Press](https://styrki.com/exercise-library/dumbbell-decline-chest-press?utm_source=github)
+and [Dumbbell Floor Press](https://styrki.com/exercise-library/dumbbell-floor-press?utm_source=github).
 
 **"Which glute exercises can I do at home with a band?"** uses `search_exercises`:
-[Banded Monster Walk](https://styrki.com/exercise-library/banded-monster-walk?utm_source=github), [Resistance Band Good Morning](https://styrki.com/exercise-library/resistance-band-good-morning?utm_source=github),
-[Resistance Band Squat](https://styrki.com/exercise-library/resistance-band-squat?utm_source=github) and
-[Standing Resistance Band Hip Extension](https://styrki.com/exercise-library/standing-resistance-band-hip-extension?utm_source=github).
+The first four are [Banded Monster Walk](https://styrki.com/exercise-library/banded-monster-walk?utm_source=github), [Banded Side Kick](https://styrki.com/exercise-library/banded-side-kick?utm_source=github), [Glute Bridge With Band Around Knees](https://styrki.com/exercise-library/glute-bridge-with-band-around-knees?utm_source=github)
+and [Hip Abduction Against Band](https://styrki.com/exercise-library/hip-abduction-against-band?utm_source=github).
 
 **"How do I do a barbell glute bridge?"** uses `get_exercise`:
 
@@ -122,7 +121,7 @@ both.
 
 - This is general information, not medical advice. Ask a doctor or physiotherapist about pain and injuries.
 - The data is in English only.
-- The file has 169 exercises. The hosted library has several hundred more that are not part of the open data.
+- The file has 754 exercises and is a snapshot. The hosted library is updated more often.
 - Many of the texts were written with AI tools. Mistakes are possible, so please report them.
 - Images and videos are on styrki.com and are not part of this repository.
 
