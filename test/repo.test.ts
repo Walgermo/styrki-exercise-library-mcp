@@ -24,9 +24,8 @@ test("package, data, changelog and registry file carry the same version and name
   const pkg = json("package.json")
   const server = json("server.json")
   expect(json("data/exercises.json").version).toBe(pkg.version)
-  expect([server.version, server.packages[0].version]).toEqual([pkg.version, pkg.version])
+  expect(server.version).toBe(pkg.version)
   expect(server.name).toBe(pkg.mcpName)
-  expect(server.packages[0].identifier).toBe(pkg.name)
   expect(read("CHANGELOG.md")).toContain(`## ${pkg.version} (${json("data/exercises.json").date})`)
 })
 

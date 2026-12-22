@@ -1,16 +1,18 @@
 # Styrki Exercise Library MCP
 
-Lets your AI assistant look up exercises: which muscles they train, what equipment they need, how to do them and what to
-do instead.
+[![The open exercise library by Styrki. 754 exercises for your AI assistant or your own app. Free and open source.](assets/poster.jpg)](https://styrki.com/mcp?utm_source=github)
 
-Free and read-only, with no account and no key. You can use it in two ways:
+**754 exercises your AI assistant can look up:** which muscles they train, what equipment they need, how to do them and
+what to do instead. Free, with no account and no key.
+
+**[Add it to your assistant](#use-the-hosted-server)** · [Run it locally](#run-it-locally) · [Use the JSON](#use-the-data-without-mcp) · [Browse the library](https://styrki.com/exercise-library?utm_source=github)
+
+![You ask: The bench is taken. What can I do with dumbbells? The answer: Dumbbell Incline Press, Dumbbell Chest Press, Dumbbell Decline Chest Press and Dumbbell Floor Press, each with the muscles it trains.](assets/example.png)
 
 | | Exercises | Needs |
 |---|---|---|
 | [Hosted](#use-the-hosted-server) | The whole Styrki library | One address |
 | [Local](#run-it-locally) | 754 exercises, works offline | Node.js 22 or newer |
-
-You can also skip MCP and [use the JSON file](#use-the-data-without-mcp).
 
 ## Use the hosted server
 
@@ -138,7 +140,7 @@ with this line and link:
 <a href="https://styrki.com/exercise-library">Exercise data by Styrki (styrki.com), CC BY 4.0</a>
 ```
 
-The Styrki name and logo are not licensed.
+The Styrki name and logo, and the pictures in `assets/`, are not licensed.
 
 ## Made by Styrki
 
