@@ -1,0 +1,40 @@
+{
+  "name": "styrki-exercise-library-mcp",
+  "version": "1.0.0",
+  "description": "Exercise library for AI assistants: muscles, equipment, instructions and substitutes. MCP server and open JSON data.",
+  "mcpName": "com.styrki/exercises",
+  "type": "module",
+  "license": "MIT",
+  "author": "Styrki (https://styrki.com)",
+  "homepage": "https://styrki.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Walgermo/styrki-exercise-library-mcp.git"
+  },
+  "bugs": "https://github.com/Walgermo/styrki-exercise-library-mcp/issues",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "exercises", "exercise-database", "fitness", "workout", "strength-training", "open-data"],
+  "bin": { "styrki-exercise-library-mcp": "dist/index.js" },
+  "exports": {
+    "./data": "./data/exercises.json",
+    "./schema": "./data/exercises.schema.json"
+  },
+  "files": ["dist", "data", "LICENSE-DATA", "CHANGELOG.md"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^22.0.0",
+    "ajv": "^8.17.0",
+    "typescript": "^7.1.0",
+    "vitest": "^5.1.0"
+  }
+}

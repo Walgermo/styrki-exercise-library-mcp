@@ -1,0 +1,29 @@
+name: Wrong exercise data
+description: A muscle, instruction or other detail is wrong.
+labels: [data]
+body:
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise
+      description: The name, or the link to its page on styrki.com.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say?
+      description: Write it in your own words. Do not paste text from other sites.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to a study or textbook, if you have one.

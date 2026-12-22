@@ -1,0 +1,3710 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-22",
+  "language": "en",
+  "license": "CC-BY-4.0",
+  "attribution": "Exercise data by Styrki (styrki.com), CC BY 4.0",
+  "exercises": [
+    {
+      "slug": "ab-wheel-rollout",
+      "name": "Ab Wheel Rollout",
+      "description": "The Ab Wheel Rollout is a bodyweight strength exercise performed with an ab wheel device, where you kneel and roll the wheel forward from your knees, extending your body into a straight plank position before rolling back, challenging core stability and control. Its primary purpose is to build anti-extension strength in the abs, enhancing overall core power and posture. It mainly targets the rectus abdominis, transverse abdominis, obliques, and supporting muscles like the shoulders and glutes, benefiting athletes, fitness enthusiasts, and anyone seeking advanced abdominal development.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Kneel on the floor with knees hip-width apart and place the ab wheel directly in front of you.  \n2. Grip the handles of the ab wheel firmly with both hands, arms straight and shoulder-width apart.  \n3. Engage your core by bracing your abs as if preparing for a punch, maintaining a neutral spine.  \n4. Inhale, then slowly roll the wheel forward by extending your hips and shoulders, keeping your body in a straight line from knees to head.  \n5. Continue rolling until your torso is just above parallel to the floor or as far as you can control without arching your back—exhale steadily through the extension.  \n6. Pause briefly at the extended position, then inhale as you reverse the motion by pulling with your core and hips.  \n7. Roll the wheel back to the starting position, keeping tension in your abs—exhale as you return.  \n\nKey form tips: Maintain a straight line from knees to shoulders throughout; avoid letting hips sag or back arch. Start with partial range if full rollout is too challenging. Common mistakes: Rolling too far too soon (lose control), forgetting to brace core (strains lower back), or rushing the return (reduces effectiveness).",
+      "form_tips": [
+        "Maintain a straight line from knees to shoulders throughout",
+        "Avoid letting hips sag or back arch",
+        "Start with partial range if full rollout is too challenging"
+      ],
+      "common_mistakes": [
+        "Rolling too far too soon (lose control)",
+        "Forgetting to brace core (strains lower back)",
+        "Rushing the return (reduces effectiveness)"
+      ],
+      "url": "https://styrki.com/exercise-library/ab-wheel-rollout",
+      "video_page_url": "https://styrki.com/exercise-library/ab-wheel-rollout/video"
+    },
+    {
+      "slug": "alternating-heel-touch",
+      "name": "Alternating Heel Touch",
+      "description": "Lie with knees bent and feet flat.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Hip flexor"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Lie with knees bent and feet flat. Lift your shoulders slightly and reach one hand toward the same-side heel. Return to the middle before changing sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/alternating-heel-touch",
+      "video_page_url": null
+    },
+    {
+      "slug": "archer-pull-up",
+      "name": "Archer Pull-Up",
+      "description": "Take a wide grip on the bar.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "pull",
+      "is_unilateral": true,
+      "instructions": "Take a wide grip on the bar. Pull your chest toward one hand while your other arm extends to the side. Lower under control and alternate sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/archer-pull-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "backward-overhead-medicine-ball-throw",
+      "name": "Backward Overhead Medicine Ball Throw",
+      "description": "Stand with a soft medicine ball between your feet and your back toward a clear throwing area.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": "Medicine Ball",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Stand with a soft medicine ball between your feet and your back toward a clear throwing area. Dip at the hips and knees, then drive up to send the ball overhead and behind you. Reset between throws.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/backward-overhead-medicine-ball-throw",
+      "video_page_url": null
+    },
+    {
+      "slug": "band-assisted-pull-up",
+      "name": "Band-Assisted Pull-Up",
+      "description": "Loop a long resistance band securely over a pull-up bar.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Loop a long resistance band securely over a pull-up bar. Place a foot or knee in the loop, then pull toward the bar and lower under control. Log reps and record the band used in the set note.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/band-assisted-pull-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "banded-monster-walk",
+      "name": "Banded Monster Walk",
+      "description": "Place a loop above the knees or at the ankles.",
+      "primary_muscles": [
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Quads",
+        "Abs"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "accessory",
+      "is_unilateral": true,
+      "instructions": "Place a loop above the knees or at the ankles. Keep light tension and take diagonal forward steps with soft knees. Count steps per side.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/banded-monster-walk",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-ab-rollout",
+      "name": "Barbell Ab Rollout",
+      "description": "Place equal round plates on the bar and kneel behind it.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Place equal round plates on the bar and kneel behind it. Brace your trunk, roll forward as far as you can keep your lower back steady, then pull the bar back under your shoulders.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-ab-rollout",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "description": "The bench press is a foundational strength exercise performed by lying on a bench and pressing a barbell from chest level, primarily targeting the chest and triceps while secondarily engaging shoulders, lats, serratus, rear delts, upper trapezius, and abs for stability. It builds upper-body pressing power, enhances muscle mass, and improves overall strength for athletic performance and hypertrophy. Ideal for beginners to advanced lifters using just a barbell and bench, it excels in progressive overload for compound strength gains.",
+      "primary_muscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Back",
+        "Abs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Lie flat on a bench with your feet planted firmly on the floor for stability, about shoulder-width apart. Position your eyes directly under the barbell rack, grip the bar slightly wider than shoulder-width with palms facing forward and wrists straight. Engage your core by bracing your abs, retract your shoulder blades together and down to create a stable base, and slightly arch your lower back while keeping your butt and upper back in contact with the bench. Unrack the bar by straightening your arms and holding it over your mid-chest with elbows locked but not hyperextended.\n\nLower the bar in a controlled manner toward your mid-chest, keeping elbows at about a 45-degree angle from your torso and flaring them slightly outward—inhale deeply as you descend. Pause briefly when the bar touches your chest without bouncing. Press the bar explosively back to the starting position by driving through your heels and squeezing your chest and triceps—exhale forcefully during the press. Lock out your elbows at the top without shrugging your shoulders.\n\nMaintain a tight grip, avoid flaring elbows too wide to protect shoulders, and never let the bar drift forward over your neck. Common mistakes include lifting your hips off the bench, bouncing the bar off your chest, or incomplete reps—focus on full range of motion for maximum chest activation and safety.",
+      "form_tips": [
+        "Focus on full range of motion for maximum chest activation and safety"
+      ],
+      "common_mistakes": [
+        "Lifting your hips off the bench",
+        "Bouncing the bar off your chest",
+        "Incomplete reps"
+      ],
+      "url": "https://styrki.com/exercise-library/barbell-bench-press",
+      "video_page_url": "https://styrki.com/exercise-library/barbell-bench-press/video"
+    },
+    {
+      "slug": "barbell-bent-over-row",
+      "name": "Barbell Bent Over Row",
+      "description": "The Bent Over Row is a strength training exercise performed by hinging at the hips to bend forward while pulling a barbell toward the torso, targeting the upper and mid-back muscles including the lats, rhomboids, and traps, along with rear delts and biceps. Its primary purpose is to build back thickness, improve posture, and enhance pulling power for compound movements. Ideal for intermediate lifters and athletes seeking balanced upper-body development, it requires a barbell and is best done with proper hip hinge to avoid lower back strain.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "To perform the bent over row with a barbell, stand with your feet shoulder-width apart and the barbell on the floor in front of you. Bend at your hips and knees to lower your torso until it's nearly parallel to the ground, keeping your back flat and spine neutral—imagine a straight line from your head to your tailbone. Grip the barbell with an overhand grip just outside shoulder-width, letting it hang directly below your shoulders with arms fully extended. Engage your core by bracing as if preparing for a punch, and let your head stay in line with your spine, gazing slightly forward.\n\nInhale deeply, then exhale as you pull the barbell up toward your lower ribcage by driving your elbows back and squeezing your shoulder blades together, keeping the bar close to your body without swinging your hips or torso. Pause briefly at the top for a strong back contraction. Inhale as you lower the barbell controllably back to full arm extension, maintaining that flat back position. Repeat for your desired reps, then stand up by driving through your heels.\n\nKey form cues include keeping your knees soft but stable, avoiding any rounding of the lower back, and ensuring the movement comes from your lats and mid-back rather than your arms alone. Common mistakes to avoid are jerking the weight with momentum, which strains the spine; letting your head jut forward or back, disrupting alignment; or hyperextending at the top, which can pinch shoulders. Focus on controlled tempo to build back strength safely.",
+      "form_tips": [
+        "Keeping your knees soft but stable",
+        "Avoiding any rounding of the lower back",
+        "Ensuring the movement comes from your lats and mid-back rather than your arms alone"
+      ],
+      "common_mistakes": [
+        "Jerking the weight with momentum, which strains the spine",
+        "Letting your head jut forward or back, disrupting alignment",
+        "Hyperextending at the top, which can pinch shoulders"
+      ],
+      "url": "https://styrki.com/exercise-library/barbell-bent-over-row",
+      "video_page_url": "https://styrki.com/exercise-library/barbell-bent-over-row/video"
+    },
+    {
+      "slug": "barbell-clean-and-press",
+      "name": "Barbell Clean and Press",
+      "description": "Clean the bar to your shoulders, settle your stance, then press from the front rack without a second knee dip.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads",
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Back",
+        "Triceps",
+        "Abs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Clean the bar to your shoulders, settle your stance, then press from the front rack without a second knee dip. Lower to the rack before resetting.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-clean-and-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-deadlift",
+      "name": "Barbell Deadlift",
+      "description": "The deadlift is a foundational strength exercise where you lift a barbell from the ground to a standing position by hinging at the hips and extending the knees and torso, primarily building posterior chain power and overall functional strength. It targets the back and glutes as main muscles, with secondary engagement of the abs, posterior thighs, trapezius, forearms, quads, lats, and adductors. Ideal for athletes, powerlifters, and anyone seeking to improve grip strength, posture, and explosive hip drive, it requires just a barbell and plates.",
+      "primary_muscles": [
+        "Back",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Posterior thighs",
+        "Forearms",
+        "Quads"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "To perform the deadlift safely and effectively, begin by standing with your feet hip-width apart under a loaded barbell on the floor, toes pointing slightly outward. Position the bar over the mid-foot, close to your shins. Bend at your hips and knees to grip the bar just outside your legs with a double overhand or mixed grip, palms facing you. Keep your spine neutral—chest up, shoulders back, and gaze forward—while engaging your core by bracing as if preparing for a punch. Your arms should hang straight, and weight should be balanced through your mid-foot.\n\nDrive the movement by exhaling forcefully as you push through your heels to extend your knees and hips simultaneously, thrusting the bar straight up along your legs. Keep the bar scraping your shins and thighs, maintaining a flat back with lats engaged and shoulders pulled back. At the top, fully extend your hips without hyperextending your lower back, squeezing your glutes. Inhale deeply as you lower the bar controllably back to the floor, hinging at the hips first while keeping knees soft and the bar close to your body.\n\nKey form cues include maintaining a neutral spine throughout, driving with your hips and legs rather than pulling with your arms, and avoiding rounding your back. Common mistakes to avoid are starting with the bar too far from your body, which strains the lower back; squatting too deeply instead of hinging; and shrugging your shoulders at the top, which misses glute activation. Use moderate weight to master form before progressing.",
+      "form_tips": [
+        "Maintaining a neutral spine throughout",
+        "Driving with your hips and legs rather than pulling with your arms",
+        "Avoiding rounding your back"
+      ],
+      "common_mistakes": [
+        "Starting with the bar too far from your body, which strains the lower back",
+        "Squatting too deeply instead of hinging",
+        "Shrugging your shoulders at the top, which misses glute activation"
+      ],
+      "url": "https://styrki.com/exercise-library/barbell-deadlift",
+      "video_page_url": "https://styrki.com/exercise-library/barbell-deadlift/video"
+    },
+    {
+      "slug": "barbell-drag-curl",
+      "name": "Barbell Drag Curl",
+      "description": "Hold the bar with an underhand grip.",
+      "primary_muscles": [
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Hold the bar with an underhand grip. Draw your elbows slightly behind you while sliding the bar up along the torso. Lower gently without leaning back.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-drag-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-finger-curl",
+      "name": "Barbell Finger Curl",
+      "description": "Hold a light bar in front of you with palms forward and wrists still.",
+      "primary_muscles": [
+        "Forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Barbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Hold a light bar in front of you with palms forward and wrists still. Open the fingers just enough to let the bar roll toward their tips, then close your grip to lift it back into the palms.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-finger-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-glute-bridge",
+      "name": "Barbell Glute Bridge",
+      "description": "Lie with your upper back on the floor and a padded bar across your hips.",
+      "primary_muscles": [
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Quads",
+        "Abs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Lie with your upper back on the floor and a padded bar across your hips. Drive through your feet to extend your hips. Lower until your hips return to the floor.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-glute-bridge",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-hip-thrust",
+      "name": "Barbell Hip Thrust",
+      "description": "A loaded hip extension with the upper back supported on a stable bench and a barbell across the hips.",
+      "primary_muscles": [
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Quads",
+        "Posterior thighs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Brace a sturdy bench so it cannot slide. With your upper back on the bench, set a padded bar across your hip crease and plant both feet. Drive through your feet and finish with hips extended and ribs down. Lower the bar under control.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-hip-thrust",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-lateral-lunge",
+      "name": "Barbell Lateral Lunge",
+      "description": "Unrack a light bar onto your upper back.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Lower legs",
+        "Back"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Unrack a light bar onto your upper back. Start with a wide stance and sit back toward one side as that knee bends. Drive back to the center before switching sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-lateral-lunge",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-overhead-press",
+      "name": "Barbell Overhead Press",
+      "description": "The Barbell Overhead Press is a foundational strength exercise where you press a loaded barbell from shoulder height straight overhead while standing, building upper body power and shoulder stability. It primarily targets the deltoids with secondary emphasis on triceps and upper chest. Ideal for athletes, bodybuilders, and general strength trainees seeking to enhance pressing strength, it requires just a barbell and rack.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Triceps"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "1. Stand with feet shoulder-width apart, grip the barbell slightly wider than shoulder-width using an overhand grip, and unrack it from the rack to rest it on your upper chest and front deltoids (collarbone level).\n\n2. Engage your core, squeeze your glutes, and maintain a tall posture with chest up and shoulders back.\n\n3. Take a deep breath into your diaphragm to brace your core.\n\n4. Press the barbell straight overhead by extending your arms fully, exhaling as you press through your heels.\n\n5. Lock out your elbows at the top without shrugging your shoulders or arching your lower back excessively.\n\n6. Inhale as you lower the barbell controlled back to the starting position on your upper chest.\n\n7. Repeat for desired reps, re-bracing with each rep.\n\nKey form tips: Keep your head neutral (look straight ahead), avoid excessive back arching—drive with legs if needed for stability; common mistakes include flaring elbows too wide or using momentum from the hips.",
+      "form_tips": [
+        "Keep your head neutral (look straight ahead), avoid excessive back arching—drive with legs if needed for stability"
+      ],
+      "common_mistakes": [
+        "Flaring elbows too wide or using momentum from the hips"
+      ],
+      "url": "https://styrki.com/exercise-library/barbell-overhead-press",
+      "video_page_url": "https://styrki.com/exercise-library/barbell-overhead-press/video"
+    },
+    {
+      "slug": "barbell-romanian-deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "description": "The Barbell Romanian Deadlift is a hip-hinge strength exercise that emphasizes controlled lowering of a barbell from standing to mid-shin level while maintaining a flat back, targeting the posterior chain for power and stability. It primarily works the hamstrings, glutes, and lower back, with secondary engagement of the core and upper back. Ideal for athletes, powerlifters, and those building posterior strength, it requires just a barbell and plates to enhance hip mobility and deadlift performance.",
+      "primary_muscles": [
+        "Posterior thighs",
+        "Glutes",
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "1. Stand with feet hip-width apart, barbell over mid-foot, grip bar just outside legs with hands shoulder-width.\n\n2. Bend knees slightly, unlock hips, keep shins vertical, chest up, shoulders back, core braced.\n\n3. Inhale deeply, then hinge at hips to lower bar by pushing hips back while keeping bar close to legs.\n\n4. Lower bar to mid-shin level (or just below knees) with flat back, feeling stretch in hamstrings.\n\n5. Exhale as you drive hips forward to stand tall, squeezing glutes at top without hyperextending lower back.\n\n6. Repeat for reps, then lower bar to floor with control.\n\nKey form tips: Maintain neutral spine—no rounding or arching; bar path stays over mid-foot; avoid squatting or bending knees excessively; if lower back rounds, reduce range of motion.",
+      "form_tips": [
+        "Maintain neutral spine—no rounding or arching",
+        "Bar path stays over mid-foot",
+        "Avoid squatting or bending knees excessively",
+        "If lower back rounds, reduce range of motion"
+      ],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-romanian-deadlift",
+      "video_page_url": "https://styrki.com/exercise-library/barbell-romanian-deadlift/video"
+    },
+    {
+      "slug": "barbell-skull-crushers",
+      "name": "Barbell Skull Crushers",
+      "description": "Barbell skull crushers are a strength exercise performed lying on a bench, where you lower a barbell from above your forehead toward your skull before extending your arms to press it back up. The primary purpose is to isolate and build the triceps brachii for greater arm size and pressing strength. Main muscles worked include the triceps, with equipment requiring just a barbell; it's ideal for intermediate lifters aiming to enhance upper-body pushing power.",
+      "primary_muscles": [
+        "Triceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Barbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Lie flat on a bench with your feet flat on the floor for stability.  \n2. Position a barbell over your chest with arms fully extended, hands shoulder-width apart in a close grip.  \n3. Engage your core and keep your elbows tucked close to your head, pointing upward.  \n4. Inhale as you slowly lower the barbell by bending only your elbows, bringing it toward your forehead.  \n5. Exhale as you extend your elbows to press the barbell back to the starting position.  \n6. Repeat for desired reps, maintaining control throughout.  \n\nKey form tips: Keep elbows stationary—avoid flaring them out. Use a spotter for heavier weights. Lower the bar slowly to prevent elbow strain. Keep shoulders pinned to the bench. Common mistake: Arching the back.",
+      "form_tips": [
+        "Keep elbows stationary—avoid flaring them out",
+        "Use a spotter for heavier weights",
+        "Lower the bar slowly to prevent elbow strain",
+        "Keep shoulders pinned to the bench"
+      ],
+      "common_mistakes": [
+        "Arching the back"
+      ],
+      "url": "https://styrki.com/exercise-library/barbell-skull-crushers",
+      "video_page_url": "https://styrki.com/exercise-library/barbell-skull-crushers/video"
+    },
+    {
+      "slug": "barbell-squat",
+      "name": "Barbell Squat",
+      "description": "The barbell squat is a foundational strength exercise where a barbell is placed across the upper back and the lifter lowers their hips by bending the knees until thighs are parallel to the ground before driving back up. Its primary purpose is to build lower body power, enhance overall strength, and improve functional movement patterns. It mainly targets the quads, glutes, and back, with secondary engagement of calves, abs, adductors, upper trapezius, and lats, benefiting athletes, powerlifters, and anyone seeking balanced leg development using just a barbell.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Lower legs",
+        "Posterior thighs",
+        "Back"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "squat",
+      "is_unilateral": false,
+      "instructions": "1. Set up a barbell on a squat rack at upper chest height. Position yourself under the bar, feet shoulder-width apart with toes slightly turned out.\n\n2. Grip the bar just outside shoulder-width, duck under it, and place it across your upper back (traps), not your neck.\n\n3. Lift the bar off the rack by straightening your legs, take 1-2 steps back, and position feet hip-width apart.\n\n4. Engage your core, retract your shoulder blades, and keep your chest up with gaze forward. This is your starting position.\n\n5. Inhale deeply, then brace your core and squat down by pushing hips back and bending knees, lowering until thighs are at least parallel to the floor.\n\n6. Exhale as you drive through your mid-heels to stand up, fully extending hips and knees to return to starting position.\n\n7. Repeat for desired reps, maintaining control on each descent.\n\nKey form tips: Keep knees tracking over toes, back neutral (no rounding), and depth consistent. Common mistakes: knees caving in, partial depth, or leaning forward excessively.",
+      "form_tips": [
+        "Keep knees tracking over toes, back neutral (no rounding), and depth consistent"
+      ],
+      "common_mistakes": [
+        "Knees caving in",
+        "Partial depth",
+        "Leaning forward excessively"
+      ],
+      "url": "https://styrki.com/exercise-library/barbell-squat",
+      "video_page_url": "https://styrki.com/exercise-library/barbell-squat/video"
+    },
+    {
+      "slug": "barbell-step-up",
+      "name": "Barbell Step-Up",
+      "description": "Unrack the bar onto your upper back and face a stable low box.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Lower legs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Unrack the bar onto your upper back and face a stable low box. Plant one foot fully on the box and stand through that foot. Step down under control and switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-step-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "barbell-suitcase-deadlift",
+      "name": "Barbell Suitcase Deadlift",
+      "description": "Stand beside the center of a balanced barbell.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Back",
+        "Forearms"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": true,
+      "instructions": "Stand beside the center of a balanced barbell. Grip it with one hand and stand up without leaning or letting either end tilt. Set it down before switching sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/barbell-suitcase-deadlift",
+      "video_page_url": null
+    },
+    {
+      "slug": "bear-crawl-sled-drag",
+      "name": "Bear Crawl Sled Drag",
+      "description": "A loaded crawl that pulls a sled from a harness while both hands stay available for locomotion.",
+      "primary_muscles": [
+        "Quads",
+        "Shoulders",
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Glutes",
+        "Triceps",
+        "Lower legs"
+      ],
+      "equipment": "Strongman",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Connect a sled to a properly fitted harness and face away from it. Crawl forward on hands and feet with knees hovering and hips steady. Enter the sled load and the length or time of the effort.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/bear-crawl-sled-drag",
+      "video_page_url": null
+    },
+    {
+      "slug": "bear-plank-hold",
+      "name": "Bear Plank Hold",
+      "description": "Start on hands and knees with hands below shoulders.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Quads"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Start on hands and knees with hands below shoulders. Brace and hover both knees just off the ground without shifting your hips. Hold for the prescribed time.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/bear-plank-hold",
+      "video_page_url": null
+    },
+    {
+      "slug": "bent-arm-barbell-pullover",
+      "name": "Bent-Arm Barbell Pullover",
+      "description": "Lie on a flat bench with a light bar above your chest.",
+      "primary_muscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Lie on a flat bench with a light bar above your chest. Keeping the elbows bent at a steady angle, take the bar behind your head only as far as you can keep your ribs down. Return in the same arc.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/bent-arm-barbell-pullover",
+      "video_page_url": null
+    },
+    {
+      "slug": "bent-knee-wall-calf-stretch",
+      "name": "Bent-Knee Wall Calf Stretch",
+      "description": "Place both hands on a wall and step one foot back with its heel down.",
+      "primary_muscles": [
+        "Lower legs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": true,
+      "instructions": "Place both hands on a wall and step one foot back with its heel down. Bend the back knee to feel a gentle stretch lower in the calf. Hold and switch legs.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/bent-knee-wall-calf-stretch",
+      "video_page_url": null
+    },
+    {
+      "slug": "bodyweight-split-squat",
+      "name": "Bodyweight Split Squat",
+      "description": "Take a split stance with both feet on the floor.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Lower legs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Take a split stance with both feet on the floor. Bend both knees to lower vertically, then push through the front foot to stand. Complete the same number of reps on both legs.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/bodyweight-split-squat",
+      "video_page_url": null
+    },
+    {
+      "slug": "bodyweight-walking-lunge",
+      "name": "Bodyweight Walking Lunge",
+      "description": "Take a step forward and lower until both knees bend comfortably.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Lower legs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Take a step forward and lower until both knees bend comfortably. Push through the front foot and step into the next lunge. Count repetitions for each leg.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/bodyweight-walking-lunge",
+      "video_page_url": null
+    },
+    {
+      "slug": "bulgarian-split-squats",
+      "name": "Bulgarian Split Squats",
+      "description": "Bulgarian Split Squats are a unilateral bodyweight exercise where one foot is elevated behind you on a bench or step, and you lower into a deep lunge by bending the front knee, emphasizing a stretch at the bottom. The primary purpose is to build quad strength, improve single-leg stability, and correct muscle imbalances while enhancing hip mobility. Primarily targeting the quads with secondary work on glutes, hamstrings, and calves, it's ideal for athletes, runners, or anyone seeking lower-body power without equipment.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "1. Stand facing away from a sturdy bench or chair about 3 feet away, feet hip-width apart.\n2. Place the top of your right foot (laces down) on the bench behind you, keeping your left foot flat on the floor.\n3. Engage your core and shift weight to your left leg, lowering into a lunge until your left thigh is parallel to the ground.\n4. Inhale as you descend slowly, keeping your torso upright and front knee tracking over your toes.\n5. Exhale as you drive through your left heel to stand back up to the starting position.\n6. Perform 8-12 reps per leg, then switch sides by stepping your left foot back onto the bench.\n7. Keep your front knee aligned with your toes, avoid leaning forward, and maintain a neutral spine throughout.\n\nKey form tips: Control the descent for max quad stretch; don't let your front knee cave inward. Common mistakes: Rushing the movement or allowing the back knee to slam down.",
+      "form_tips": [
+        "Control the descent for max quad stretch",
+        "Don't let your front knee cave inward"
+      ],
+      "common_mistakes": [
+        "Rushing the movement or allowing the back knee to slam down"
+      ],
+      "url": "https://styrki.com/exercise-library/bulgarian-split-squats",
+      "video_page_url": "https://styrki.com/exercise-library/bulgarian-split-squats/video"
+    },
+    {
+      "slug": "burpees",
+      "name": "Burpees",
+      "description": "Burpees are a dynamic bodyweight exercise that combines a squat thrust, push-up, and explosive jump into one fluid movement, primarily building full-body strength, endurance, and cardiovascular fitness while targeting the abs, chest, shoulders, quads, and glutes. No equipment is needed beyond your body weight, making it ideal for home or travel workouts. Athletes, beginners seeking conditioning, and anyone aiming for metabolic boosts benefit most from its high-intensity, calorie-torching nature.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Chest",
+        "Glutes",
+        "Quads",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "To perform a burpee safely and effectively, begin in a standing position with your feet shoulder-width apart, arms relaxed at your sides, and core engaged by gently drawing your navel toward your spine. From here, squat down by pushing your hips back and bending your knees, placing your hands flat on the ground just in front of your feet, shoulder-width apart. With your weight shifted forward, kick both feet back simultaneously to land in a high plank position, ensuring your body forms a straight line from head to heels, shoulders over wrists, and abs braced to prevent your hips from sagging. Perform a push-up by bending your elbows to lower your chest toward the ground while keeping them at a 45-degree angle to your body, then press back up to the plank. Jump your feet forward to return to the squat position, then explosively drive through your heels to stand up tall, reaching your arms overhead. Clap your hands at the top if you have the mobility, then immediately squat back down to repeat. Exhale forcefully during the push-up and jump, inhaling as you transition back to the squat. Keep your gaze forward, avoid rounding your back at any point, and land softly on your feet to protect your joints. Common mistakes include arching the lower back in plank, rushing the push-up which compromises form, or not fully extending hips at the top—focus on control over speed for maximum ab engagement and injury prevention.",
+      "form_tips": [
+        "Focus on control over speed for maximum ab engagement and injury prevention"
+      ],
+      "common_mistakes": [
+        "Arching the lower back in plank",
+        "Rushing the push-up which compromises form",
+        "Not fully extending hips at the top"
+      ],
+      "url": "https://styrki.com/exercise-library/burpees",
+      "video_page_url": "https://styrki.com/exercise-library/burpees/video"
+    },
+    {
+      "slug": "cable-crossover",
+      "name": "Cable Crossover",
+      "description": "Cross cables from high to low position",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Set the cable pulleys to the highest position on the cable machine and attach D-handles to each side.  \n2. Select a moderate weight on both sides and stand in the center, facing away from the machine.  \n3. Grab the left handle with your right hand and the right handle with your left hand, crossing them in front of your body at shoulder height.  \n4. Step forward slightly with one foot for stability, knees soft, core braced, and shoulders back.  \n5. Inhale, then exhale as you pull the handles down and across your body in a smooth arc, squeezing your chest at the center (hands nearly touching).  \n6. Pause briefly at peak contraction, then inhale as you slowly return the handles to the starting position along the same arc.  \n7. Repeat for desired reps, then switch handle crossing for balanced development.  \n\nKey form tips: Keep a slight bend in elbows throughout; avoid locking out or using momentum—focus on chest squeeze. Common mistakes: shrugging shoulders or flaring elbows wide.",
+      "form_tips": [
+        "Keep a slight bend in elbows throughout",
+        "Avoid locking out or using momentum—focus on chest squeeze"
+      ],
+      "common_mistakes": [
+        "Shrugging shoulders or flaring elbows wide"
+      ],
+      "url": "https://styrki.com/exercise-library/cable-crossover",
+      "video_page_url": null
+    },
+    {
+      "slug": "cable-face-pulls",
+      "name": "Cable Face Pulls",
+      "description": "Cable Face Pulls are a strength exercise performed on a cable machine with a rope attachment, where you pull the rope toward your face at eye level while squeezing your shoulder blades together and externally rotating your shoulders. The primary purpose is to strengthen the rear deltoids, upper back, and rotator cuff muscles, improving shoulder stability, posture, and scapular retraction. This exercise benefits athletes, weightlifters, and anyone prone to shoulder imbalances or poor upper body posture by enhancing joint health and injury prevention.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Back"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "1. Attach a rope handle to the cable machine at upper chest height; select light to moderate weight.\n\n2. Stand facing the machine with feet shoulder-width apart, knees slightly bent.\n\n3. Grasp the rope with both hands, palms facing each other, and step back to create tension in the cable.\n\n4. Position your arms extended straight out, elbows slightly bent, and lean torso back slightly at a 20-30 degree angle.\n\n5. Pull the rope toward your face by driving elbows back and out to the sides, squeezing your rear delts and upper back; exhale during the pull.\n\n6. Continue until the rope reaches your face, thumbs pointing behind you and elbows at eye level.\n\n7. Slowly extend arms back to the starting position under control; inhale during the extension.\n\n8. Key form tips: Keep shoulders down away from ears; avoid using momentum or shrugging; maintain a neutral spine; focus on rear shoulder squeeze—common mistakes include flaring elbows too high or rounding the back.",
+      "form_tips": [
+        "Keep shoulders down away from ears",
+        "Avoid using momentum or shrugging",
+        "Maintain a neutral spine",
+        "Focus on rear shoulder squeeze"
+      ],
+      "common_mistakes": [
+        "Flaring elbows too high or rounding the back"
+      ],
+      "url": "https://styrki.com/exercise-library/cable-face-pulls",
+      "video_page_url": "https://styrki.com/exercise-library/cable-face-pulls/video"
+    },
+    {
+      "slug": "cable-preacher-curl",
+      "name": "Cable Preacher Curl",
+      "description": "Set a preacher bench facing a low pulley.",
+      "primary_muscles": [
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Set a preacher bench facing a low pulley. Support your upper arms on the pad and curl the handle toward your shoulders without lifting your arms from the pad.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/cable-preacher-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "cable-russian-twist",
+      "name": "Cable Russian Twist",
+      "description": "Sit sideways to a low cable with both hands on the handle.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Hip flexor"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "accessory",
+      "is_unilateral": true,
+      "instructions": "Sit sideways to a low cable with both hands on the handle. Keep your pelvis steady and rotate your ribcage away from the pulley. Control the return and switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/cable-russian-twist",
+      "video_page_url": null
+    },
+    {
+      "slug": "cable-shrug",
+      "name": "Cable Shrug",
+      "description": "Hold a low cable bar with arms straight.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Hold a low cable bar with arms straight. Raise your shoulders toward your ears without rolling them, pause briefly, then lower.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/cable-shrug",
+      "video_page_url": null
+    },
+    {
+      "slug": "cable-triceps-kickback",
+      "name": "Cable Triceps Kickback",
+      "description": "Face a low pulley and hinge forward slightly.",
+      "primary_muscles": [
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Face a low pulley and hinge forward slightly. Hold your upper arm steady beside the torso, extend the elbow to move the handle back, then bend the elbow slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/cable-triceps-kickback",
+      "video_page_url": null
+    },
+    {
+      "slug": "cable-wrist-curl",
+      "name": "Cable Wrist Curl",
+      "description": "Sit facing a low pulley with forearms supported and palms up.",
+      "primary_muscles": [
+        "Forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Sit facing a low pulley with forearms supported and palms up. Curl the wrists while keeping the forearms still, then lower the handle slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/cable-wrist-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "calf-raises-bodyweight",
+      "name": "Calf Raises (Bodyweight)",
+      "description": "Rise up on toes",
+      "primary_muscles": [
+        "Lower legs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Stand tall with feet hip-width apart, toes pointing forward, and arms relaxed at your sides or hands on hips for balance.  \n2. Engage your core and keep your chest up, shoulders back, and gaze forward.  \n3. Rise onto the balls of your feet by pressing through your toes, lifting your heels as high as possible.  \n4. Exhale as you reach the top, squeezing your calves at the peak for 1 second.  \n5. Slowly lower your heels back down until they are just below the starting level for a full stretch.  \n6. Inhale as you lower, maintaining control without letting heels slam down.  \n7. Repeat for desired reps, keeping movements smooth and continuous.  \n\nKey form tips: Keep knees soft (not locked), avoid bouncing or using momentum, and ensure weight stays on the balls of your feet—common mistakes include leaning forward or not fully stretching at the bottom.",
+      "form_tips": [
+        "Keep knees soft (not locked), avoid bouncing or using momentum, and ensure weight stays on the balls of your feet"
+      ],
+      "common_mistakes": [
+        "Leaning forward or not fully stretching at the bottom"
+      ],
+      "url": "https://styrki.com/exercise-library/calf-raises-bodyweight",
+      "video_page_url": null
+    },
+    {
+      "slug": "crunches",
+      "name": "Crunches",
+      "description": "Curl torso toward knees",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Lie on your back on a mat or soft surface with knees bent and feet flat on the floor, hip-width apart.\n2. Place your hands lightly behind your head or crossed over your chest to avoid pulling on your neck.\n3. Engage your core by drawing your belly button toward your spine.\n4. Exhale as you curl your shoulders and upper back off the floor, lifting your head toward your knees.\n5. Pause briefly at the top with your abs contracted, keeping your lower back pressed into the ground.\n6. Inhale as you slowly lower your upper back and shoulders back to the starting position.\n7. Repeat for desired reps, maintaining control throughout.\n\nKey form tips: Keep movement from the abs, not momentum; avoid pulling on your neck or arching your lower back. Common mistakes: Lifting feet off floor, straining neck, or rushing the eccentric phase.",
+      "form_tips": [
+        "Keep movement from the abs, not momentum",
+        "Avoid pulling on your neck or arching your lower back"
+      ],
+      "common_mistakes": [
+        "Lifting feet off floor",
+        "Straining neck",
+        "Rushing the eccentric phase"
+      ],
+      "url": "https://styrki.com/exercise-library/crunches",
+      "video_page_url": "https://styrki.com/exercise-library/crunches/video"
+    },
+    {
+      "slug": "decline-chest-press-machine",
+      "name": "Decline Chest Press Machine",
+      "description": "Adjust the seat so the handles line up with the lower chest.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": "Machine",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Adjust the seat so the handles line up with the lower chest. Press down and forward while keeping your back supported. Let the handles return slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/decline-chest-press-machine",
+      "video_page_url": null
+    },
+    {
+      "slug": "decline-dumbbell-fly",
+      "name": "Decline Dumbbell Fly",
+      "description": "Secure your feet on a decline bench.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Shoulders"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Secure your feet on a decline bench. Start with the dumbbells above your lower chest and open your arms in a wide arc. Return without changing the bend in your elbows. Log the weight of one dumbbell.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/decline-dumbbell-fly",
+      "video_page_url": null
+    },
+    {
+      "slug": "deficit-barbell-romanian-deadlift",
+      "name": "Deficit Barbell Romanian Deadlift",
+      "description": "A Romanian deadlift performed from a low platform to allow a longer controlled range.",
+      "primary_muscles": [
+        "Posterior thighs",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Back",
+        "Abs",
+        "Forearms"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Stand on a low stable platform with a bar in front of your thighs. Hinge with soft knees until your hamstrings limit the motion, then stand tall. Use the platform only for range you can control.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/deficit-barbell-romanian-deadlift",
+      "video_page_url": null
+    },
+    {
+      "slug": "diamond-push-ups",
+      "name": "Diamond Push-ups",
+      "description": "Push-up with hands together",
+      "primary_muscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Shoulders"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "1. Start in a high plank position with hands on the floor, directly under your shoulders, body in a straight line from head to heels, core engaged, and feet together.\n\n2. Rotate your hands inward so thumbs and index fingers touch, forming a diamond shape with your hands directly under your chest.\n\n3. Spread your fingers slightly for stability, elbows pointing back at about 45 degrees from your torso.\n\n4. Inhale as you slowly lower your body by bending your elbows, keeping them tucked close to your sides until your chest nearly touches your thumbs.\n\n5. Exhale as you press through your palms to extend your arms and return to the starting plank position.\n\n6. Pause briefly at the top, maintaining a straight body line.\n\nKey form tips: Keep your body rigid like a plank—avoid sagging hips or piking up. Squeeze your glutes and brace your core. If too challenging, drop to knees. Common mistakes: Flaring elbows out, letting hips drop, or rushing the descent.",
+      "form_tips": [
+        "Keep your body rigid like a plank—avoid sagging hips or piking up",
+        "Squeeze your glutes and brace your core",
+        "If too challenging, drop to knees"
+      ],
+      "common_mistakes": [
+        "Flaring elbows out",
+        "Letting hips drop",
+        "Rushing the descent"
+      ],
+      "url": "https://styrki.com/exercise-library/diamond-push-ups",
+      "video_page_url": null
+    },
+    {
+      "slug": "dual-low-pulley-cable-deadlift",
+      "name": "Dual Low-Pulley Cable Deadlift",
+      "description": "Set both pulleys low and stand between them.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Back",
+        "Abs",
+        "Forearms"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Set both pulleys low and stand between them. Grip the handles with hips and knees bent, then stand tall by extending both joints. Lower with control and record the stack setting per side.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dual-low-pulley-cable-deadlift",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-arnold-press",
+      "name": "Dumbbell Arnold Press",
+      "description": "The Arnold Press is a dynamic shoulder strength exercise that involves pressing dumbbells overhead while rotating the palms from facing the body to facing forward, mimicking a full range of motion pioneered by Arnold Schwarzenegger. It primarily targets the deltoids, with secondary emphasis on the triceps and upper trapezius, enhancing shoulder size, stability, and rotational power. Ideal for intermediate to advanced lifters seeking balanced deltoid development, it requires a pair of dumbbells and suits those building upper body strength.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Triceps"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Sit on a bench with back support, holding a dumbbell in each hand at shoulder height with your palms facing your body, elbows tucked slightly forward in a neutral grip as if at the bottom of a curl. Your feet should be flat on the floor, core braced, and back pressed firmly against the bench for stability. Exhale as you press the dumbbells upward in an arc, simultaneously rotating your wrists so your palms face forward at the top, fully extending your arms overhead without locking elbows. Keep your head neutral, gazing forward, and shoulders down away from your ears. Inhale as you reverse the motion, rotating your wrists back to the starting palm-facing position while controlling the descent to shoulder height. Maintain a slight bend in your knees and avoid arching your lower back. Key form cues include smooth rotation from the wrists only, not the elbows, and keeping the path of the dumbbells in a semi-circular arc rather than straight up. Common mistakes to avoid are flaring elbows outward, using momentum from your hips or back, shrugging shoulders toward ears, or incomplete rotation which reduces deltoid engagement. Perform 8-12 reps per set for strength gains, focusing on controlled tempo.",
+      "form_tips": [
+        "Smooth rotation from the wrists only, not the elbows",
+        "Keeping the path of the dumbbells in a semi-circular arc rather than straight up"
+      ],
+      "common_mistakes": [
+        "Flaring elbows outward",
+        "Using momentum from your hips or back",
+        "Shrugging shoulders toward ears",
+        "Incomplete rotation which reduces deltoid engagement"
+      ],
+      "url": "https://styrki.com/exercise-library/dumbbell-arnold-press",
+      "video_page_url": "https://styrki.com/exercise-library/dumbbell-arnold-press/video"
+    },
+    {
+      "slug": "dumbbell-b-stance-romanian-deadlift",
+      "name": "Dumbbell B-Stance Romanian Deadlift",
+      "description": "A staggered-stance hinge that loads the front leg while the back toes help you balance.",
+      "primary_muscles": [
+        "Posterior thighs",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Back",
+        "Forearms"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": true,
+      "instructions": "Hold the dumbbells at your sides. Place one foot slightly behind you on its toes. Push your hips back with soft knees until you feel the front hamstrings stretch. Stand through the front foot and switch sides after the set. Enter the combined weight of both dumbbells and the repetitions for one leg.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-b-stance-romanian-deadlift",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-bent-over-row",
+      "name": "Dumbbell Bent-Over Row",
+      "description": "A two-arm dumbbell row performed standing in a hip hinge. Log the weight of a single dumbbell.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Posterior thighs"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Hold a dumbbell in each hand and hinge at the hips with soft knees. Keep your torso steady and pull both elbows toward your hips. Lower the weights under control without standing up between reps.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-bent-over-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-clean",
+      "name": "Dumbbell Clean",
+      "description": "Start with the dumbbells near the floor at your sides.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Back",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Start with the dumbbells near the floor at your sides. Stand forcefully through the hips and knees, then catch the dumbbells at the shoulders with bent knees. Reset before the next rep. Log the weight of one dumbbell.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-clean",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-cuban-press",
+      "name": "Dumbbell Cuban Press",
+      "description": "Use light dumbbells and raise the elbows approximately to shoulder height.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Back",
+        "Triceps",
+        "Forearms"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Use light dumbbells and raise the elbows approximately to shoulder height. Rotate the forearms up under control, then press overhead. Reverse each part of the movement in order. Log the weight of one dumbbell.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-cuban-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-flyes",
+      "name": "Dumbbell Flyes",
+      "description": "Lie on bench, open arms wide, bring together",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Lie flat on a bench with your feet flat on the floor for stability. Hold a dumbbell in each hand with palms facing inward.\n\n2. Extend your arms straight up over your chest, elbows slightly bent, dumbbells directly above your shoulders.\n\n3. Engage your core and retract your shoulder blades to create a slight arch in your upper back.\n\n4. Inhale as you slowly lower the dumbbells out to the sides in a wide arc, keeping elbows softly bent, until you feel a stretch in your chest.\n\n5. Exhale as you squeeze your chest to bring the dumbbells back up in the same arc to the starting position, without locking elbows.\n\n6. Repeat for desired reps, maintaining control throughout.\n\nKey form tips: Keep a slight bend in elbows to protect shoulders; avoid lowering too far to prevent strain; focus on chest squeeze at top, not arm movement. Common mistakes: Flaring elbows straight, using momentum, or shrugging shoulders.",
+      "form_tips": [
+        "Keep a slight bend in elbows to protect shoulders",
+        "Avoid lowering too far to prevent strain",
+        "Focus on chest squeeze at top, not arm movement"
+      ],
+      "common_mistakes": [
+        "Flaring elbows straight",
+        "Using momentum",
+        "Shrugging shoulders"
+      ],
+      "url": "https://styrki.com/exercise-library/dumbbell-flyes",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-front-raises",
+      "name": "Dumbbell Front Raises",
+      "description": "Raise arms to front",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Stand tall with feet shoulder-width apart, holding a dumbbell in each hand with palms facing your thighs and arms fully extended.\n\n2. Engage your core and keep a slight bend in your knees for stability.\n\n3. Inhale as you raise both arms straight in front of you, leading with your elbows until the dumbbells reach shoulder height.\n\n4. Keep your wrists straight and neutral throughout the lift.\n\n5. Exhale as you slowly lower the dumbbells back to the starting position in a controlled manner.\n\n6. Repeat for the desired number of repetitions.\n\nKey form tips: Maintain a neutral spine—avoid arching your back or shrugging your shoulders. Use light weights to prevent swinging from the hips or momentum. Stop if you feel pain in your shoulders beyond normal muscle fatigue.",
+      "form_tips": [
+        "Maintain a neutral spine—avoid arching your back or shrugging your shoulders",
+        "Use light weights to prevent swinging from the hips or momentum",
+        "Stop if you feel pain in your shoulders beyond normal muscle fatigue"
+      ],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-front-raises",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-hammer-curl",
+      "name": "Dumbbell Hammer Curl",
+      "description": "The Dumbbell Hammer Curl is a strength exercise performed standing with dumbbells at your sides, palms facing inward, curling the weights toward your shoulders while keeping elbows tucked. Its primary purpose is to build biceps strength and size with a neutral grip that also engages the brachialis and forearms for improved arm thickness and grip power. Ideal for weightlifters and athletes seeking balanced upper arm development, it requires only a pair of dumbbells.",
+      "primary_muscles": [
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Stand tall with feet shoulder-width apart, holding a dumbbell in each hand using a neutral grip (palms facing inward toward your body).  \n2. Let your arms hang fully extended at your sides, elbows close to your torso, shoulders relaxed and pulled back.  \n3. Engage your core and keep your chest up, gaze forward.  \n4. Inhale, then exhale as you curl both dumbbells upward toward your shoulders, keeping elbows tucked and stationary—pivot only at the elbow.  \n5. Continue curling until your forearms are vertical and dumbbells are near shoulder height, thumbs pointing up throughout.  \n6. Pause briefly at the top, squeeze your biceps, then inhale as you slowly lower the dumbbells back to the starting position.  \n7. Repeat for desired reps, maintaining control on the descent.  \n\nKey form tips: Avoid swinging your body or using momentum—keep elbows pinned to your sides. Do not let dumbbells touch your body at the bottom. Common mistakes: Flaring elbows outward or curling too high past forearms vertical.",
+      "form_tips": [
+        "Avoid swinging your body or using momentum—keep elbows pinned to your sides",
+        "Do not let dumbbells touch your body at the bottom"
+      ],
+      "common_mistakes": [
+        "Flaring elbows outward or curling too high past forearms vertical"
+      ],
+      "url": "https://styrki.com/exercise-library/dumbbell-hammer-curl",
+      "video_page_url": "https://styrki.com/exercise-library/dumbbell-hammer-curl/video"
+    },
+    {
+      "slug": "dumbbell-lateral-raises",
+      "name": "Dumbbell Lateral Raises",
+      "description": "Lateral raises are a strength exercise performed by raising dumbbells out to the sides from a standing position with slightly bent elbows, targeting the medial deltoids of the shoulders to build width and improve shoulder stability. They primarily work the lateral deltoid heads, with secondary engagement of the trapezius and supraspinatus. Ideal for athletes, bodybuilders, or anyone seeking balanced shoulder development, this isolation movement requires only a pair of dumbbells and helps enhance upper body aesthetics and pressing strength.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Stand tall with your feet shoulder-width apart and a slight bend in your knees for stability, holding a dumbbell in each hand with your palms facing your body and arms hanging straight down at your sides. Engage your core by pulling your belly button toward your spine, keep your chest lifted and shoulders relaxed away from your ears, and gaze straight ahead to maintain a neutral neck position. Initiate the movement by exhaling as you slowly raise both arms out to the sides in a wide arc, leading with your elbows and keeping a slight bend in them like you're pouring water from jugs at the top—lift until your arms reach shoulder height with dumbbells in line with your ears, forming a T-shape with your torso. Pause briefly at the top to feel the contraction in your deltoids, then inhale as you lower the weights back down in a controlled manner to the starting position, resisting the pull of gravity. Throughout, keep your traps down to isolate the shoulders, avoid swinging or using momentum from your torso, and ensure your wrists stay neutral without letting the dumbbells roll forward. Common mistakes to avoid include shrugging your shoulders toward your ears, which recruits the traps instead of the delts, flaring your elbows too high or bending them excessively, and rushing the eccentric phase, which reduces effectiveness and risks shoulder strain—prioritize slow, deliberate reps for optimal strength gains in your lateral deltoids.",
+      "form_tips": [
+        "Prioritize slow, deliberate reps for optimal strength gains in your lateral deltoids"
+      ],
+      "common_mistakes": [
+        "Shrugging your shoulders toward your ears, which recruits the traps instead of the delts",
+        "Flaring your elbows too high or bending them excessively",
+        "Rushing the eccentric phase, which reduces effectiveness and risks shoulder strain"
+      ],
+      "url": "https://styrki.com/exercise-library/dumbbell-lateral-raises",
+      "video_page_url": "https://styrki.com/exercise-library/dumbbell-lateral-raises/video"
+    },
+    {
+      "slug": "dumbbell-seated-single-leg-calf-raise",
+      "name": "Dumbbell Seated Single-Leg Calf Raise",
+      "description": "A seated calf raise with a dumbbell resting on one thigh.",
+      "primary_muscles": [
+        "Lower legs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Sit on a stable bench with your working foot flat under your knee. Support a dumbbell just above that knee. Lift your heel while keeping the ball of your foot planted, pause, and lower slowly. Switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-seated-single-leg-calf-raise",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-split-squat",
+      "name": "Dumbbell Split Squat",
+      "description": "Take a split stance with both feet on the floor and dumbbells at your sides.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Lower legs"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Take a split stance with both feet on the floor and dumbbells at your sides. Lower the rear knee toward the floor, then stand through the front foot. Log combined load and reps for one leg.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-split-squat",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-step-up",
+      "name": "Dumbbell Step-Up",
+      "description": "A step-up onto a stable exercise box, holding a dumbbell in each hand. Enter the combined weight of both dumbbells and the repetitions for one leg.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Lower legs",
+        "Abs"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Hold the dumbbells at your sides and place one whole foot on a stable low box. Stand through the foot on the box with minimal push from the floor. Lower under control. Do the same number of repetitions on both legs.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-step-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "dumbbell-sumo-squat",
+      "name": "Dumbbell Sumo Squat",
+      "description": "Hold two dumbbells at your sides.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "squat",
+      "is_unilateral": false,
+      "instructions": "Hold two dumbbells at your sides. Take a wide stance with toes turned slightly out. Lower between your feet, then drive through both feet to stand. Log the weight of one dumbbell.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/dumbbell-sumo-squat",
+      "video_page_url": null
+    },
+    {
+      "slug": "farmer-s-walk",
+      "name": "Dumbbell Farmer's Walk",
+      "description": "The Farmer's Walk is a dynamic carrying exercise where you grip heavy dumbbells in each hand and walk a set distance or time while maintaining an upright posture and braced core. Its primary purpose is to build grip strength and forearm endurance alongside full-body conditioning and cardio benefits through sustained loaded movement. It primarily targets the forearms, with secondary engagement of the traps, core, glutes, and legs, making it ideal for athletes, strongman trainees, and anyone seeking functional carryover to real-world tasks.",
+      "primary_muscles": [
+        "Forearms"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Back",
+        "Glutes"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Select a pair of dumbbells heavy enough to challenge your grip and core for 20-40 meters; place them on the floor at your sides.\n\n2. Stand between the dumbbells with feet shoulder-width apart, knees slightly bent, and core braced.\n\n3. Bend at the hips and knees to grip the dumbbells with a neutral (palms facing in) overhand grip, hands close to your sides.\n\n4. Inhale deeply, then exhale as you drive through your heels to stand tall, lifting the dumbbells straight up while keeping them tight to your body.\n\n5. Engage your shoulders by pulling them back and down; maintain a neutral spine and gaze forward.\n\n6. Walk forward with short, controlled steps (heel-to-toe), keeping core tight and avoiding leaning or swaying; breathe steadily (inhale for 2 steps, exhale for 2 steps).\n\n7. Continue for the desired distance (20-40m), then carefully lower the dumbbells to the floor by reversing the lift (hinge at hips first).\n\nKey form tips: Keep shoulders packed (no shrugging); avoid excessive leaning—stay tall; grip hard to build forearms. Stop if grip fails. Common mistakes: rounding back, taking long strides, or letting dumbbells swing outward.",
+      "form_tips": [
+        "Keep shoulders packed (no shrugging)",
+        "Avoid excessive leaning—stay tall",
+        "Grip hard to build forearms",
+        "Stop if grip fails"
+      ],
+      "common_mistakes": [
+        "Rounding back",
+        "Taking long strides",
+        "Letting dumbbells swing outward"
+      ],
+      "url": "https://styrki.com/exercise-library/farmer-s-walk",
+      "video_page_url": "https://styrki.com/exercise-library/farmer-s-walk/video"
+    },
+    {
+      "slug": "flat-bench-cable-fly",
+      "name": "Flat Bench Cable Fly",
+      "description": "Center a flat bench between two low pulleys.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Shoulders"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Center a flat bench between two low pulleys. With a handle in each hand, bring your hands together above your chest in an arc, keeping the elbow angle nearly fixed.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/flat-bench-cable-fly",
+      "video_page_url": null
+    },
+    {
+      "slug": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "description": "Hang and raise legs",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Hip flexor"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Grip a pull-up bar with hands shoulder-width apart, palms facing away, and hang with arms fully extended and body relaxed.\n\n2. Engage your core by pulling your belly button toward your spine, keeping legs straight together and slightly flexed at the knees if needed.\n\n3. Inhale deeply, then exhale as you slowly raise your legs by flexing your hips, lifting until your thighs are parallel to the floor (or higher if possible).\n\n4. Continue exhaling through the top position, squeezing your abs and avoiding momentum—hold briefly if advanced.\n\n5. Inhale as you lower your legs in a controlled manner back to the starting position, keeping tension in your core.\n\n6. Repeat for desired reps, maintaining a steady rhythm without swinging.\n\nKey form tips: Keep your upper body stable—no kipping or swinging; control the descent to maximize eccentric work; avoid using hip flexors dominantly by initiating with abs; if grip fatigues, use straps. Common mistakes: arching lower back, bending knees excessively, or rushing the movement.",
+      "form_tips": [
+        "Keep your upper body stable—no kipping or swinging",
+        "Control the descent to maximize eccentric work",
+        "Avoid using hip flexors dominantly by initiating with abs",
+        "If grip fatigues, use straps"
+      ],
+      "common_mistakes": [
+        "Arching lower back",
+        "Bending knees excessively",
+        "Rushing the movement"
+      ],
+      "url": "https://styrki.com/exercise-library/hanging-leg-raise",
+      "video_page_url": null
+    },
+    {
+      "slug": "high-cable-curl",
+      "name": "High Cable Curl",
+      "description": "Set both pulleys around shoulder height and stand between them with arms out.",
+      "primary_muscles": [
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Set both pulleys around shoulder height and stand between them with arms out. Bring your hands toward your head without dropping your elbows, then extend slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/high-cable-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "high-cable-side-bend",
+      "name": "High Cable Side Bend",
+      "description": "Stand sideways to a high pulley and hold the handle in the near hand.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Stand sideways to a high pulley and hold the handle in the near hand. Bend your trunk away from the pulley without turning your pelvis. Return and switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/high-cable-side-bend",
+      "video_page_url": null
+    },
+    {
+      "slug": "high-knees-drill",
+      "name": "High Knees Drill",
+      "description": "Jog in place with short contacts and draw each knee upward as far as you can maintain a tall posture.",
+      "primary_muscles": [
+        "Hip flexor",
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Lower legs",
+        "Glutes"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Jog in place with short contacts and draw each knee upward as far as you can maintain a tall posture. Keep your arms moving and log the duration of each effort.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/high-knees-drill",
+      "video_page_url": null
+    },
+    {
+      "slug": "inchworm",
+      "name": "Inchworm",
+      "description": "Hinge forward, put your hands down, and walk them out to a high plank.",
+      "primary_muscles": [
+        "Posterior thighs",
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Lower legs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": false,
+      "instructions": "Hinge forward, put your hands down, and walk them out to a high plank. Pause with your trunk steady, then walk the hands back and stand up.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/inchworm",
+      "video_page_url": null
+    },
+    {
+      "slug": "incline-cable-chest-press",
+      "name": "Incline Cable Chest Press",
+      "description": "Center an incline bench between two low pulleys.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Center an incline bench between two low pulleys. Start with the handles beside the upper chest and press up and inward. Control the return with the elbows below shoulder height.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/incline-cable-chest-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "incline-dumbbell-hammer-curl",
+      "name": "Incline Dumbbell Hammer Curl",
+      "description": "Sit against an incline bench with a dumbbell in each hand and palms facing each other.",
+      "primary_muscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Sit against an incline bench with a dumbbell in each hand and palms facing each other. Curl without moving the elbows forward and lower slowly. Enter the weight of one dumbbell.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/incline-dumbbell-hammer-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "incline-dumbbell-press",
+      "name": "Dumbbell Incline Press",
+      "description": "The Dumbbell Incline Press is a strength training exercise performed on an incline bench, where you press dumbbells upward from chest level to target the upper chest and build pressing power. It primarily works the chest and shoulders, with secondary engagement of the triceps and upper back stabilizers. Ideal for athletes, bodybuilders, or anyone seeking balanced chest development and improved shoulder strength, it requires only dumbbells and an adjustable incline bench.",
+      "primary_muscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Triceps"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "1. Set an adjustable bench to a 30-45 degree incline and sit at the end with a dumbbell in each hand, resting them on your thighs.\n\n2. Lie back on the bench, using your thighs to kick the dumbbells up so your palms face forward and wrists are straight, positioning dumbbells at chest level with elbows bent at 90 degrees.\n\n3. Engage your core, plant your feet flat on the floor, and maintain a slight arch in your lower back while keeping shoulder blades retracted and squeezed together.\n\n4. Inhale deeply, then exhale as you press the dumbbells upward in a controlled arc toward the center, fully extending your arms without locking elbows.\n\n5. Pause briefly at the top with dumbbells nearly touching, keeping shoulders down away from ears.\n\n6. Inhale as you slowly lower the dumbbells back to starting position, flaring elbows out to about 45 degrees from your torso.\n\n7. Repeat for desired reps, typically 8-12 per set.\n\nKey form tips: Keep movement smooth without bouncing; avoid letting dumbbells drift forward or shoulders shrug up; use a spotter for heavy weights; common mistakes include excessive arching, flaring elbows too wide, or incomplete range of motion.",
+      "form_tips": [
+        "Keep movement smooth without bouncing",
+        "Avoid letting dumbbells drift forward or shoulders shrug up",
+        "Use a spotter for heavy weights"
+      ],
+      "common_mistakes": [
+        "Excessive arching",
+        "Flaring elbows too wide",
+        "Incomplete range of motion"
+      ],
+      "url": "https://styrki.com/exercise-library/incline-dumbbell-press",
+      "video_page_url": "https://styrki.com/exercise-library/incline-dumbbell-press/video"
+    },
+    {
+      "slug": "inline-skating",
+      "name": "Inline Skating",
+      "description": "Outdoor skating on inline skates with session duration and optional measured distance.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Lower legs",
+        "Abs"
+      ],
+      "equipment": "Cardio",
+      "movement_pattern": null,
+      "is_unilateral": false,
+      "instructions": "Choose a smooth outdoor route and use a helmet and protective gear. Push diagonally to each side and glide over the supporting skate. Record session time and measured distance when available.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/inline-skating",
+      "video_page_url": null
+    },
+    {
+      "slug": "iso-lateral-plate-loaded-row",
+      "name": "Iso-Lateral Plate-Loaded Row",
+      "description": "Set the machine's chest pad and load both independent arms evenly.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders"
+      ],
+      "equipment": "Machine",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Set the machine's chest pad and load both independent arms evenly. Pull both handles toward your ribs while your chest stays supported. Enter the plate weight on one side.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/iso-lateral-plate-loaded-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "isometric-chest-squeeze",
+      "name": "Isometric Chest Squeeze",
+      "description": "Bring your palms together in front of your chest.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Bring your palms together in front of your chest. Press your palms together while keeping your shoulders relaxed. Hold the pressure for the logged duration.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/isometric-chest-squeeze",
+      "video_page_url": null
+    },
+    {
+      "slug": "kettlebell-arnold-press",
+      "name": "Kettlebell Arnold Press",
+      "description": "Start with one kettlebell at the shoulder and your palm facing inward.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Abs",
+        "Forearms"
+      ],
+      "equipment": "Kettlebell",
+      "movement_pattern": "press",
+      "is_unilateral": true,
+      "instructions": "Start with one kettlebell at the shoulder and your palm facing inward. Rotate the arm as you press overhead, then reverse the motion on the way down. Switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/kettlebell-arnold-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "kettlebell-figure-eight",
+      "name": "Kettlebell Figure Eight",
+      "description": "Hinge with your feet apart.",
+      "primary_muscles": [
+        "Glutes",
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Quads",
+        "Forearms",
+        "Shoulders"
+      ],
+      "equipment": "Kettlebell",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Hinge with your feet apart. Pass a light kettlebell between the legs to your other hand and around the outside of each leg. Count both passes as one complete figure eight or record the time.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/kettlebell-figure-eight",
+      "video_page_url": null
+    },
+    {
+      "slug": "kettlebell-pistol-squat",
+      "name": "Kettlebell Pistol Squat",
+      "description": "Hold one kettlebell in front of your chest.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Posterior thighs",
+        "Lower legs"
+      ],
+      "equipment": "Kettlebell",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Hold one kettlebell in front of your chest. Extend your free leg and lower on the planted foot as far as you can keep that heel down. Stand back up without letting the knee collapse, then change legs.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/kettlebell-pistol-squat",
+      "video_page_url": null
+    },
+    {
+      "slug": "kettlebell-sumo-high-pull",
+      "name": "Kettlebell Sumo High Pull",
+      "description": "Start with one kettlebell between wide-set feet.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads",
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Back",
+        "Abs",
+        "Forearms"
+      ],
+      "equipment": "Kettlebell",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Start with one kettlebell between wide-set feet. Drive through your legs and hips, guiding the bell toward your upper chest. Lower and reset with the same stance.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/kettlebell-sumo-high-pull",
+      "video_page_url": null
+    },
+    {
+      "slug": "kneeling-cable-triceps-extension",
+      "name": "Kneeling Cable Triceps Extension",
+      "description": "Kneel facing away from the pulley.",
+      "primary_muscles": [
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Kneel facing away from the pulley. With the upper arms pointing forward and elbows bent, press the handle away by straightening the elbows. Return without moving the upper arms.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/kneeling-cable-triceps-extension",
+      "video_page_url": null
+    },
+    {
+      "slug": "kneeling-forearm-stretch",
+      "name": "Kneeling Forearm Stretch",
+      "description": "Kneel and place your palms down with fingers pointing toward your knees.",
+      "primary_muscles": [
+        "Forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": false,
+      "instructions": "Kneel and place your palms down with fingers pointing toward your knees. Gently shift your hips back until you feel a mild stretch in the forearms, then hold.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/kneeling-forearm-stretch",
+      "video_page_url": null
+    },
+    {
+      "slug": "larsen-press",
+      "name": "Larsen Press",
+      "description": "Lie on a flat bench and unrack the bar.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Lie on a flat bench and unrack the bar. Hold your legs extended in the air without foot support. Lower to the chest and press up without using leg drive.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/larsen-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "lat-pulldown",
+      "name": "Bodyweight Lat Pulldown",
+      "description": "The Bodyweight Lat Pulldown is a calisthenics exercise that mimics the lat pulldown machine by using your body weight and a sturdy overhead bar or door anchor to pull your body upward, targeting the latissimus dorsi for back strength and width. It primarily works the back muscles including lats, rhomboids, and traps, with secondary engagement of biceps and core for stability. Ideal for home workouts without equipment beyond a pull-up bar, it benefits beginners to intermediate trainees building upper body pulling power and posture.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "1. Stand facing away from a sturdy overhead bar, table, or door anchor (like a resistance band anchor) set high enough to hang from with arms extended.  \n2. Grip the bar or anchor with both hands shoulder-width apart, palms facing away (overhand grip).  \n3. Hang fully with arms straight, shoulders relaxed away from ears, core engaged, and feet shoulder-width apart on the ground.  \n4. Inhale, then exhale as you pull your elbows down and back, driving them toward your hips to squeeze your shoulder blades together.  \n5. Continue pulling until your chest rises toward the bar and upper back is fully contracted (avoid full chin-to-bar if beginner).  \n6. Inhale as you slowly extend your arms back to the full hang position, resisting the descent.  \n7. Repeat for desired reps, maintaining control throughout.  \n\nKey form tips: Keep your body straight (no swinging or kipping); focus on back squeeze, not arms; avoid shrugging shoulders up. Common mistakes: Using momentum, incomplete range of motion, or letting head jut forward.",
+      "form_tips": [
+        "Keep your body straight (no swinging or kipping)",
+        "Focus on back squeeze, not arms",
+        "Avoid shrugging shoulders up"
+      ],
+      "common_mistakes": [
+        "Using momentum",
+        "Incomplete range of motion",
+        "Letting head jut forward"
+      ],
+      "url": "https://styrki.com/exercise-library/lat-pulldown",
+      "video_page_url": "https://styrki.com/exercise-library/lat-pulldown/video"
+    },
+    {
+      "slug": "lateral-box-jump",
+      "name": "Lateral Box Jump",
+      "description": "Stand sideways to a stable low box.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes",
+        "Lower legs"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Posterior thighs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Stand sideways to a stable low box. Jump laterally onto it with both feet, land quietly with knees bent, and step down one foot at a time. Repeat on the other side.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/lateral-box-jump",
+      "video_page_url": null
+    },
+    {
+      "slug": "lateral-box-shuffle",
+      "name": "Lateral Box Shuffle",
+      "description": "Set up a low stable box with clear space on both sides.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes",
+        "Lower legs"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Posterior thighs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": true,
+      "instructions": "Set up a low stable box with clear space on both sides. Start with one foot on the box. Move sideways over it while exchanging the supported foot and land softly. Repeat in both directions.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/lateral-box-shuffle",
+      "video_page_url": null
+    },
+    {
+      "slug": "leg-curl",
+      "name": "Machine Leg Curl",
+      "description": "The Machine Leg Curl is a strength exercise performed on a dedicated leg curl machine, where you lie face down and curl your heels toward your glutes by flexing the knees. Its primary purpose is to isolate and strengthen the posterior thighs, particularly the hamstrings, while minimizing involvement from other muscle groups. It benefits athletes, bodybuilders, and general fitness enthusiasts seeking to improve hamstring power, knee stability, and lower body balance, requiring only access to the machine.",
+      "primary_muscles": [
+        "Posterior thighs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Adjust the machine so the leg pads rest just above your heels and the knee pivot aligns with your knees; lay with your stomach flat against the pad.\n\n2. Hook your ankles behind the leg pads with heels together and toes pointing outward slightly.\n\n3. Grasp the handles at your sides for stability; keep your hips and upper body pressed firmly into the seat.\n\n4. Inhale and maintain a slight arch in your lower back; engage your core.\n\n5. Exhale as you flex your knees to curl the pads toward your glutes, squeezing your hamstrings at the top.\n\n6. Pause briefly at peak contraction, then inhale as you slowly extend your legs back to the start position without locking knees.\n\n7. Repeat for desired reps, then safely exit by extending legs fully before standing.\n\nKey form tips: Keep movement slow and controlled (2-3 seconds up, 3-4 seconds down); avoid lifting hips off the seat or using momentum; focus on hamstrings, not calves—point toes out if calves dominate. Common mistakes: arching back excessively or partial range of motion.",
+      "form_tips": [
+        "Keep movement slow and controlled (2-3 seconds up, 3-4 seconds down)",
+        "Avoid lifting hips off the seat or using momentum",
+        "Focus on hamstrings, not calves—point toes out if calves dominate"
+      ],
+      "common_mistakes": [
+        "Arching back excessively or partial range of motion"
+      ],
+      "url": "https://styrki.com/exercise-library/leg-curl",
+      "video_page_url": "https://styrki.com/exercise-library/leg-curl/video"
+    },
+    {
+      "slug": "leg-press",
+      "name": "Machine Leg Press",
+      "description": "The machine leg press is a strength training exercise performed on a specialized machine where you sit or lie back and push a weighted platform away with your feet, targeting lower body power and hypertrophy. It primarily works the quadriceps, glutes, and posterior thighs (hamstrings), with secondary engagement of the calves. Ideal for beginners to advanced lifters seeking a safe, controlled alternative to free-weight squats, it requires only the leg press machine and suits those building leg strength without spinal loading.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs"
+      ],
+      "equipment": "Leg Press",
+      "movement_pattern": "squat",
+      "is_unilateral": false,
+      "instructions": "1. Adjust the machine seat and backrest so your knees form about a 90-degree angle with feet flat on the platform, hip-width apart and toes slightly out.\n\n2. Place the safety stops in the unlocked position and fully extend your legs without locking your knees to unrack the weight.\n\n3. Inhale deeply, then lower the platform by bending your knees until they reach a 90-degree angle or slightly below, keeping your lower back flat against the pad.\n\n4. Exhale as you press through your heels to extend your legs fully, pushing the platform away without locking your knees.\n\n5. Pause briefly at the top, then repeat for desired reps.\n\n6. After your final rep, engage the safety stops before exiting the machine.\n\nKey form tips: Keep knees tracking over toes; avoid rounding your lower back; use a full range of motion without letting knees cave inward. Common mistakes: Partial reps, locking knees, or lifting heels off the platform.",
+      "form_tips": [
+        "Keep knees tracking over toes",
+        "Avoid rounding your lower back",
+        "Use a full range of motion without letting knees cave inward"
+      ],
+      "common_mistakes": [
+        "Partial reps",
+        "Locking knees",
+        "Lifting heels off the platform"
+      ],
+      "url": "https://styrki.com/exercise-library/leg-press",
+      "video_page_url": "https://styrki.com/exercise-library/leg-press/video"
+    },
+    {
+      "slug": "lying-cable-triceps-extension",
+      "name": "Lying Cable Triceps Extension",
+      "description": "Lie on a bench with your head toward a low pulley.",
+      "primary_muscles": [
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Shoulders"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Lie on a bench with your head toward a low pulley. Point your upper arms up, bend your elbows to let the handle move back, then straighten the elbows.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/lying-cable-triceps-extension",
+      "video_page_url": null
+    },
+    {
+      "slug": "machine-assisted-pull-up",
+      "name": "Machine-Assisted Pull-Up",
+      "description": "Select the amount of counterweight assistance and kneel on the pad.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Machine",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Select the amount of counterweight assistance and kneel on the pad. Start with straight arms, pull your chest toward the handles, then lower under control. Log the assistance shown by the machine.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/machine-assisted-pull-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "machine-calf-raises",
+      "name": "Machine Calf Raises",
+      "description": "Machine Calf Raises is a strength exercise performed on a dedicated calf raise machine, where you position your shoulders or back against the pad, place the balls of your feet on the platform, and raise your heels by contracting your calves against resistance. Its primary purpose is to build strength, size, and endurance in the gastrocnemius and soleus muscles of the lower legs. It benefits athletes, bodybuilders, and anyone seeking to improve lower leg power and stability, especially those needing isolated calf development.",
+      "primary_muscles": [
+        "Lower legs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Sit on the machine calf raise seat and adjust the thigh pads to secure your legs just above the knees, preventing movement.\n\n2. Place the balls of your feet on the foot platform edge, with heels hanging off, toes pointed forward or slightly outward.\n\n3. Select your desired weight on the machine stack and grip the handles lightly for stability.\n\n4. Start with heels dropped low below the platform level (stretched position), knees straight but not locked.\n\n5. Inhale, then exhale as you press through the balls of your feet to raise your heels as high as possible, squeezing your calves at the top.\n\n6. Pause briefly at the top for 1 second, then inhale as you slowly lower your heels back to the stretched position.\n\n7. Repeat for the prescribed number of reps, maintaining control throughout.\n\nKey form tips: Keep knees straight and avoid bouncing; use a full range of motion from full stretch to full contraction; if heels don't drop fully, adjust machine or foot position. Common mistakes: Using momentum instead of slow, controlled reps; locking knees or letting heels rise too early.",
+      "form_tips": [
+        "Keep knees straight and avoid bouncing",
+        "Use a full range of motion from full stretch to full contraction",
+        "If heels don't drop fully, adjust machine or foot position"
+      ],
+      "common_mistakes": [
+        "Using momentum instead of slow",
+        "Controlled reps",
+        "Locking knees or letting heels rise too early"
+      ],
+      "url": "https://styrki.com/exercise-library/machine-calf-raises",
+      "video_page_url": "https://styrki.com/exercise-library/machine-calf-raises/video"
+    },
+    {
+      "slug": "machine-high-row",
+      "name": "Machine High Row",
+      "description": "A machine row with the handles starting above shoulder level and moving down toward the ribs.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": "Machine",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Set the seat and pad so you can take the handles without lifting your chest off the pad. Pull both handles down and back toward your ribs. Pause briefly, then let your arms reach up under control.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/machine-high-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "machine-preacher-curl",
+      "name": "Machine Preacher Curl",
+      "description": "Set the machine so your upper arms rest fully on the pad and your elbows align with the pivot.",
+      "primary_muscles": [
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Set the machine so your upper arms rest fully on the pad and your elbows align with the pivot. Curl without lifting your shoulders. Lower slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/machine-preacher-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "medicine-ball-russian-twists",
+      "name": "Medicine Ball Russian Twists",
+      "description": "Medicine Ball Russian Twists are a dynamic core exercise where you sit on the floor with knees bent, lean back slightly, and rotate your torso side to side while holding a medicine ball, tapping it to the ground on each pass. The primary purpose is to build rotational strength, enhance oblique stability, and improve functional power for sports and daily movements. It mainly targets the abs, including obliques and rectus abdominis, and benefits athletes, fitness enthusiasts seeking core definition, and anyone aiming to boost torso endurance using just a medicine ball.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Medicine Ball",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Sit on the floor with your knees bent and feet flat on the ground, holding a medicine ball at chest level with both hands.\n\n2. Lean back slightly until your torso is at a 45-degree angle, engaging your core to maintain balance.\n\n3. Extend your arms straight out in front of you, keeping the ball close to your chest.\n\n4. Rotate your torso to the right, moving the ball across your body toward the floor beside your hip.\n\n5. Exhale as you twist, then inhale as you return to the center position.\n\n6. Immediately rotate your torso to the left, moving the ball across to the opposite side.\n\n7. Continue alternating sides in a controlled, rhythmic motion for the desired reps.\n\nKey form tips: Keep your hips stationary and lift your feet off the ground (knees bent) for added challenge; avoid using momentum—focus on slow, controlled twists; maintain a neutral spine and exhale on each twist to protect your back. Common mistakes: Rounding the shoulders or back, or rushing the movement.",
+      "form_tips": [
+        "Keep your hips stationary and lift your feet off the ground (knees bent) for added challenge",
+        "Avoid using momentum—focus on slow, controlled twists",
+        "Maintain a neutral spine and exhale on each twist to protect your back"
+      ],
+      "common_mistakes": [
+        "Rounding the shoulders or back",
+        "Rushing the movement"
+      ],
+      "url": "https://styrki.com/exercise-library/medicine-ball-russian-twists",
+      "video_page_url": null
+    },
+    {
+      "slug": "medicine-ball-scoop-throw",
+      "name": "Medicine Ball Scoop Throw",
+      "description": "Face a suitable throwing wall or an open lane.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": "Medicine Ball",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Face a suitable throwing wall or an open lane. Lower the ball between the thighs with a slight hinge, then extend the hips and knees to throw it forward from below.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/medicine-ball-scoop-throw",
+      "video_page_url": null
+    },
+    {
+      "slug": "medicine-ball-slams",
+      "name": "Medicine Ball Slams",
+      "description": "Medicine Ball Slams involve explosively lifting a medicine ball overhead and slamming it forcefully into the ground, repeating in a dynamic sequence. This full-body power exercise primarily targets the abs and core for rotational strength and stability while also engaging the shoulders, back, legs, and hips to build explosive athleticism and conditioning. It's ideal for athletes, fighters, or anyone seeking to enhance functional power and metabolic demand, requiring only a medicine ball.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Medicine Ball",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Stand tall with feet shoulder-width apart, knees slightly bent, holding a medicine ball with both hands at chest level, core engaged.\n\n2. Inhale deeply as you raise the ball overhead, fully extending your arms and rising onto your toes for momentum.\n\n3. Exhale forcefully as you slam the ball downward to the floor in front of your feet, driving through your hips and engaging your core.\n\n4. Bend your knees and hips explosively to generate power, keeping your back straight and eyes forward.\n\n5. Let the ball hit the ground with maximum force, then catch it on the first bounce if possible.\n\n6. Immediately reset to the starting position by standing tall with the ball at chest level.\n\nKey form tips: Maintain a neutral spine—avoid rounding your back during the slam. Use your entire body for power, not just arms. Start with a lighter ball to perfect form. Common mistakes: Slamming too lightly (reduces effectiveness), arching the lower back, or losing core tension.",
+      "form_tips": [
+        "Maintain a neutral spine—avoid rounding your back during the slam",
+        "Use your entire body for power, not just arms",
+        "Start with a lighter ball to perfect form"
+      ],
+      "common_mistakes": [
+        "Slamming too lightly (reduces effectiveness)",
+        "Arching the lower back",
+        "Losing core tension"
+      ],
+      "url": "https://styrki.com/exercise-library/medicine-ball-slams",
+      "video_page_url": null
+    },
+    {
+      "slug": "open-book-stretch",
+      "name": "Open Book Stretch",
+      "description": "Lie on your side with your knees bent and both arms reaching forward.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": true,
+      "instructions": "Lie on your side with your knees bent and both arms reaching forward. Rotate your upper arm and ribcage back, keeping your knees together, then return slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/open-book-stretch",
+      "video_page_url": null
+    },
+    {
+      "slug": "planche-leans",
+      "name": "Planche Leans",
+      "description": "Planche leans are a bodyweight exercise where you start in a plank position with hands turned out, then lean forward by protracting the shoulders and shifting weight over the hands to mimic the initial phase of a planche hold. The primary purpose is to build shoulder strength, stability, and endurance while improving core control and scapular mobility. Primarily targeting the shoulders, it benefits gymnasts, calisthenics athletes, and anyone advancing bodyweight training, though its dynamic holds also provide cardio benefits.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "1. Start in a plank position on the floor with hands shoulder-width apart, fingers spread wide, arms fully extended, and body in a straight line from head to heels.\n\n2. Engage your core and shoulders by pressing firmly through your hands, keeping elbows locked straight.\n\n3. Shift your weight forward by leaning your shoulders ahead of your wrists, maintaining a rigid body line.\n\n4. Continue leaning until your shoulders are directly over or slightly past your hands, feeling tension in your shoulders (inhale to prepare).\n\n5. Hold the leaned position for 2-5 seconds while breathing steadily, keeping your body parallel to the ground.\n\n6. Exhale as you shift your weight back to the starting plank position, maintaining control.\n\n7. Repeat for desired reps, resting as needed.\n\nKey form tips: Keep hips level and avoid sagging or piking; protract scapulae (shoulders forward) without shrugging; common mistakes include bending elbows, arching the back, or rushing the lean—prioritize control over depth.",
+      "form_tips": [
+        "Keep hips level and avoid sagging or piking",
+        "Protract scapulae (shoulders forward) without shrugging",
+        "Prioritize control over depth"
+      ],
+      "common_mistakes": [
+        "Bending elbows",
+        "Arching the back",
+        "Rushing the lean"
+      ],
+      "url": "https://styrki.com/exercise-library/planche-leans",
+      "video_page_url": null
+    },
+    {
+      "slug": "plate-loaded-leverage-deadlift",
+      "name": "Plate-Loaded Leverage Deadlift",
+      "description": "Stand between the machine handles with whole feet planted.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Back",
+        "Abs",
+        "Forearms"
+      ],
+      "equipment": "Machine",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Stand between the machine handles with whole feet planted. Sit back enough to grip the handles with straight arms, then stand through the hips and knees. Return the handles to the stops under control.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/plate-loaded-leverage-deadlift",
+      "video_page_url": null
+    },
+    {
+      "slug": "plate-pinch-hold",
+      "name": "Plate Pinch Hold",
+      "description": "The Plate Pinch Hold is a grip strength exercise where you pinch weight plates together between your fingers and thumb, holding them for time to build forearm endurance and crushing grip power. It primarily targets the forearms, including flexors and extensors, with secondary engagement of hand and wrist stabilizers. Ideal for weightlifters, climbers, or athletes needing superior grip to prevent failures in deadlifts or carries; requires only weight plates and no other equipment.",
+      "primary_muscles": [
+        "Forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Plates",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Select two weight plates of equal size (e.g., 10-25 lbs each) with smooth edges; ensure they are clean and dry for better grip.\n\n2. Stand tall with feet shoulder-width apart, core engaged, and shoulders relaxed away from ears.\n\n3. Pinch the smooth sides of the plates together using only your thumb and fingers (no palm wrapping), holding them securely at mid-thigh level with arms straight.\n\n4. Lift the plates slightly off the ground by squeezing your fingers tightly; maintain straight wrists and elbows.\n\n5. Hold the pinch position isometrically, breathing steadily—inhale deeply through nose, exhale through mouth to stay relaxed.\n\n6. Continue holding for desired time (e.g., 20-60 seconds), focusing on maximal finger squeeze without letting plates slip.\n\n7. Lower plates controlled to the ground when time is up, release grip slowly.\n\nKey form tips: Keep shoulders down and avoid shrugging; wrists neutral (not bent); if plates slip, reduce weight—prioritize grip strength over heavy load; common mistake is using palms or swinging plates for momentum.",
+      "form_tips": [
+        "Keep shoulders down and avoid shrugging",
+        "Wrists neutral (not bent)",
+        "If plates slip, reduce weight—prioritize grip strength over heavy load"
+      ],
+      "common_mistakes": [
+        "Using palms or swinging plates for momentum"
+      ],
+      "url": "https://styrki.com/exercise-library/plate-pinch-hold",
+      "video_page_url": "https://styrki.com/exercise-library/plate-pinch-hold/video"
+    },
+    {
+      "slug": "prone-incline-dumbbell-curl",
+      "name": "Prone Incline Dumbbell Curl",
+      "description": "Lie chest down on an incline bench with a dumbbell in each hand.",
+      "primary_muscles": [
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Lie chest down on an incline bench with a dumbbell in each hand. Let the arms hang in front, then curl without moving the upper arms. Enter the weight of one dumbbell.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/prone-incline-dumbbell-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "pull-ups",
+      "name": "Pull-ups",
+      "description": "The pull-up is a classic bodyweight strength exercise where you hang from a bar and pull your body upward until your chin clears it, primarily targeting the latissimus dorsi and upper back muscles while also engaging the biceps, shoulders, and core. It builds upper-body pulling power, improves grip strength, and enhances overall functional fitness. Ideal for athletes, climbers, and anyone seeking to develop a strong, V-shaped torso with minimal equipment like a pull-up bar.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "1. Stand beneath a pull-up bar with hands shoulder-width apart, palms facing away (overhand grip).  \n2. Grip the bar firmly, engaging your core and shoulders by pulling them down away from your ears.  \n3. Hang fully with arms extended straight, knees slightly bent, and feet off the ground or crossed behind you.  \n4. Inhale deeply, then exhale as you pull your chest toward the bar by driving elbows down and back.  \n5. Continue pulling until your chin passes the bar, squeezing your shoulder blades together at the top.  \n6. Inhale as you lower yourself slowly and controlled back to the full hang position.  \n7. Repeat for desired reps, maintaining tension in your back throughout.  \n\nKey form tips: Keep your body straight (no swinging or kipping); avoid shrugging shoulders up; engage lats fully—common mistakes include partial range of motion or using momentum.",
+      "form_tips": [
+        "Keep your body straight (no swinging or kipping)",
+        "Avoid shrugging shoulders up",
+        "Engage lats fully"
+      ],
+      "common_mistakes": [
+        "Partial range of motion or using momentum"
+      ],
+      "url": "https://styrki.com/exercise-library/pull-ups",
+      "video_page_url": "https://styrki.com/exercise-library/pull-ups/video"
+    },
+    {
+      "slug": "push-up-to-side-plank",
+      "name": "Push-Up to Side Plank",
+      "description": "Perform a push-up.",
+      "primary_muscles": [
+        "Chest",
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Triceps",
+        "Glutes"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "press",
+      "is_unilateral": true,
+      "instructions": "Perform a push-up. At the top, turn your feet and torso as one unit and lift the top arm into a side plank. Return to center and rotate to the other side after the next rep.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/push-up-to-side-plank",
+      "video_page_url": null
+    },
+    {
+      "slug": "resistance-band-calf-raise",
+      "name": "Resistance Band Calf Raise",
+      "description": "Stand on the center of a looped band with both forefeet, holding the ends at your shoulders.",
+      "primary_muscles": [
+        "Lower legs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Resistance band",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Stand on the center of a looped band with both forefeet, holding the ends at your shoulders. Raise both heels through a controlled range without rolling the feet outward.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/resistance-band-calf-raise",
+      "video_page_url": null
+    },
+    {
+      "slug": "resistance-band-good-morning",
+      "name": "Resistance Band Good Morning",
+      "description": "Stand on a looped band and rest the other end across your upper back.",
+      "primary_muscles": [
+        "Posterior thighs",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Back",
+        "Abs"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Stand on a looped band and rest the other end across your upper back. Soften your knees and send your hips back, then stand tall without arching your back.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/resistance-band-good-morning",
+      "video_page_url": null
+    },
+    {
+      "slug": "resistance-band-overhead-press",
+      "name": "Resistance Band Overhead Press",
+      "description": "Stand on a long band with handles near the shoulders.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Abs"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Stand on a long band with handles near the shoulders. Press overhead while keeping your ribs down. Lower evenly and record which band you used.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/resistance-band-overhead-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "resistance-band-reverse-fly",
+      "name": "Resistance Band Reverse Fly",
+      "description": "Attach a light band at chest height.",
+      "primary_muscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Attach a light band at chest height. Face the anchor with soft elbows and sweep both hands out to your sides. Return slowly without shrugging.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/resistance-band-reverse-fly",
+      "video_page_url": null
+    },
+    {
+      "slug": "resistance-band-skull-crusher",
+      "name": "Resistance Band Skull Crusher",
+      "description": "Lie with your head near a secure low band anchor.",
+      "primary_muscles": [
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Shoulders"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Lie with your head near a secure low band anchor. Point the upper arms up and bend your elbows to lower your hands toward your head. Extend the elbows against the band without moving the upper arms.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/resistance-band-skull-crusher",
+      "video_page_url": null
+    },
+    {
+      "slug": "resistance-band-squat",
+      "name": "Resistance Band Squat",
+      "description": "A squat against a resistance band held at the shoulders with no barbell load.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "squat",
+      "is_unilateral": false,
+      "instructions": "Stand on the center of a long band and bring its ends to your shoulders. Sit down between your hips and stand up against the band. Record which band you used.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/resistance-band-squat",
+      "video_page_url": null
+    },
+    {
+      "slug": "resistance-band-upright-row",
+      "name": "Resistance Band Upright Row",
+      "description": "Stand on the band and hold its ends with palms facing in.",
+      "primary_muscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Stand on the band and hold its ends with palms facing in. Raise your elbows out and up to a comfortable height, then lower under control without shrugging.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/resistance-band-upright-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "reverse-cable-curl",
+      "name": "Reverse Cable Curl",
+      "description": "Grip a low straight cable attachment with palms down.",
+      "primary_muscles": [
+        "Forearms",
+        "Biceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Grip a low straight cable attachment with palms down. Keep your elbows by your sides and curl without letting the wrists bend. Lower slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/reverse-cable-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "reverse-grip-barbell-bent-over-row",
+      "name": "Reverse-Grip Barbell Bent-Over Row",
+      "description": "Use an underhand grip at about shoulder width.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Use an underhand grip at about shoulder width. Hinge with soft knees, pull the bar toward your waist, and lower while keeping your torso steady.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/reverse-grip-barbell-bent-over-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "rotational-pallof-press",
+      "name": "Rotational Pallof Press",
+      "description": "Stand sideways to a cable at chest height and hold it at your sternum.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Glutes",
+        "Shoulders",
+        "Chest"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "accessory",
+      "is_unilateral": true,
+      "instructions": "Stand sideways to a cable at chest height and hold it at your sternum. Press forward, turn your ribcage away from the cable, then return to center and bring the handle back to your chest.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/rotational-pallof-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "russian-twist",
+      "name": "Russian Twist",
+      "description": "Twist torso side to side",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Sit on the floor with your knees bent and feet flat on the ground, leaning back slightly so your torso is at a 45-degree angle to the floor.  \n2. Extend your arms straight out in front of you, clasping your hands together or holding a weight if desired, with your chest lifted and core engaged.  \n3. Lift your feet a few inches off the ground, balancing on your sit bones to create a V-shape with your torso and thighs (modify by keeping feet down if needed).  \n4. Inhale to prepare, then exhale as you rotate your torso to the right, bringing your hands or weight toward the floor beside your hip.  \n5. Inhale to return to center, keeping your core tight and movement controlled.  \n6. Exhale as you rotate your torso to the left, bringing your hands or weight toward the floor beside your opposite hip.  \n7. Continue alternating sides for desired reps, maintaining steady breathing (exhale on each twist).  \n\nKey form tips: Keep your hips stable and avoid rocking—rotate from your core, not your arms. Maintain a neutral spine (no rounding or arching). Common mistakes: Using momentum instead of control, letting feet touch down, or hunching shoulders.",
+      "form_tips": [
+        "Keep your hips stable and avoid rocking—rotate from your core, not your arms",
+        "Maintain a neutral spine (no rounding or arching)"
+      ],
+      "common_mistakes": [
+        "Using momentum instead of control",
+        "Letting feet touch down",
+        "Hunching shoulders"
+      ],
+      "url": "https://styrki.com/exercise-library/russian-twist",
+      "video_page_url": null
+    },
+    {
+      "slug": "sandbag-load-to-platform",
+      "name": "Sandbag Load to Platform",
+      "description": "Lift a sandbag from the floor and place it on a measured loading platform.",
+      "primary_muscles": [
+        "Glutes",
+        "Quads",
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Forearms",
+        "Biceps"
+      ],
+      "equipment": "Strongman",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "With the bag between your feet, lift it to your lap and secure it close to your body. Stand to place it on a stable platform. Reset safely and log the bag weight and loads or elapsed time.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/sandbag-load-to-platform",
+      "video_page_url": null
+    },
+    {
+      "slug": "sandbag-walking-lunge",
+      "name": "Sandbag Walking Lunge",
+      "description": "Alternating forward lunges while carrying a sandbag across the shoulders. Record the load and the full distance or time for each effort.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Back"
+      ],
+      "equipment": "Strongman",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Set the sandbag across your shoulders and hold it steady. Step forward and bend both knees under control. Push through your front foot to come upright, then repeat on the other side as you move down the lane.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/sandbag-walking-lunge",
+      "video_page_url": null
+    },
+    {
+      "slug": "seated-barbell-good-morning",
+      "name": "Seated Barbell Good Morning",
+      "description": "Sit on a stable bench with a light bar across your upper back and both feet flat.",
+      "primary_muscles": [
+        "Glutes",
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs"
+      ],
+      "equipment": "Barbell",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Sit on a stable bench with a light bar across your upper back and both feet flat. Hinge forward to a comfortable angle with a steady spine, then sit upright again.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/seated-barbell-good-morning",
+      "video_page_url": null
+    },
+    {
+      "slug": "seated-cable-crunch",
+      "name": "Seated Cable Crunch",
+      "description": "Sit below a high cable and hold the rope beside your head.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Sit below a high cable and hold the rope beside your head. Curl your ribs toward your pelvis without pulling with your arms. Straighten under control without leaning back.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/seated-cable-crunch",
+      "video_page_url": null
+    },
+    {
+      "slug": "seated-cable-lateral-raise",
+      "name": "Seated Cable Lateral Raise",
+      "description": "Sit sideways on a stable seat near a low pulley.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Sit sideways on a stable seat near a low pulley. Lift the outside arm out and slightly forward without leaning. Lower the handle slowly and switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/seated-cable-lateral-raise",
+      "video_page_url": null
+    },
+    {
+      "slug": "seated-cable-row",
+      "name": "Cable Seated Row",
+      "description": "The Cable Seated Row is a strength exercise performed on a cable machine where you sit with feet braced, grasp the handle, and pull it toward your torso while keeping your back straight and squeezing your shoulder blades. Its primary purpose is to build upper and mid-back strength, improve posture, and enhance pulling power for compound lifts. It mainly targets the latissimus dorsi, rhomboids, trapezius, and rear deltoids, benefiting athletes, bodybuilders, and anyone aiming to develop a stronger, more balanced back.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "1. Sit on the cable row machine bench with feet braced against the foot pads and knees slightly bent.  \n2. Grab the V-handle or straight bar attachment with both hands, palms facing each other or inward.  \n3. Extend your arms fully forward while keeping your torso upright and core engaged, leaning slightly back from the hips.  \n4. Exhale as you pull the handle toward your lower chest or upper abdomen, squeezing your shoulder blades together and driving elbows back.  \n5. Pause briefly at peak contraction, feeling the squeeze in your mid-back.  \n6. Inhale as you slowly extend your arms back to the starting position, controlling the weight without letting it slam.  \n7. Repeat for desired reps, maintaining a neutral spine throughout.  \n\nKey form tips: Keep your chest up and avoid rounding your back or using momentum from your torso. Focus on pulling with your back muscles, not your arms. Common mistakes: shrugging shoulders or incomplete range of motion.",
+      "form_tips": [
+        "Keep your chest up and avoid rounding your back or using momentum from your torso",
+        "Focus on pulling with your back muscles, not your arms"
+      ],
+      "common_mistakes": [
+        "Shrugging shoulders or incomplete range of motion"
+      ],
+      "url": "https://styrki.com/exercise-library/seated-cable-row",
+      "video_page_url": "https://styrki.com/exercise-library/seated-cable-row/video"
+    },
+    {
+      "slug": "seated-cable-shoulder-press",
+      "name": "Seated Cable Shoulder Press",
+      "description": "Place a stable seat between two low pulleys.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Chest",
+        "Abs"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Place a stable seat between two low pulleys. Start with the handles beside the shoulders. Press them overhead without arching and lower evenly back to shoulder level.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/seated-cable-shoulder-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "seated-dip-machine-press",
+      "name": "Seated Dip Machine Press",
+      "description": "Set the seat so the handles start near the lower ribs.",
+      "primary_muscles": [
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": "Machine",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Set the seat so the handles start near the lower ribs. Keep your chest steady, press the handles down to extend the elbows, and return until the elbows bend comfortably.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/seated-dip-machine-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "seated-dumbbell-lateral-raise",
+      "name": "Seated Dumbbell Lateral Raise",
+      "description": "Sit upright with a dumbbell in each hand.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Sit upright with a dumbbell in each hand. Lift both arms slightly forward of your body to about shoulder height, then lower without rocking. Log the weight of one dumbbell.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/seated-dumbbell-lateral-raise",
+      "video_page_url": null
+    },
+    {
+      "slug": "seated-dumbbell-shoulder-press",
+      "name": "Dumbbell Seated Shoulder Press",
+      "description": "The Seated Dumbbell Shoulder Press is a strength exercise where you sit on a bench with back support, holding dumbbells at shoulder height, and press them overhead until arms are fully extended before lowering back down. Its primary purpose is to build shoulder strength and muscle size while improving overhead pressing power. It mainly targets the deltoids with secondary work on triceps and upper chest, requiring only dumbbells and a seated bench, making it ideal for intermediate lifters seeking balanced shoulder development and those rehabbing with controlled posture.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Triceps"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "1. Sit on a bench with back support, feet flat on the floor, and core engaged for stability.  \n2. Hold a dumbbell in each hand at shoulder height, palms facing forward, elbows bent at 90 degrees and pointing down.  \n3. Inhale deeply to brace your core and maintain a neutral spine.  \n4. Exhale as you press both dumbbells overhead in a controlled arc until arms are fully extended, but do not lock elbows.  \n5. Pause briefly at the top, keeping shoulders down away from ears.  \n6. Inhale as you lower the dumbbells back to shoulder height, resisting the descent.  \n7. Repeat for desired reps, then rack weights safely.  \n\nKey form tips: Keep your head neutral (avoid jutting chin); drive through heels, not back; avoid arching lower back—use core to stay upright. Common mistakes: Flaring elbows wide (keep them at 45-60 degrees from torso) or using momentum instead of shoulder strength.",
+      "form_tips": [
+        "Keep your head neutral (avoid jutting chin)",
+        "Drive through heels, not back",
+        "Avoid arching lower back—use core to stay upright"
+      ],
+      "common_mistakes": [
+        "Flaring elbows wide (keep them at 45-60 degrees from torso) or using momentum instead of shoulder strength"
+      ],
+      "url": "https://styrki.com/exercise-library/seated-dumbbell-shoulder-press",
+      "video_page_url": "https://styrki.com/exercise-library/seated-dumbbell-shoulder-press/video"
+    },
+    {
+      "slug": "seated-resistance-band-leg-curl",
+      "name": "Seated Resistance Band Leg Curl",
+      "description": "A one-leg hamstring curl using a stable bench and a resistance band fixed to a low anchor.",
+      "primary_muscles": [
+        "Posterior thighs"
+      ],
+      "secondary_muscles": [
+        "Lower legs"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Sit facing the anchor with the band looped around one ankle. Start with the leg extended and some tension in the band. Pull the heel back under the bench without lifting the thigh. Return slowly and switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/seated-resistance-band-leg-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "shotgun-cable-row",
+      "name": "Shotgun Cable Row",
+      "description": "Stand in a split stance facing a low cable and hold the handle in one hand.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "pull",
+      "is_unilateral": true,
+      "instructions": "Stand in a split stance facing a low cable and hold the handle in one hand. Pull the handle toward your ribs, turning your palm up without rotating your torso. Lower slowly and switch arms.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/shotgun-cable-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "side-lying-jackknife",
+      "name": "Side-Lying Jackknife",
+      "description": "Lie on your side with a slight bend in both knees.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Hip flexor"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Lie on your side with a slight bend in both knees. Bring your upper leg and ribs toward each other, then lower under control. Keep your pelvis steady and switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/side-lying-jackknife",
+      "video_page_url": null
+    },
+    {
+      "slug": "side-lying-quad-stretch",
+      "name": "Side-Lying Quad Stretch",
+      "description": "Lie on your side and take hold of the upper ankle.",
+      "primary_muscles": [
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Hip flexor"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": true,
+      "instructions": "Lie on your side and take hold of the upper ankle. Keep the knees near each other and bring the heel gently toward your seat without arching your back. Switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/side-lying-quad-stretch",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-arm-bent-over-cable-reverse-fly",
+      "name": "Single-Arm Bent-Over Cable Reverse Fly",
+      "description": "Stand sideways to a low pulley and take the handle with the far hand.",
+      "primary_muscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Forearms",
+        "Abs"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Stand sideways to a low pulley and take the handle with the far hand. Hinge forward and raise that arm out to the side with a soft elbow. Lower without rotating your trunk.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-arm-bent-over-cable-reverse-fly",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-arm-cable-chest-fly",
+      "name": "Single-Arm Cable Chest Fly",
+      "description": "Set a cable around shoulder height.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Set a cable around shoulder height. Stand a little forward of it with a split stance and sweep the handle across your chest. Keep the elbow soft and resist turning your torso.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-arm-cable-chest-fly",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-arm-dumbbell-lateral-raise",
+      "name": "Single-Arm Dumbbell Lateral Raise",
+      "description": "Hold a dumbbell at your side.",
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Hold a dumbbell at your side. Raise it slightly forward of your body with a soft elbow until about shoulder height, then lower slowly without leaning.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-arm-dumbbell-lateral-raise",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-arm-flat-dumbbell-fly",
+      "name": "Single-Arm Flat Dumbbell Fly",
+      "description": "Lie on a flat bench with one dumbbell over your chest.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Lie on a flat bench with one dumbbell over your chest. Keep a soft elbow as you lower the arm to the side. Bring it back over the chest while keeping both shoulders on the bench.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-arm-flat-dumbbell-fly",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-arm-landmine-row",
+      "name": "Single-Arm Landmine Row",
+      "description": "Stand beside the sleeve of a bar secured in a landmine.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Landmine",
+      "movement_pattern": "pull",
+      "is_unilateral": true,
+      "instructions": "Stand beside the sleeve of a bar secured in a landmine. Hinge, grip the sleeve with one hand and draw it toward your hip. Lower without twisting your trunk.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-arm-landmine-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-arm-medicine-ball-slam",
+      "name": "Single-Arm Medicine Ball Slam",
+      "description": "Use a ball designed for slams.",
+      "primary_muscles": [
+        "Back",
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Triceps",
+        "Glutes",
+        "Quads"
+      ],
+      "equipment": "Medicine Ball",
+      "movement_pattern": "accessory",
+      "is_unilateral": true,
+      "instructions": "Use a ball designed for slams. Lift it with one hand, then drive it toward the floor in front of you using your trunk and shoulder. Reset before alternating arms.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-arm-medicine-ball-slam",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-leg-box-squat",
+      "name": "Single-Leg Box Squat",
+      "description": "Stand in front of a stable box.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Posterior thighs",
+        "Lower legs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Stand in front of a stable box. Lift one foot and sit back until you lightly touch the box. Stand using the planted leg without rocking forward.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-leg-box-squat",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-leg-forward-hop",
+      "name": "Single-Leg Forward Hop",
+      "description": "Hop forward from one marker to the next and land on the same foot.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes",
+        "Lower legs"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Hop forward from one marker to the next and land on the same foot. Start with flat markers and bend your ankle, knee and hip as you land. Regain your balance before the next hop, then repeat the drill on the other leg.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-leg-forward-hop",
+      "video_page_url": null
+    },
+    {
+      "slug": "single-leg-lateral-hop",
+      "name": "Single-Leg Lateral Hop",
+      "description": "Stand on one foot beside a line.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes",
+        "Lower legs"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Posterior thighs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Stand on one foot beside a line. Hop sideways across it and land softly on the same foot. Regain balance before the return hop and count contacts on each leg.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/single-leg-lateral-hop",
+      "video_page_url": null
+    },
+    {
+      "slug": "sit-ups",
+      "name": "Sit-ups",
+      "description": "Sit-ups are a classic bodyweight exercise where you lie on your back with knees bent, hands behind your head or across your chest, and curl your torso upward toward your knees to perform a controlled crunch before lowering back down. The primary purpose is to build core strength and endurance, targeting the rectus abdominis (abs) while also engaging the obliques and hip flexors. No equipment is required beyond a mat for comfort, making it ideal for beginners, home trainers, or anyone seeking to improve abdominal stability and posture.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Lie on your back on a flat surface with knees bent at 90 degrees and feet flat on the floor, hip-width apart.  \n2. Place your hands behind your head with fingers lightly touching, elbows flared out to the sides.  \n3. Engage your core by pulling your belly button toward your spine.  \n4. Inhale to prepare, then exhale as you curl your upper body forward, lifting your shoulders and upper back off the ground.  \n5. Continue curling until your torso is upright, keeping your lower back slightly rounded and gaze forward.  \n6. Inhale as you slowly lower your upper body back down with control, stopping just before your shoulders touch the ground.  \n7. Repeat for desired reps, maintaining steady breathing throughout.  \n\nKey form tips: Keep your feet anchored if possible; avoid pulling on your neck with hands—lead with your chest. Common mistakes: Using momentum or jerking up, arching the lower back, or lifting too high into a full V-sit.",
+      "form_tips": [
+        "Keep your feet anchored if possible",
+        "Avoid pulling on your neck with hands—lead with your chest"
+      ],
+      "common_mistakes": [
+        "Using momentum or jerking up",
+        "Arching the lower back",
+        "Lifting too high into a full V-sit"
+      ],
+      "url": "https://styrki.com/exercise-library/sit-ups",
+      "video_page_url": "https://styrki.com/exercise-library/sit-ups/video"
+    },
+    {
+      "slug": "sled-row",
+      "name": "Sled Row",
+      "description": "Face the sled with handles attached to a rope and take up the slack.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Posterior thighs",
+        "Abs"
+      ],
+      "equipment": "Strongman",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Face the sled with handles attached to a rope and take up the slack. Stand braced while drawing the handles toward your ribs, then step back to reset. Log the sled load and reps or total distance.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/sled-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "sledgehammer-tire-strike",
+      "name": "Sledgehammer Tire Strike",
+      "description": "Use a stable tire in a clear area.",
+      "primary_muscles": [
+        "Abs",
+        "Back",
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Glutes",
+        "Quads",
+        "Triceps",
+        "Forearms"
+      ],
+      "equipment": "Other",
+      "movement_pattern": "accessory",
+      "is_unilateral": true,
+      "instructions": "Use a stable tire in a clear area. Swing the hammer into the center of the tire with both hands and control the rebound. Alternate which side leads, recording reps per side or elapsed time.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/sledgehammer-tire-strike",
+      "video_page_url": null
+    },
+    {
+      "slug": "sliding-hamstring-curl",
+      "name": "Sliding Hamstring Curl",
+      "description": "Lie on your back with heels on sliders or towels that glide.",
+      "primary_muscles": [
+        "Posterior thighs"
+      ],
+      "secondary_muscles": [
+        "Glutes",
+        "Lower legs",
+        "Abs"
+      ],
+      "equipment": "Other",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Lie on your back with heels on sliders or towels that glide. Lift your hips, slide both heels away slowly, then pull them back under your knees.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/sliding-hamstring-curl",
+      "video_page_url": null
+    },
+    {
+      "slug": "smith-machine-reverse-calf-raise",
+      "name": "Smith Machine Reverse Calf Raise",
+      "description": "Use a stable raised platform with heels supported and toes free.",
+      "primary_muscles": [
+        "Lower legs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Smith Machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Use a stable raised platform with heels supported and toes free. With the bar secured across your upper back, raise your forefeet toward your shins and lower them slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/smith-machine-reverse-calf-raise",
+      "video_page_url": null
+    },
+    {
+      "slug": "spider-crawl",
+      "name": "Spider Crawl",
+      "description": "Start in a low plank on hands and feet.",
+      "primary_muscles": [
+        "Abs",
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Hip flexor",
+        "Chest",
+        "Triceps",
+        "Quads"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Start in a low plank on hands and feet. Move forward with the opposite hand and foot, bringing the knee out toward the elbow. Keep your hips low and record the distance or time covered.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/spider-crawl",
+      "video_page_url": null
+    },
+    {
+      "slug": "stability-ball-chest-stretch",
+      "name": "Stability Ball Chest Stretch",
+      "description": "Support your upper back on the ball with feet firmly planted.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Shoulders"
+      ],
+      "equipment": "Stability Ball",
+      "movement_pattern": null,
+      "is_unilateral": false,
+      "instructions": "Support your upper back on the ball with feet firmly planted. Open your arms to the sides with soft elbows and breathe while keeping the ball steady.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/stability-ball-chest-stretch",
+      "video_page_url": null
+    },
+    {
+      "slug": "stability-ball-crunch",
+      "name": "Stability Ball Crunch",
+      "description": "Support your lower and mid-back on the ball with feet flat and wide.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Stability Ball",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "Support your lower and mid-back on the ball with feet flat and wide. Curl your ribs toward your pelvis without pulling on your neck, then return slowly.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/stability-ball-crunch",
+      "video_page_url": null
+    },
+    {
+      "slug": "stability-ball-feet-elevated-push-up",
+      "name": "Stability Ball Feet-Elevated Push-Up",
+      "description": "Place your shins or feet on a stability ball and hands under the shoulders.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Triceps",
+        "Abs"
+      ],
+      "equipment": "Stability Ball",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Place your shins or feet on a stability ball and hands under the shoulders. Lower your chest by bending your elbows while keeping the ball still. Press back up.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/stability-ball-feet-elevated-push-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "stability-ball-glute-bridge",
+      "name": "Stability Ball Glute Bridge",
+      "description": "Lie on your back and rest both heels on the ball.",
+      "primary_muscles": [
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs"
+      ],
+      "equipment": "Stability Ball",
+      "movement_pattern": "hinge",
+      "is_unilateral": false,
+      "instructions": "Lie on your back and rest both heels on the ball. Lift your hips while holding the ball in place, then lower without letting it roll away.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/stability-ball-glute-bridge",
+      "video_page_url": null
+    },
+    {
+      "slug": "stability-ball-knee-tuck",
+      "name": "Stability Ball Knee Tuck",
+      "description": "Start in a high plank with shins on the ball.",
+      "primary_muscles": [
+        "Abs",
+        "Hip flexor"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Chest",
+        "Quads"
+      ],
+      "equipment": "Stability Ball",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Start in a high plank with shins on the ball. Pull your knees under your chest while shifting the ball forward. Extend slowly back to the plank.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/stability-ball-knee-tuck",
+      "video_page_url": null
+    },
+    {
+      "slug": "standing-biceps-stretch",
+      "name": "Standing Biceps Stretch",
+      "description": "With your elbows straight and hands clasped behind you, move your hands back and slightly up until you feel a mild stretch at the front of your upper arms.",
+      "primary_muscles": [
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Chest",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": false,
+      "instructions": "With your elbows straight and hands clasped behind you, move your hands back and slightly up until you feel a mild stretch at the front of your upper arms. Keep breathing as you hold.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/standing-biceps-stretch",
+      "video_page_url": null
+    },
+    {
+      "slug": "standing-broad-jump",
+      "name": "Standing Broad Jump",
+      "description": "Stand behind a line with feet hip-width apart.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes",
+        "Lower legs"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": false,
+      "instructions": "Stand behind a line with feet hip-width apart. Swing your arms back and then forward as you jump from both feet. Land on both feet with knees bent and measure to the nearer heel.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/standing-broad-jump",
+      "video_page_url": null
+    },
+    {
+      "slug": "standing-hip-circles",
+      "name": "Standing Hip Circles",
+      "description": "Stand with feet hip-width and knees relaxed.",
+      "primary_muscles": [
+        "Glutes",
+        "Hip flexor"
+      ],
+      "secondary_muscles": [
+        "Abs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": false,
+      "instructions": "Stand with feet hip-width and knees relaxed. Move your pelvis slowly in a small circle while keeping your feet planted. Repeat in the other direction.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/standing-hip-circles",
+      "video_page_url": null
+    },
+    {
+      "slug": "standing-resistance-band-hip-extension",
+      "name": "Standing Resistance Band Hip Extension",
+      "description": "Face a secure low band anchor with the loop around one ankle.",
+      "primary_muscles": [
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "hinge",
+      "is_unilateral": true,
+      "instructions": "Face a secure low band anchor with the loop around one ankle. Hold a support and take the working leg straight back without arching. Return slowly before switching.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/standing-resistance-band-hip-extension",
+      "video_page_url": null
+    },
+    {
+      "slug": "standing-resistance-band-hip-flexion",
+      "name": "Standing Resistance Band Hip Flexion",
+      "description": "Face away from a secure low anchor with the band around one ankle.",
+      "primary_muscles": [
+        "Hip flexor"
+      ],
+      "secondary_muscles": [
+        "Quads",
+        "Abs"
+      ],
+      "equipment": "Resistance band",
+      "movement_pattern": "isolation",
+      "is_unilateral": true,
+      "instructions": "Face away from a secure low anchor with the band around one ankle. Keep your trunk tall as you bring the working knee forward and up. Lower slowly and change legs.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/standing-resistance-band-hip-flexion",
+      "video_page_url": null
+    },
+    {
+      "slug": "step-up-with-knee-drive",
+      "name": "Step-Up with Knee Drive",
+      "description": "Place one foot fully on a stable step.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes",
+        "Hip flexor"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Lower legs",
+        "Posterior thighs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Place one foot fully on a stable step. Push through it to stand and lift your free knee to hip height. Lower under control before changing sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/step-up-with-knee-drive",
+      "video_page_url": null
+    },
+    {
+      "slug": "suitcase-hold",
+      "name": "Suitcase Hold",
+      "description": "Stand upright with a single dumbbell at your side.",
+      "primary_muscles": [
+        "Forearms",
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Back",
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": "Dumbbell",
+      "movement_pattern": "accessory",
+      "is_unilateral": true,
+      "instructions": "Stand upright with a single dumbbell at your side. Keep your shoulders level and hold without leaning or bracing the dumbbell against your leg. Switch sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/suitcase-hold",
+      "video_page_url": null
+    },
+    {
+      "slug": "supine-90-90-hamstring-stretch",
+      "name": "Supine 90-90 Hamstring Stretch",
+      "description": "Lie on your back and support one thigh with your hands so the hip and knee start bent at about ninety degrees.",
+      "primary_muscles": [
+        "Posterior thighs"
+      ],
+      "secondary_muscles": [
+        "Lower legs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": true,
+      "instructions": "Lie on your back and support one thigh with your hands so the hip and knee start bent at about ninety degrees. Gently straighten the knee to a comfortable stretch. Hold and switch legs.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/supine-90-90-hamstring-stretch",
+      "video_page_url": null
+    },
+    {
+      "slug": "suspended-fallout",
+      "name": "Suspended Fallout",
+      "description": "Face away from the anchor and lean into the handles.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [
+        "Chest",
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": "Suspension Trainer",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Face away from the anchor and lean into the handles. Reach your straight arms overhead while keeping ribs and pelvis aligned. Bring the handles back under your shoulders.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/suspended-fallout",
+      "video_page_url": null
+    },
+    {
+      "slug": "suspended-reverse-crunch",
+      "name": "Suspended Reverse Crunch",
+      "description": "Set both feet into low foot cradles and take a high plank.",
+      "primary_muscles": [
+        "Abs",
+        "Hip flexor"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "equipment": "Suspension Trainer",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Set both feet into low foot cradles and take a high plank. Draw both knees toward your chest without dropping the hips. Return slowly to a straight plank.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/suspended-reverse-crunch",
+      "video_page_url": null
+    },
+    {
+      "slug": "suspended-split-squat",
+      "name": "Suspended Split Squat",
+      "description": "Place your rear foot in a low foot cradle.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Abs",
+        "Lower legs"
+      ],
+      "equipment": "Suspension Trainer",
+      "movement_pattern": "squat",
+      "is_unilateral": true,
+      "instructions": "Place your rear foot in a low foot cradle. Bend the front knee and hip while keeping the planted foot flat. Stand through the front foot before switching sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/suspended-split-squat",
+      "video_page_url": null
+    },
+    {
+      "slug": "suspension-trainer-push-up",
+      "name": "Suspension Trainer Push-Up",
+      "description": "Grip the handles with your feet on the floor.",
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Suspension Trainer",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Grip the handles with your feet on the floor. Keep the body straight and bend the elbows to lower your chest between your hands. Press the handles forward to return.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/suspension-trainer-push-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "towel-assisted-chin-up",
+      "name": "Towel-Assisted Chin-Up",
+      "description": "A unilateral chin-up with adjustable assistance from the opposite hand on a towel.",
+      "primary_muscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Forearms",
+        "Shoulders",
+        "Abs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "pull",
+      "is_unilateral": true,
+      "instructions": "Drape a strong towel over a fixed pull-up bar. Grip the bar with one palm facing you and hold the towel lower with the other hand for assistance. Pull smoothly, then lower with control and switch the bar hand.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/towel-assisted-chin-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "tricep-dips-bench",
+      "name": "Tricep Dips (Bench)",
+      "description": "Dips using a bench",
+      "primary_muscles": [
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "1. Sit on the edge of a sturdy bench or chair with your hands placed next to your hips, fingers pointing forward, gripping the edge.\n\n2. Extend your legs straight out in front of you with heels on the ground, feet hip-width apart; shift your glutes forward off the bench so your body is supported by your hands.\n\n3. Engage your core and bend your elbows to slowly lower your body toward the floor until your elbows are at about 90 degrees.\n\n4. Inhale as you lower, keeping your shoulders down away from your ears and elbows pointing straight back.\n\n5. Exhale as you press through your palms to straighten your arms and lift your body back to the starting position.\n\n6. Pause briefly at the top, squeezing your triceps.\n\n7. Repeat for desired reps, maintaining control throughout.\n\nKey form tips: Keep your back close to the bench (no excessive forward lean); avoid locking elbows at the top or flaring elbows out; stop if you feel shoulder pain. Common mistakes: Letting shoulders shrug up or dipping too low past 90 degrees.",
+      "form_tips": [
+        "Keep your back close to the bench (no excessive forward lean)",
+        "Avoid locking elbows at the top or flaring elbows out",
+        "Stop if you feel shoulder pain"
+      ],
+      "common_mistakes": [
+        "Letting shoulders shrug up or dipping too low past 90 degrees"
+      ],
+      "url": "https://styrki.com/exercise-library/tricep-dips-bench",
+      "video_page_url": null
+    },
+    {
+      "slug": "tricep-pushdown",
+      "name": "Cable Triceps Pushdown",
+      "description": "The Cable Tricep Pushdown is a strength exercise performed on a cable machine where you grip a straight bar or rope attachment and push it downward from shoulder height with straight elbows, fully extending your arms. Its primary purpose is to isolate and strengthen the triceps brachii, enhancing arm size, pressing power, and elbow extension. It benefits athletes, bodybuilders, and general fitness enthusiasts seeking targeted tricep development with minimal joint stress.",
+      "primary_muscles": [
+        "Triceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Cable machine",
+      "movement_pattern": "isolation",
+      "is_unilateral": false,
+      "instructions": "1. Attach a straight bar, V-bar, or rope to a high cable pulley on the cable machine and select an appropriate weight.\n\n2. Stand facing the machine with feet shoulder-width apart, knees slightly bent, and core engaged.\n\n3. Grasp the attachment with an overhand grip, hands slightly wider than shoulder-width, elbows tucked close to your sides and bent at 90 degrees.\n\n4. Lean torso slightly forward from the hips while keeping your back straight and shoulders down.\n\n5. Exhale as you extend your elbows to push the bar down toward your thighs until arms are fully straight, squeezing your triceps.\n\n6. Inhale as you slowly allow your elbows to bend and return the bar to the starting position without letting elbows flare out.\n\n7. Repeat for desired reps, then carefully release the weight.\n\nKey form tips: Keep elbows pinned to your sides throughout—avoid swinging or using momentum. Maintain a neutral spine and controlled tempo. Common mistakes: Flaring elbows, partial range of motion, or arching the back.",
+      "form_tips": [
+        "Keep elbows pinned to your sides throughout—avoid swinging or using momentum",
+        "Maintain a neutral spine and controlled tempo"
+      ],
+      "common_mistakes": [
+        "Flaring elbows",
+        "Partial range of motion",
+        "Arching the back"
+      ],
+      "url": "https://styrki.com/exercise-library/tricep-pushdown",
+      "video_page_url": "https://styrki.com/exercise-library/tricep-pushdown/video"
+    },
+    {
+      "slug": "tuck-jump",
+      "name": "Tuck Jump",
+      "description": "Jump vertically from both feet, drawing your knees up after takeoff.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Lower legs",
+        "Hip flexor",
+        "Abs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "squat",
+      "is_unilateral": false,
+      "instructions": "Jump vertically from both feet, drawing your knees up after takeoff. Land gently on both feet with knees bent, regain balance, then repeat.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/tuck-jump",
+      "video_page_url": null
+    },
+    {
+      "slug": "two-arm-kettlebell-bent-over-row",
+      "name": "Two-Arm Kettlebell Bent-Over Row",
+      "description": "Hold a kettlebell in each hand and hinge forward with soft knees.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Posterior thighs"
+      ],
+      "equipment": "Kettlebell",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Hold a kettlebell in each hand and hinge forward with soft knees. Row both bells toward your hips without standing up, then lower. Log the combined weight of both bells.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/two-arm-kettlebell-bent-over-row",
+      "video_page_url": null
+    },
+    {
+      "slug": "two-foot-hurdle-hop",
+      "name": "Two-Foot Hurdle Hop",
+      "description": "Set low hurdles in a clear lane.",
+      "primary_muscles": [
+        "Quads",
+        "Glutes",
+        "Lower legs"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Posterior thighs"
+      ],
+      "equipment": "Other",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "Set low hurdles in a clear lane. Hop across each barrier from both feet, landing softly with knees bent between hurdles. Start with low heights and regain control if needed.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/two-foot-hurdle-hop",
+      "video_page_url": null
+    },
+    {
+      "slug": "two-hand-landmine-jammer-press",
+      "name": "Two-Hand Landmine Jammer Press",
+      "description": "Fix the bar in a landmine and use a two-hand press handle.",
+      "primary_muscles": [
+        "Shoulders",
+        "Quads",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Chest",
+        "Triceps",
+        "Abs"
+      ],
+      "equipment": "Landmine",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "Fix the bar in a landmine and use a two-hand press handle. From shoulder height, drive through a shallow bend of the knees as you press up and forward. Return slowly between reps.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/two-hand-landmine-jammer-press",
+      "video_page_url": null
+    },
+    {
+      "slug": "wall-drive-drill",
+      "name": "Wall Drive Drill",
+      "description": "Lean into a wall with both arms straight and maintain one line from head to heel.",
+      "primary_muscles": [
+        "Hip flexor",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Quads",
+        "Lower legs"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": true,
+      "instructions": "Lean into a wall with both arms straight and maintain one line from head to heel. Lift one knee and drive it back under you. Alternate sides while keeping your hips in place.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/wall-drive-drill",
+      "video_page_url": null
+    },
+    {
+      "slug": "weighted-decline-sit-ups",
+      "name": "Weighted Decline Sit-Ups",
+      "description": "Weighted Decline Sit-Ups are a bodyweight strength exercise performed on a decline bench where you hold a weight plate or dumbbell against your chest while curling your torso upward against gravity to target the core. The primary purpose is to build abdominal strength and hypertrophy, emphasizing the rectus abdominis and obliques through increased resistance from the decline angle. Ideal for intermediate trainees seeking advanced ab development beyond standard crunches, no additional equipment beyond the bench and optional weight is needed.",
+      "primary_muscles": [
+        "Abs"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": "accessory",
+      "is_unilateral": false,
+      "instructions": "1. Secure your feet under the decline bench pads or have a partner hold them, with your body positioned on a decline angle (head lower than hips).  \n2. Lie back on the bench with your knees bent at 90 degrees, arms crossed over your chest or holding a weight plate against your chest.  \n3. Engage your core by pulling your belly button toward your spine, keeping your lower back slightly arched off the bench.  \n4. Inhale deeply, then exhale as you curl your torso upward, lifting your upper back and shoulders off the bench toward your knees.  \n5. Continue curling until your torso is upright or your chest nears your thighs, squeezing your abs at the top.  \n6. Inhale as you slowly lower your torso back down with control, resisting the decline's pull.  \n7. Repeat for desired reps, maintaining steady breathing (exhale on up, inhale on down).  \n\nKey form tips: Keep movement slow and controlled—avoid momentum or jerking. Do not pull with your hip flexors or round your lower back. If adding weight later, start light to prioritize form. Keep chin tucked and gaze forward. Common mistake: Neck strain from pulling with hands.",
+      "form_tips": [
+        "Keep movement slow and controlled—avoid momentum or jerking",
+        "Do not pull with your hip flexors or round your lower back",
+        "If adding weight later, start light to prioritize form",
+        "Keep chin tucked and gaze forward"
+      ],
+      "common_mistakes": [
+        "Neck strain from pulling with hands"
+      ],
+      "url": "https://styrki.com/exercise-library/weighted-decline-sit-ups",
+      "video_page_url": null
+    },
+    {
+      "slug": "weighted-dips",
+      "name": "Weighted Dips",
+      "description": "Weighted Dips is a bodyweight strength exercise performed by gripping parallel bars or dip stations, lowering your body until your shoulders are below your elbows, and pressing back up, with added weight via a dip belt or chain for increased resistance. It primarily targets the chest, along with the triceps and shoulders, building upper body pressing power and muscle mass. Ideal for intermediate to advanced lifters seeking to enhance pushing strength beyond standard bodyweight dips, using minimal equipment like dip bars.",
+      "primary_muscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondary_muscles": [
+        "Shoulders"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "press",
+      "is_unilateral": false,
+      "instructions": "1. Position yourself between parallel dip bars or on a dip station, gripping the bars with hands slightly wider than shoulder-width, palms facing inward.\n\n2. Bend your knees and lift your feet off the ground, crossing your ankles behind you to hang fully suspended with arms extended straight, shoulders relaxed.\n\n3. Engage your core and retract your shoulder blades, maintaining a slight forward lean from the torso to emphasize chest.\n\n4. Inhale as you slowly bend your elbows, lowering your body until your upper arms are parallel to the ground or you feel a stretch in your chest (about 90-degree elbow angle).\n\n5. Exhale forcefully as you press through your palms, straightening your elbows to drive your body back up to the starting position without locking out the elbows.\n\n6. Pause briefly at the top, then repeat for desired reps, keeping elbows flared slightly outward.\n\nKey form tips: Keep shoulders down away from ears to protect them; avoid excessive forward lean or shrugging to prevent strain. For weighted dips, securely attach a dip belt with plates after mastering bodyweight form. Common mistakes: Flaring elbows too wide (tuck slightly), incomplete range of motion, or bouncing at the bottom.",
+      "form_tips": [
+        "Keep shoulders down away from ears to protect them",
+        "Avoid excessive forward lean or shrugging to prevent strain",
+        "For weighted dips, securely attach a dip belt with plates after mastering bodyweight form"
+      ],
+      "common_mistakes": [
+        "Flaring elbows too wide (tuck slightly)",
+        "Incomplete range of motion",
+        "Bouncing at the bottom"
+      ],
+      "url": "https://styrki.com/exercise-library/weighted-dips",
+      "video_page_url": null
+    },
+    {
+      "slug": "weighted-pull-up",
+      "name": "Weighted Pull-Up",
+      "description": "The Weighted Pull-Up is a bodyweight strength exercise where you hang from a pull-up bar with a weight vest, dip belt, or plates attached, then pull your body upward until your chin passes the bar before lowering controllably. Its primary purpose is to build upper-body pulling power and muscle mass. It mainly targets the latissimus dorsi, rhomboids, traps, and biceps, benefiting advanced trainees seeking to progress beyond standard pull-ups for enhanced back development and grip strength. Equipment required includes a pull-up bar and added weight.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "1. Attach a weight plate or dip belt with desired weight around your waist, securing it firmly with the chain or strap.\n\n2. Grip the pull-up bar with an overhand grip (palms facing away), hands slightly wider than shoulder-width apart.\n\n3. Hang fully from the bar with arms extended straight, shoulders relaxed, core engaged, and feet crossed behind you or straight.\n\n4. Inhale deeply, then exhale as you pull your body up by driving elbows down and squeezing your shoulder blades together.\n\n5. Continue pulling until your chin passes the bar, keeping your body straight without swinging or kipping.\n\n6. Inhale as you slowly lower yourself back to the full hang position with control, resisting the descent.\n\n7. Repeat for desired reps, maintaining steady breathing and tension throughout.\n\nKey form tips: Keep your head neutral (don't look up excessively); avoid shrugging shoulders toward ears; engage lats fully for back focus—common mistakes include momentum swinging or incomplete range of motion.",
+      "form_tips": [
+        "Keep your head neutral (don't look up excessively)",
+        "Avoid shrugging shoulders toward ears",
+        "Engage lats fully for back focus"
+      ],
+      "common_mistakes": [
+        "Momentum swinging or incomplete range of motion"
+      ],
+      "url": "https://styrki.com/exercise-library/weighted-pull-up",
+      "video_page_url": null
+    },
+    {
+      "slug": "weighted-sissy-squat",
+      "name": "Weighted Sissy Squat",
+      "description": "Hold a light plate at your chest and use a stable support with the free hand.",
+      "primary_muscles": [
+        "Quads"
+      ],
+      "secondary_muscles": [
+        "Abs",
+        "Lower legs"
+      ],
+      "equipment": "Plates",
+      "movement_pattern": "squat",
+      "is_unilateral": false,
+      "instructions": "Hold a light plate at your chest and use a stable support with the free hand. Allow your knees forward and heels to rise as you lower, then extend your knees to stand.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/weighted-sissy-squat",
+      "video_page_url": null
+    },
+    {
+      "slug": "wide-grip-cable-lat-pulldown",
+      "name": "Wide-Grip Cable Lat Pulldown",
+      "description": "Sit at a high pulley with your thighs held under the pad.",
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders"
+      ],
+      "equipment": "Cable machine",
+      "movement_pattern": "pull",
+      "is_unilateral": false,
+      "instructions": "Sit at a high pulley with your thighs held under the pad. Take a wide overhand grip and pull down in front of you toward the upper chest. Return with control.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/wide-grip-cable-lat-pulldown",
+      "video_page_url": null
+    },
+    {
+      "slug": "world-s-greatest-stretch",
+      "name": "World's Greatest Stretch",
+      "description": "Step into a long lunge and keep one hand on the ground.",
+      "primary_muscles": [
+        "Hip flexor",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Posterior thighs",
+        "Back",
+        "Quads"
+      ],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": true,
+      "instructions": "Step into a long lunge and keep one hand on the ground. Rotate the other arm toward the ceiling, return, then shift back to a comfortable hamstring stretch. Repeat on both sides.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/world-s-greatest-stretch",
+      "video_page_url": null
+    },
+    {
+      "slug": "wrist-circles",
+      "name": "Wrist Circles",
+      "description": "Hold your hands in front of you and make controlled circles from the wrists.",
+      "primary_muscles": [
+        "Forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": "Body weight",
+      "movement_pattern": null,
+      "is_unilateral": false,
+      "instructions": "Hold your hands in front of you and make controlled circles from the wrists. Keep the forearms still and repeat in the opposite direction.",
+      "form_tips": [],
+      "common_mistakes": [],
+      "url": "https://styrki.com/exercise-library/wrist-circles",
+      "video_page_url": null
+    }
+  ]
+}
