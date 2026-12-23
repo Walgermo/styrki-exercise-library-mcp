@@ -8,7 +8,17 @@ Ask Claude which exercises train a muscle, how to do them, and what to do instea
 /plugin install styrki-exercises --marketplace Walgermo/styrki-exercise-library-mcp
 ```
 
-Then ask, for example: "I have no pull-up bar. What can I do with dumbbells?"
+## Try it
+
+- "I have no barbell. What can I do instead of a barbell row? I have dumbbells."
+- "Give me three calf exercises I can do at home without equipment."
+- "How do I do a Romanian deadlift, and which muscles does it train?"
+
+If Claude answers without links to styrki.com, it did not use the library. Ask it to "use the Styrki exercise library".
+If the server does not connect, check `/mcp` in Claude Code.
+
+Questions, mistakes and security reports: support@styrki.com or the
+[issue list](https://github.com/Walgermo/styrki-exercise-library-mcp/issues).
 
 ## What is in it
 
