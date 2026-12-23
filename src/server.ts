@@ -80,7 +80,7 @@ export function createServer(library: ExerciseLibrary, version: string, skills: 
         limit: z.number().int().min(1).max(25).optional().describe("Default 10."),
       }),
       outputSchema: z.object({ exercises: z.array(z.object(exerciseShape)), truncated: z.boolean(), ...sourceShape }),
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "Search exercises" },
     },
     async (args) => {
       if (!args.query && !args.muscle && !args.equipment && !args.movement_pattern) {
@@ -110,7 +110,7 @@ export function createServer(library: ExerciseLibrary, version: string, skills: 
         }),
         ...sourceShape,
       }),
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "Get one exercise" },
     },
     async ({ exercise }) => {
       const entry = library.find(exercise)
@@ -134,7 +134,7 @@ export function createServer(library: ExerciseLibrary, version: string, skills: 
         alternatives: z.array(z.object(exerciseShape)),
         ...sourceShape,
       }),
-      annotations: READ_ONLY,
+      annotations: { ...READ_ONLY, title: "Find a substitute" },
     },
     async ({ exercise, equipment, limit }) => {
       const original = library.find(exercise)

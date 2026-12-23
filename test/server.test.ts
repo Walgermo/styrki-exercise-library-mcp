@@ -19,7 +19,10 @@ async function call(name: string, args: Record<string, unknown>) {
 test("offers the same three read-only tools as the hosted server", async () => {
   const { tools } = await client.listTools()
   expect(tools.map((t) => t.name).sort()).toEqual(["find_similar_exercises", "get_exercise", "search_exercises"])
-  for (const tool of tools) expect(tool.annotations?.readOnlyHint).toBe(true)
+  for (const tool of tools) {
+    expect(tool.annotations?.readOnlyHint).toBe(true)
+    expect(tool.annotations?.title).toBe(tool.title)
+  }
 })
 
 test("search combines muscle and equipment", async () => {
