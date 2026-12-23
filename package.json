@@ -1,6 +1,6 @@
 {
   "name": "styrki-exercise-library-mcp",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Exercise library for AI assistants: muscles, equipment, instructions and substitutes. MCP server and open JSON data.",
   "mcpName": "com.styrki/exercises",
   "type": "module",

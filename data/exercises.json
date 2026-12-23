@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "date": "2026-12-23",
   "language": "en",
   "license": "CC-BY-4.0",
@@ -4117,7 +4117,7 @@
     {
       "slug": "conan-s-wheel",
       "name": "Conan's Wheel",
-      "description": "Conan's Wheel is a brutal strongman strength exercise where you roll a massive, weighted wheel across the floor or arena, demanding unrelenting core bracing to maintain control under extreme loads. Its primary purpose is to build unbreakable abdominal strength and endurance while forging a rock-solid back for heavy lifting stability. Ideal for advanced strongman athletes or powerlifters seeking functional core power, it requires specialized strongman wheel equipment and targets abs primarily with secondary back engagement.",
+      "description": "Conan's Wheel is a strongman event where you carry the end of a long, loaded bar in the crook of your elbows and walk in a circle. The other end is fixed to a pivot in the middle. The result is how far you get, often measured in degrees, where one full lap is 360. The weight hangs in front of your body, so your abs and back work hard to keep you upright while your legs move you forward. It suits experienced lifters who already carry heavy loads, and it needs a Conan's Wheel or a similar pivoting frame.",
       "primary_muscles": [
         "Abs"
       ],
@@ -4127,14 +4127,16 @@
       "equipment": "Strongman",
       "movement_pattern": "accessory",
       "is_unilateral": false,
-      "instructions": "1. Kneel on a padded surface with the Strongman wheel (ab wheel) directly in front of your knees, gripping the handles firmly with both hands shoulder-width apart.\n\n2. Position your body in a straight plank line from knees to shoulders, core braced, glutes squeezed, and shoulders directly over hands.\n\n3. Inhale deeply, then exhale as you slowly roll the wheel forward by extending your hips and shoulders, keeping your back flat and arms straight.\n\n4. Continue rolling until your body forms a straight line from knees to hips to shoulders (or as far as control allows without sagging).\n\n5. Pause briefly at full extension, maintaining tension in your abs and back.\n\n6. Inhale to prepare, then exhale as you reverse the movement by pulling with your core and rolling the wheel back toward your knees.\n\n7. Return to the starting plank position with control, avoiding any hip rise or lower back arch.\n\nKey form tips: Keep your hips level—don't let them pike up or sag down; move slowly to prioritize control over distance; if form breaks, shorten the roll range; common mistakes include rounding the lower back (tuck pelvis) or rushing the roll (slow it down for strength gains).",
+      "instructions": "1. Load the wheel and check that the path around it is clear.\n\n2. Stand close to the end of the bar and squat down until it rests in the crook of your elbows.\n\n3. Clasp your hands or grip your wrist, and hold the bar tight against your body.\n\n4. Take a deep breath, brace your core, and stand up with your legs until the bar is clear of its support.\n\n5. Walk around the circle in short, quick steps. Keep your chest up and the bar close.\n\n6. Take short breaths and keep your core braced as you walk.\n\n7. When you reach your distance or can no longer stay upright, stop, bend your knees, and lower the bar under control.\n\nKey form tips: Keep the bar high and close to your body. Stand up with your legs, not your back. Start light to get used to the pressure on your arms and chest. Common mistakes: Letting the bar slide down toward the hands; rounding the back as you tire; taking long steps that make the load swing.",
       "form_tips": [
-        "Keep your hips level—don't let them pike up or sag down",
-        "Move slowly to prioritize control over distance",
-        "If form breaks, shorten the roll range"
+        "Keep the bar high and close to your body",
+        "Stand up with your legs, not your back",
+        "Start light to get used to the pressure on your arms and chest"
       ],
       "common_mistakes": [
-        "Rounding the lower back (tuck pelvis) or rushing the roll (slow it down for strength gains)"
+        "Letting the bar slide down toward the hands",
+        "Rounding the back as you tire",
+        "Taking long steps that make the load swing"
       ],
       "url": "https://styrki.com/exercise-library/conan-s-wheel",
       "video_page_url": null

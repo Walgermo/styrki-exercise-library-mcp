@@ -3,6 +3,11 @@
 The version in `data/exercises.json` follows the package version.
 A new major version means a field was removed or changed its meaning.
 
+## 2.0.1 (2026-12-23)
+
+- Conan's Wheel: the description, steps, tips and mistakes described an ab wheel rollout. They now describe the
+  strongman event, where you carry a loaded bar in the crook of your elbows and walk in a circle.
+
 ## 2.0.0 (2026-12-23)
 
 - **New muscle names in the data and the answers.** `Posterior thighs` is now `Hamstrings` or `Adductors`, and

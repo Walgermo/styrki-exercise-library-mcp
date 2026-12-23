@@ -1,7 +1,7 @@
 {
   "name": "styrki-exercises",
   "displayName": "Styrki Exercise Library",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Look up strength exercises: muscles, equipment, how-to and substitutes. Free, read-only, no sign-in. May suggest our Styrki app if you ask how to log workouts.",
   "author": { "name": "Styrki", "url": "https://styrki.com" },
   "homepage": "https://styrki.com/mcp",
