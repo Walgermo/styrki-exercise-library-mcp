@@ -7475,7 +7475,7 @@
     {
       "slug": "heel-walk",
       "name": "Heel Walk",
-      "description": "The Heel Walk is a bodyweight strength exercise where you rise onto your toes and walk forward while maintaining balance on the balls of your feet, emphasizing controlled steps to build endurance and stability. It primarily targets the lower leg muscles, including the calves (gastrocnemius and soleus), tibialis anterior, and intrinsic foot muscles. Ideal for athletes, runners, or anyone seeking to improve ankle strength, posture, and injury prevention in the lower extremities.",
+      "description": "The Heel Walk is a bodyweight exercise where you lift your toes off the floor and walk forward on your heels in small, controlled steps. It trains the tibialis anterior, the muscle on the front of the shin that pulls the toes up. It suits runners, athletes, and anyone who wants stronger shins and better ankle control, and it needs no equipment.",
       "primary_muscles": [
         "Lower legs"
       ],
@@ -7483,14 +7483,16 @@
       "equipment": "Body weight",
       "movement_pattern": "accessory",
       "is_unilateral": false,
-      "instructions": "1. Stand tall with feet hip-width apart, arms at your sides or hands on hips for balance.  \n2. Rise up onto the balls of both feet, lifting heels as high as possible while keeping knees straight.  \n3. Engage your core and look straight ahead.  \n4. Take small steps forward, walking on your toes for 20-30 feet or 30-60 seconds, inhaling steadily through the nose.  \n5. Keep heels elevated throughout each step; exhale through the mouth as you push off with each toe stride.  \n6. Maintain a tall posture without leaning forward or letting knees bend excessively.  \n\nKey form tips: Avoid bouncing or dropping heels between steps—keep tension constant in calves. Shorten distance if form breaks. Common mistakes: Arching the lower back or looking down, which disrupts balance.",
+      "instructions": "1. Stand tall with your feet hip-width apart. Rest your hands on your hips, or stand near a wall for balance.\n\n2. Shift your weight onto your heels and pull your toes up toward your shins, so the front of both feet leaves the floor.\n\n3. Brace your core and look straight ahead.\n\n4. Walk forward on your heels in small steps, with your legs almost straight.\n\n5. Keep your toes as high as you can on every step, and breathe steadily.\n\n6. Continue for 20-30 feet or 30-60 seconds, then lower your toes slowly.\n\nKey form tips: Keep your toes pulled up the whole way. Take short steps and set each heel down softly. Stop when you can no longer hold your toes up. Common mistakes: Letting the toes drop between steps; leaning back or bending at the hips; taking long steps that slam the heels down.",
       "form_tips": [
-        "Avoid bouncing or dropping heels between steps—keep tension constant in calves",
-        "Shorten distance if form breaks"
+        "Keep your toes pulled up the whole way",
+        "Take short steps and set each heel down softly",
+        "Stop when you can no longer hold your toes up"
       ],
       "common_mistakes": [
-        "Arching the lower back or looking down",
-        "Which disrupts balance"
+        "Letting the toes drop between steps",
+        "Leaning back or bending at the hips",
+        "Taking long steps that slam the heels down"
       ],
       "url": "https://styrki.com/exercise-library/heel-walk",
       "video_page_url": null

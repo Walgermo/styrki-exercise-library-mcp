@@ -3,6 +3,11 @@
 The version in `data/exercises.json` follows the package version.
 A new major version means a field was removed or changed its meaning.
 
+## Unreleased
+
+- Heel Walk: the description, steps, tips and mistakes described walking on the toes. They now describe walking on the
+  heels.
+
 ## 1.1.0 (2026-12-23)
 
 - A skill, `finding-exercises`, that teaches an assistant how to use the tools. The server hands it out to apps that
