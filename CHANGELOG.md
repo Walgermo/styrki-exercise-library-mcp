@@ -9,6 +9,7 @@ A new major version means a field was removed or changed its meaning.
   support skills over MCP.
 - Two resources: the words the filters understand, and every exercise by its id.
 - A Claude plugin with the skill and the hosted server.
+- Answers no longer carry a text about the Styrki app and store links (`app`).
 - The exercise data has not changed.
 
 ## 1.0.0 (2026-12-23)

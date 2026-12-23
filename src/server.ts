@@ -23,7 +23,6 @@ const exerciseShape = {
 }
 const sourceShape = {
   source: z.object({ name: z.string(), url: z.string() }),
-  app: z.object({ about: z.string(), ios_url: z.string(), android_url: z.string() }),
 }
 
 const summary = (e: Exercise) => ({
