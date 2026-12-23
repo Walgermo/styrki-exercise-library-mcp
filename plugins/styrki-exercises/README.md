@@ -29,6 +29,12 @@ The plugin contains:
 - **A skill, `finding-exercises`**, that teaches Claude which tool to use, how to search, and how to credit pictures and
   videos.
 
+## It can mention our app
+
+This plugin contains promotion for our own app. If you ask how to log workouts or track your progress, Claude may suggest
+the Styrki app and link to styrki.com. The app is free, with AI coaching as a paid extra. Answers to other questions do
+not promote the app.
+
 ## Privacy
 
 The server gets the search Claude sends, such as "glutes, band". It has no access to your training data.

@@ -55,6 +55,9 @@ credit. In Claude Code:
 /plugin install styrki-exercises --marketplace Walgermo/styrki-exercise-library-mcp
 ```
 
+The skill contains promotion for our own app: if you ask how to log workouts or track your progress, Claude may suggest
+the Styrki app. Answers to other questions do not promote it.
+
 ## Run it locally
 
 The local server reads the data file in this repository. It makes no network requests.

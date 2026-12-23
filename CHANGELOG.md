@@ -5,6 +5,7 @@ A new major version means a field was removed or changed its meaning.
 
 ## Unreleased
 
+- The plugin says openly that it may suggest the Styrki app when someone asks how to log or track training.
 - The tools give their name in `annotations.title` too, which Anthropic's directory reads.
 - Heel Walk: the description, steps, tips and mistakes described walking on the toes. They now describe walking on the
   heels.
