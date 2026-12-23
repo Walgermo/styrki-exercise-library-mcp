@@ -92,7 +92,7 @@ and [Hip Abduction Against Band](https://styrki.com/exercise-library/hip-abducti
 > Lie with your upper back on the floor and a padded bar across your hips. Drive through your feet to extend your hips.
 > Lower until your hips return to the floor.
 >
-> Main muscle: glutes. Also works: posterior thighs, quads and abs.
+> Main muscle: glutes. Also works: hamstrings, quads and abs.
 > [Barbell Glute Bridge](https://styrki.com/exercise-library/barbell-glute-bridge?utm_source=github)
 
 ## Tools
@@ -139,9 +139,6 @@ const chest = exercises.filter((e) => e.primary_muscles.includes("Chest"))
 | `instructions` | How to do it, as text |
 | `form_tips`, `common_mistakes` | Lists taken from the instructions. Empty when there are none. |
 | `url`, `video_page_url` | The exercise's page and video page on styrki.com |
-
-In the data, hamstrings are called `Posterior thighs` and calves are called `Lower legs`. The search tool understands
-both.
 
 ## Limits
 

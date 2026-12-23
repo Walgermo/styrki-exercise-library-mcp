@@ -2,13 +2,12 @@
 
 ## Muscles
 
-Names in the results: Abs, Back, Biceps, Chest, Forearms, Glutes, Hip flexor, Lower legs, Neck, Posterior thighs,
-Quads, Shoulders, Triceps.
+Names in the results: Abs, Adductors, Back, Biceps, Calves, Chest, Forearms, Glutes, Hamstrings, Hip flexor,
+Neck, Quads, Shins, Shoulders, Triceps.
 
 | Everyday word | Name in the results |
 |---|---|
-| hamstrings | Posterior thighs |
-| calves | Lower legs |
+| inner thighs | Adductors |
 | core | Abs |
 | lats | Back |
 

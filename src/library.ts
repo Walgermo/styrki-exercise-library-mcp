@@ -63,7 +63,7 @@ export class ExerciseLibrary {
   }
 
   /** Exercises that share a main muscle, best match first. */
-  similar(original: Exercise, equipment?: string, limit = 8): Exercise[] {
+  similar(original: Exercise, equipment?: string, limit = 8): { exercises: Exercise[]; truncated: boolean } {
     const score = (e: Exercise) =>
       100 * shared(e.primary_muscles, original.primary_muscles) +
       25 * shared(e.secondary_muscles, original.primary_muscles) +
@@ -71,9 +71,9 @@ export class ExerciseLibrary {
       (e.movement_pattern === original.movement_pattern ? 50 : 0) +
       (e.equipment === original.equipment ? 10 : 0) +
       (e.is_unilateral === original.is_unilateral ? 5 : 0)
-    return this.exercises
+    const hits = this.exercises
       .filter((e) => e !== original && shared(e.primary_muscles, original.primary_muscles) > 0 && matchesEquipment(e, equipment))
       .sort((a, b) => score(b) - score(a) || a.name.localeCompare(b.name))
-      .slice(0, limit)
+    return { exercises: hits.slice(0, limit), truncated: hits.length > limit }
   }
 }

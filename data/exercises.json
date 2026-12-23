@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "2.0.0",
   "date": "2026-12-23",
   "language": "en",
   "license": "CC-BY-4.0",
@@ -42,7 +42,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -85,7 +85,7 @@
       "name": "Ankle Rolls",
       "description": "Ankle Rolls is a simple bodyweight exercise involving controlled circular rotations of the ankles in both directions while seated or standing, aimed at enhancing ankle mobility, stability, and flexibility. It primarily targets the lower leg muscles, including the calves, tibialis anterior, and surrounding stabilizers. Ideal for athletes, runners, or anyone recovering from ankle injuries to prevent sprains and improve joint range of motion.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -237,9 +237,9 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Triceps",
-        "Lower legs",
+        "Calves",
         "Chest",
         "Shoulders",
         "Back",
@@ -346,7 +346,7 @@
       "primary_muscles": [
         "Glutes",
         "Back",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
         "Biceps",
@@ -408,7 +408,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
         "Back",
         "Shoulders"
@@ -963,7 +963,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -991,7 +991,7 @@
         "Shoulders"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Triceps",
         "Abs"
@@ -1066,7 +1066,7 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs",
+        "Hamstrings",
         "Forearms",
         "Quads"
       ],
@@ -1120,7 +1120,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -1257,7 +1257,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -1282,7 +1282,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Abs"
       ],
@@ -1300,7 +1300,7 @@
       "name": "Barbell Good Morning",
       "description": "The Barbell Good Morning is a strength exercise where a barbell is placed across the upper back and traps, and the lifter hinges at the hips to lower their torso forward while keeping the back straight, then returns to standing. Its primary purpose is to build posterior chain power and strengthen the glutes through hip extension. It mainly targets the glutes, with secondary emphasis on the posterior thighs (hamstrings) and back, making it ideal for athletes, powerlifters, and those improving squat or deadlift performance; a barbell and rack are required.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Glutes"
       ],
       "secondary_muscles": [
@@ -1332,7 +1332,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Shoulders",
         "Back"
       ],
@@ -1363,7 +1363,7 @@
       "secondary_muscles": [
         "Abs",
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Barbell",
       "movement_pattern": "squat",
@@ -1416,7 +1416,7 @@
       ],
       "secondary_muscles": [
         "Quads",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Barbell",
       "movement_pattern": "hinge",
@@ -1482,9 +1482,9 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
-        "Lower legs",
+        "Calves",
         "Back"
       ],
       "equipment": "Barbell",
@@ -1505,7 +1505,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Barbell",
       "movement_pattern": "squat",
@@ -1623,7 +1623,7 @@
       "name": "Barbell Romanian Deadlift",
       "description": "The Barbell Romanian Deadlift is a hip-hinge strength exercise that emphasizes controlled lowering of a barbell from standing to mid-shin level while maintaining a flat back, targeting the posterior chain for power and stability. It primarily works the hamstrings, glutes, and lower back, with secondary engagement of the core and upper back. Ideal for athletes, powerlifters, and those building posterior strength, it requires just a barbell and plates to enhance hip mobility and deadlift performance.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Glutes",
         "Back"
       ],
@@ -1649,7 +1649,7 @@
       "name": "Barbell Seated Calf Raise",
       "description": "The Barbell Seated Calf Raise is a strength exercise performed by sitting on a bench with a barbell across your thighs, then raising your heels off the floor by contracting your calves. Its primary purpose is to build strength and size in the soleus muscle of the lower legs, complementing standing variations that target the gastrocnemius. It benefits athletes, bodybuilders, and anyone seeking balanced calf development, requiring only a barbell and stable bench or blocks.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Barbell",
@@ -1730,8 +1730,8 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Lower legs",
-        "Posterior thighs",
+        "Calves",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -1754,7 +1754,7 @@
       "name": "Barbell Standing Calf Raise",
       "description": "The Barbell Standing Calf Raise is a strength exercise where you position a barbell across your upper back, stand with feet hip-width apart, and rise onto your toes by contracting your calves before lowering slowly. Its primary purpose is to build strength and size in the lower legs, targeting the gastrocnemius and soleus muscles. Ideal for athletes, bodybuilders, or anyone seeking improved calf power and ankle stability, it requires only a barbell and optional rack or blocks for elevation.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Barbell",
@@ -1807,9 +1807,9 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Barbell",
       "movement_pattern": "squat",
@@ -1826,7 +1826,7 @@
       "description": "The Barbell Stiff-Legged Deadlift is a strength exercise where you hinge at the hips with slightly bent knees to lower a barbell toward the floor and return to standing, emphasizing a straight back and controlled motion. Its primary purpose is to build posterior chain power and improve hip hinge mechanics for better athletic performance and injury prevention. It mainly targets the glutes, hamstrings (posterior thighs), and lower back, making it ideal for intermediate lifters seeking to strengthen their backside without heavy spinal loading.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [
@@ -1854,7 +1854,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
         "Back",
         "Forearms"
@@ -1935,7 +1935,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Barbell",
       "movement_pattern": "squat",
@@ -2068,7 +2068,7 @@
       "secondary_muscles": [
         "Glutes",
         "Triceps",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Strongman",
       "movement_pattern": "accessory",
@@ -2108,7 +2108,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Machine",
       "movement_pattern": "squat",
@@ -2209,7 +2209,7 @@
       "name": "Bent-Knee Wall Calf Stretch",
       "description": "Place both hands on a wall and step one foot back with its heel down.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -2280,7 +2280,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -2306,7 +2306,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Back"
       ],
@@ -2336,7 +2336,7 @@
       ],
       "secondary_muscles": [
         "Quads",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -2364,7 +2364,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -2414,7 +2414,7 @@
       "name": "Bodyweight Leg Curl",
       "description": "The Bodyweight Leg Curl is a strength exercise performed lying face down, where you bend your knees to curl your heels toward your glutes using only your body weight, then slowly lower them. Its primary purpose is to build strength and improve control in the posterior thighs, particularly the hamstrings. This no-equipment movement benefits beginners, home trainers, and athletes seeking to enhance lower-body posterior chain power and knee stability.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -2441,9 +2441,9 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -2463,9 +2463,9 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -2514,7 +2514,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Hip flexor"
       ],
       "equipment": "Body weight",
@@ -2543,7 +2543,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -2571,7 +2571,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -2597,7 +2597,7 @@
         "Chest"
       ],
       "secondary_muscles": [
-        "Lower legs",
+        "Calves",
         "Triceps",
         "Shoulders",
         "Abs"
@@ -2645,7 +2645,7 @@
       "name": "Butterfly Pose",
       "description": "The Butterfly Pose, also known as Baddha Konasana, is a bodyweight yoga stretch where you sit with the soles of your feet together, knees bent outward, and gently press your knees toward the floor using your hands or elbows. Its primary purpose is to improve flexibility and open the hips while targeting the posterior thighs (hamstrings), inner thighs, and groin muscles. This restorative stretch benefits athletes, desk workers, or anyone with tight hips from prolonged sitting, promoting better mobility and reducing injury risk.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -3117,7 +3117,7 @@
       "name": "Cable Machine Hip Adduction",
       "description": "Cable Machine Hip Adduction is a strength exercise performed on a cable machine where you stand with one leg attached to the low cable pulley via an ankle strap and pull the leg across the body's midline toward the opposite side. Its primary purpose is to strengthen hip adductors for improved lateral stability, injury prevention, and enhanced athletic performance in sports involving quick directional changes. It mainly targets the posterior thighs and inner thigh muscles, benefiting athletes, runners, and anyone seeking balanced lower body development; no additional equipment beyond the cable machine is needed.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "secondary_muscles": [],
       "equipment": "Cable machine",
@@ -3164,7 +3164,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Cable machine",
       "movement_pattern": "hinge",
@@ -3260,7 +3260,7 @@
       "name": "Cable Romanian Deadlift",
       "description": "A hip hinge against the pull of a low cable, using a rope or short bar.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Glutes"
       ],
       "secondary_muscles": [
@@ -3324,7 +3324,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Cable machine",
@@ -3458,7 +3458,7 @@
       "name": "Calf Raise in Leg Press",
       "description": "The Calf Raise in Leg Press is a machine-based strength exercise where you position your toes on the lower edge of the leg press platform, knees extended, and press through your toes to raise your heels as high as possible before lowering under control. Its primary purpose is to build strength and size in the calves by isolating the gastrocnemius and soleus muscles of the lower legs. It benefits athletes, bodybuilders, or anyone seeking hypertrophy in the calves without needing free weights, offering a stable, high-load option for progressive overload.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Leg Press",
@@ -3481,7 +3481,7 @@
       "name": "Calf Raises (Bodyweight)",
       "description": "Rise up on toes",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -3612,7 +3612,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -3714,7 +3714,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Lower legs",
+        "Calves",
         "Back"
       ],
       "equipment": "Body weight",
@@ -3817,7 +3817,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -3846,7 +3846,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Shoulders",
         "Back"
       ],
@@ -3877,7 +3877,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -3907,7 +3907,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -4069,7 +4069,7 @@
       ],
       "secondary_muscles": [
         "Biceps",
-        "Lower legs",
+        "Calves",
         "Hip flexor"
       ],
       "equipment": "Body weight",
@@ -4147,7 +4147,7 @@
         "Abs"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Body weight",
       "movement_pattern": "accessory",
@@ -4222,10 +4222,10 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs",
+        "Hamstrings",
         "Shoulders",
         "Triceps",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Cardio",
       "movement_pattern": null,
@@ -4245,8 +4245,8 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
-        "Lower legs",
+        "Hamstrings",
+        "Calves",
         "Hip flexor",
         "Shoulders",
         "Triceps",
@@ -4346,7 +4346,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Barbell",
       "movement_pattern": "squat",
@@ -4374,7 +4374,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Dumbbell",
       "movement_pattern": "squat",
@@ -4398,7 +4398,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -4472,7 +4472,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Dumbbell",
@@ -4586,7 +4586,7 @@
       "name": "Deficit Barbell Romanian Deadlift",
       "description": "A Romanian deadlift performed from a low platform to allow a longer controlled range.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Glutes"
       ],
       "secondary_muscles": [
@@ -4612,7 +4612,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -4639,7 +4639,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Chest"
       ],
       "equipment": "Dumbbell",
@@ -4692,7 +4692,7 @@
       "name": "Donkey Calf Raises",
       "description": "Donkey calf raises are a strength exercise performed on a specialized machine where you position your torso over a pad and place the balls of your feet on a block, allowing a partner or weight to load your lower back for resistance as you rise onto your toes. The primary purpose is to build strength and size in the gastrocnemius muscle of the lower legs by emphasizing a stretched position at the bottom of the movement. It benefits athletes, bodybuilders, and anyone seeking calf hypertrophy, requiring access to a donkey calf raise machine.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -4770,7 +4770,7 @@
       "name": "Double-Unders",
       "description": "Double-unders is a high-intensity bodyweight exercise performed by jumping rope while spinning the rope twice under your body per jump, building explosive power, coordination, and cardiovascular endurance. It primarily targets the lower legs, including calves, with secondary engagement of the quads, glutes, and core for stability. Ideal for athletes in CrossFit, boxing, or HIIT training seeking to improve agility and stamina, no equipment beyond a jump rope is needed.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [
         "Forearms"
@@ -4797,10 +4797,10 @@
       "name": "Downward Facing Dog",
       "description": "Downward Facing Dog is a foundational yoga pose performed as a bodyweight exercise, forming an inverted V shape with hands and feet on the ground, hips lifted high, and head relaxed between the arms. Its primary purpose is to stretch and lengthen the posterior thighs (hamstrings) while improving flexibility, shoulder mobility, and overall body alignment. It benefits yogis, athletes seeking recovery, and anyone aiming to counteract sedentary tightness in the lower legs, back, and calves, with no equipment needed beyond a mat.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
-        "Lower legs",
+        "Calves",
         "Back"
       ],
       "equipment": "Body weight",
@@ -4855,7 +4855,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs",
         "Forearms"
@@ -4901,7 +4901,7 @@
       "name": "Dumbbell B-Stance Romanian Deadlift",
       "description": "A staggered-stance hinge that loads the front leg while the back toes help you balance.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Glutes"
       ],
       "secondary_muscles": [
@@ -4928,7 +4928,7 @@
         "Biceps",
         "Forearms",
         "Shoulders",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Dumbbell",
       "movement_pattern": "pull",
@@ -4948,7 +4948,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Dumbbell",
@@ -5017,7 +5017,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Shoulders",
         "Forearms"
@@ -5105,7 +5105,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -5236,7 +5236,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Dumbbell",
       "movement_pattern": "hinge",
@@ -5284,7 +5284,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Dumbbell",
       "movement_pattern": "squat",
@@ -5448,7 +5448,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Dumbbell",
       "movement_pattern": "squat",
@@ -5543,7 +5543,7 @@
       "name": "Dumbbell Romanian Deadlift",
       "description": "The Dumbbell Romanian Deadlift is a hip-hinge strength exercise that targets the posterior chain by lowering dumbbells toward the ground while maintaining a flat back and pushing hips back. Its primary purpose is to build glute strength and power, with secondary emphasis on the posterior thighs (hamstrings) and back muscles. Ideal for athletes, lifters, or anyone seeking improved posterior chain development, it requires only a pair of dumbbells and suits intermediate trainees focusing on hip extension and stability.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Glutes",
         "Back"
       ],
@@ -5597,7 +5597,7 @@
       "name": "Dumbbell Seated Single-Leg Calf Raise",
       "description": "A seated calf raise with a dumbbell resting on one thigh.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Dumbbell",
@@ -5694,7 +5694,7 @@
       "secondary_muscles": [
         "Back",
         "Abs",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -5724,9 +5724,9 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Dumbbell",
       "movement_pattern": "squat",
@@ -5746,7 +5746,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Dumbbell",
@@ -5771,7 +5771,7 @@
       "name": "Dumbbell Standing Calf Raise",
       "description": "The Dumbbell Standing Calf Raise is a strength exercise that targets the calf muscles by having you stand with a dumbbell in each hand, feet shoulder-width apart, and rise onto your toes by contracting the calves before lowering slowly. Its primary purpose is to build strength, size, and definition in the gastrocnemius and soleus muscles of the lower legs. It's ideal for athletes, runners, or anyone seeking improved ankle stability and lower body power, requiring only dumbbells and no other equipment.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Dumbbell",
@@ -5821,8 +5821,8 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
-        "Lower legs",
+        "Hamstrings",
+        "Calves",
         "Abs"
       ],
       "equipment": "Dumbbell",
@@ -5843,7 +5843,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Dumbbell",
@@ -5892,7 +5892,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Dumbbell",
       "movement_pattern": "squat",
@@ -5960,7 +5960,7 @@
       "name": "Dynamic Copenhagen Plank",
       "description": "The Dynamic Copenhagen Plank is a bodyweight strength exercise that challenges stability by having you support your body on one foot and the top of a bench with the opposite foot, then dynamically lifting and lowering the top leg in a controlled adductor motion. Its primary purpose is to build strength and endurance in the posterior thighs (hamstrings), inner thighs, glutes, and core while improving hip stability and unilateral balance. It's ideal for athletes in sports requiring lateral agility, such as soccer or tennis, and anyone advancing beyond static planks.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "secondary_muscles": [
         "Abs",
@@ -6009,7 +6009,7 @@
       "name": "Eccentric Heel Drop",
       "description": "The Eccentric Heel Drop is a bodyweight strength exercise where you stand on the edge of a step or box, rise onto your toes, then slowly lower your heels below the step level over 3-5 seconds to emphasize the lengthening phase of the calf muscles. It primarily targets the gastrocnemius and soleus in the lower legs, building eccentric strength and resilience. Ideal for runners, athletes, or anyone seeking to improve Achilles tendon durability and prevent calf strains, with no equipment beyond a stable raised surface.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -6087,7 +6087,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -6114,7 +6114,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -6144,7 +6144,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Forearms"
       ],
       "equipment": "Barbell",
@@ -6253,7 +6253,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -6370,7 +6370,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "isolation",
@@ -6493,7 +6493,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -6685,7 +6685,7 @@
       "name": "Frog Pose",
       "description": "Frog Pose is a deep bodyweight stretch that involves kneeling on the floor with knees wide apart, shins parallel to the hips, and lowering the torso forward between the legs to open the inner thighs and hips. Its primary purpose is to enhance flexibility in the posterior thighs (hamstrings), adductors, and hip rotators, improving mobility for activities like squatting or yoga. Ideal for athletes, yogis, or anyone with tight hips or hamstrings seeking better lower-body range of motion without equipment.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -6710,7 +6710,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "hinge",
@@ -6790,7 +6790,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Hip flexor"
       ],
       "equipment": "Body weight",
@@ -6867,7 +6867,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "hinge",
@@ -6893,7 +6893,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Resistance band",
       "movement_pattern": "hinge",
@@ -6914,11 +6914,11 @@
       "name": "Glute Ham Raise",
       "description": "The Glute Ham Raise is a strength exercise performed on a specialized machine that anchors the feet and knees while allowing the torso to hinge forward and return via controlled hip and knee extension. Its primary purpose is to build posterior chain strength, targeting the hamstrings, glutes, and lower back for improved hip stability and athletic power. It's ideal for athletes, powerlifters, and those addressing hamstring weaknesses, requiring access to a glute-ham developer machine.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Machine",
       "movement_pattern": "isolation",
@@ -6941,7 +6941,7 @@
       "name": "Good Morning (Stretch)",
       "description": "The Good Morning (Stretch) is a bodyweight exercise performed by standing with feet shoulder-width apart, hinging at the hips to lower the torso forward while keeping legs straight and back flat, then returning to upright. Its primary purpose is to stretch and lengthen the posterior thighs (hamstrings) while improving hip mobility and flexibility. It benefits athletes, fitness enthusiasts, or anyone seeking better posterior chain suppleness, with secondary engagement of the back muscles for stability; no equipment is required.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
         "Back"
@@ -7028,7 +7028,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Machine",
       "movement_pattern": "squat",
@@ -7057,7 +7057,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -7082,7 +7082,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "accessory",
@@ -7105,7 +7105,7 @@
       "name": "Half Splits",
       "description": "Half Splits is a bodyweight stretch performed by kneeling on one knee with the other leg extended straight forward, folding at the hips to lower the torso toward the floor while keeping the back straight. Its primary purpose is to improve flexibility and lengthen the posterior thigh muscles, particularly the hamstrings, on the extended leg. This exercise benefits yoga practitioners, runners, and athletes seeking better hip and hamstring mobility to enhance movement efficiency and reduce injury risk.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -7159,7 +7159,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -7183,7 +7183,7 @@
       "description": "The Hang Power Clean is an explosive strength exercise performed with a loaded barbell from a hanging position above the knees, involving a rapid pull and catch of the bar at the shoulders in a partial-squat \"power\" position (not dropping to full front-squat depth). It primarily targets the glutes for hip drive while secondarily engaging the back muscles for stability and pull. Ideal for athletes in sports requiring quick force production, it requires a barbell and plates, and suits intermediate to advanced trainees focused on Olympic lifting variations.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [
@@ -7215,7 +7215,7 @@
       "description": "The Hang Power Snatch is an explosive Olympic weightlifting movement performed from a hanging position above the knees, involving a rapid hip drive to pull the barbell overhead into a partial squat catch. Its primary purpose is to build power, speed, and strength through triple extension of the ankles, knees, and hips. It mainly targets the glutes with secondary emphasis on the back muscles, requiring a barbell or dumbbells rather than body weight alone, and benefits athletes seeking improved athletic performance and explosiveness.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [
@@ -7251,7 +7251,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "equipment": "Barbell",
@@ -7455,7 +7455,7 @@
       "name": "Heel Raise",
       "description": "The heel raise is a bodyweight strength exercise where you stand tall and rise onto your toes by contracting your calves, then lower slowly for control. Its primary purpose is to build strength, endurance, and definition in the lower legs, targeting the gastrocnemius and soleus muscles. Ideal for athletes, runners, or anyone seeking improved ankle stability and calf power, it requires no equipment beyond a flat surface or step for added range.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -7477,7 +7477,7 @@
       "name": "Heel Walk",
       "description": "The Heel Walk is a bodyweight exercise where you lift your toes off the floor and walk forward on your heels in small, controlled steps. It trains the tibialis anterior, the muscle on the front of the shin that pulls the toes up. It suits runners, athletes, and anyone who wants stronger shins and better ankle control, and it needs no equipment.",
       "primary_muscles": [
-        "Lower legs"
+        "Shins"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -7506,7 +7506,7 @@
       ],
       "secondary_muscles": [
         "Quads",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "accessory",
@@ -7569,7 +7569,7 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Lower legs",
+        "Calves",
         "Glutes"
       ],
       "equipment": "Body weight",
@@ -7654,7 +7654,7 @@
       "name": "Hip Adduction Against Band",
       "description": "Hip Adduction Against Band is a strength exercise performed by placing a resistance band around the ankles or thighs and squeezing the legs together against its tension, targeting the inner thighs for adduction strength. It primarily works the adductor muscles of the posterior thighs, enhancing hip stability and inward leg power. Ideal for athletes in sports requiring lateral movement, runners preventing imbalances, or anyone building lower body resilience, using just a resistance band.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "secondary_muscles": [],
       "equipment": "Resistance band",
@@ -7678,7 +7678,7 @@
       "name": "Hip Adduction Machine",
       "description": "Sit tall with the pads against the inside of your thighs.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -7698,7 +7698,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Body weight",
@@ -7725,7 +7725,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Machine",
@@ -7753,7 +7753,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Resistance band",
@@ -7848,10 +7848,10 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "hinge",
@@ -7896,7 +7896,7 @@
       "name": "Hurdler Stretch",
       "description": "The Hurdler Stretch is a bodyweight flexibility exercise where you sit with one leg extended straight and the other foot tucked against the inner thigh, then lean forward over the straight leg to elongate the posterior thigh. Its primary purpose is to improve hamstring flexibility and hip mobility while reducing tightness in the back of the thighs. It benefits runners, athletes, and anyone seeking better lower body range of motion, with no equipment required beyond a mat for comfort.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -7971,12 +7971,12 @@
       "name": "Inchworm",
       "description": "Hinge forward, put your hands down, and walk them out to a high plank.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "secondary_muscles": [
         "Shoulders",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": null,
@@ -8164,8 +8164,8 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
-        "Lower legs",
+        "Hamstrings",
+        "Calves",
         "Abs"
       ],
       "equipment": "Cardio",
@@ -8282,7 +8282,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Barbell",
       "movement_pattern": "isolation",
@@ -8359,7 +8359,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -8385,7 +8385,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -8441,7 +8441,7 @@
       "description": "The Keg Toss is a strongman event exercise where an athlete explosively lifts a weighted keg from the ground and tosses it up and over a raised bar, building tremendous full-body power and explosive hip drive. It primarily targets the glutes, hamstrings, and back through the initial lift, while engaging the shoulders, arms, and core to control and release the keg overhead. It requires an actual strongman keg (or filled keg-style implement) and a raised bar or crossbar to toss over, and is best suited to strongman competitors and advanced athletes training explosive power.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [],
@@ -8491,7 +8491,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -8525,7 +8525,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Kettlebell",
@@ -8556,7 +8556,7 @@
       ],
       "secondary_muscles": [
         "Triceps",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Abs",
         "Forearms"
@@ -8609,7 +8609,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -8639,7 +8639,7 @@
         "Abs"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms",
         "Shoulders"
@@ -8687,7 +8687,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs"
       ],
@@ -8744,8 +8744,8 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs",
-        "Lower legs"
+        "Hamstrings",
+        "Calves"
       ],
       "equipment": "Kettlebell",
       "movement_pattern": "squat",
@@ -8873,7 +8873,7 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Kettlebell",
       "movement_pattern": "squat",
@@ -8900,7 +8900,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -8931,7 +8931,7 @@
         "Shoulders"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs",
         "Forearms"
@@ -8954,7 +8954,7 @@
         "Back"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Kettlebell",
       "movement_pattern": "hinge",
@@ -9007,7 +9007,7 @@
       "name": "Kettlebell Tibialis Raise",
       "description": "The Kettlebell Tibialis Raise is a targeted strength exercise that involves dorsiflexing the ankles by lifting the toes upward against the resistance of a held kettlebell placed on the top of the foot or shin. Its primary purpose is to strengthen and build the tibialis anterior muscle in the lower legs, improving ankle stability, reducing shin splint risk, and enhancing foot and lower leg resilience. Runners, athletes prone to anterior lower leg strain, and those seeking balanced calf development benefit most from this simple, equipment-minimal movement.",
       "primary_muscles": [
-        "Lower legs"
+        "Shins"
       ],
       "secondary_muscles": [],
       "equipment": "Kettlebell",
@@ -9322,7 +9322,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Landmine",
@@ -9396,7 +9396,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Landmine",
@@ -9521,10 +9521,10 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -9548,11 +9548,11 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -9570,11 +9570,11 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "accessory",
@@ -9613,7 +9613,7 @@
       "name": "Machine Leg Curl",
       "description": "The Machine Leg Curl is a strength exercise performed on a dedicated leg curl machine, where you lie face down and curl your heels toward your glutes by flexing the knees. Its primary purpose is to isolate and strengthen the posterior thighs, particularly the hamstrings, while minimizing involvement from other muscle groups. It benefits athletes, bodybuilders, and general fitness enthusiasts seeking to improve hamstring power, knee stability, and lower body balance, requiring only access to the machine.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -9636,7 +9636,7 @@
       "name": "Leg Curl With Ball",
       "description": "The Leg Curl With Ball is a bodyweight exercise performed lying supine with heels on a stability ball, curling the hips upward by flexing the knees to roll the ball toward the glutes before extending back out. Its primary purpose is to build strength and stability in the posterior thighs, particularly the hamstrings, while engaging the glutes and core. Ideal for beginners to advanced athletes seeking lower-body posterior chain development without equipment, it enhances hamstring power for sports and injury prevention.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Stability Ball",
@@ -9686,7 +9686,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Leg Press",
       "movement_pattern": "squat",
@@ -9710,7 +9710,7 @@
       "name": "Leg Swings (Forward & Backward)",
       "description": "Leg Swings (Forward & Backward) are a dynamic bodyweight stretching exercise where you swing one leg forward and back in a controlled pendulum motion while standing, targeting the posterior thighs (hamstrings) and hip flexors. The primary purpose is to improve hip mobility, enhance range of motion, and prepare these muscles for activity by increasing blood flow and flexibility. Athletes, runners, and anyone with tight hips benefit most, as it reduces injury risk without any equipment needed.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Hip flexor"
       ],
       "secondary_muscles": [],
@@ -9734,7 +9734,7 @@
       "description": "Leg Swings (Side-to-Side) is a dynamic bodyweight stretching exercise where you swing one leg laterally across the body and out to the side while standing, using momentum to improve hip mobility and range of motion. It primarily targets the glutes and posterior thighs (hamstrings), enhancing flexibility and preparing these muscles for activity. Athletes, runners, and anyone with tight hips benefit most, as it reduces injury risk and boosts lower-body performance without any equipment.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -9757,7 +9757,7 @@
       "description": "Legs Up The Wall is a restorative bodyweight stretch where you lie on your back with your legs extended vertically against a wall, forming an L-shape with your body. Its primary purpose is to promote relaxation, improve circulation, and relieve tension after intense lower body workouts. It targets the glutes, posterior thighs (hamstrings), and lower back, benefiting athletes, desk workers, or anyone seeking recovery and flexibility gains with no equipment needed.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [],
@@ -9858,7 +9858,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -10090,7 +10090,7 @@
       "name": "Machine Lying Leg Curl",
       "description": "The Machine Lying Leg Curl is a strength exercise performed on a dedicated leg curl machine where you lie face down and curl your heels toward your glutes by flexing the knees. It primarily targets the posterior thighs, including the hamstrings, to build strength, size, and endurance in the back of the legs while improving knee stability. Ideal for gym-goers seeking isolated hamstring development, it requires no additional bodyweight beyond machine resistance and suits beginners to advanced lifters focusing on lower-body balance.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -10377,7 +10377,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Machine",
       "movement_pattern": "isolation",
@@ -10421,7 +10421,7 @@
       "name": "Machine Calf Raises",
       "description": "Machine Calf Raises is a strength exercise performed on a dedicated calf raise machine, where you position your shoulders or back against the pad, place the balls of your feet on the platform, and raise your heels by contracting your calves against resistance. Its primary purpose is to build strength, size, and endurance in the gastrocnemius and soleus muscles of the lower legs. It benefits athletes, bodybuilders, and anyone seeking to improve lower leg power and stability, especially those needing isolated calf development.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -10811,7 +10811,7 @@
       "primary_muscles": [
         "Abs",
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Medicine Ball",
@@ -10989,7 +10989,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -11017,7 +11017,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -11230,7 +11230,7 @@
       "name": "Nordic Hamstring",
       "description": "The Nordic Hamstring Curl is a bodyweight strength exercise where you kneel with ankles secured, then slowly lower your torso forward from the knees while resisting with the hamstrings, using your hands to catch yourself before fully extending. Its primary purpose is to build eccentric strength in the posterior thighs (hamstrings) to enhance knee stability and reduce injury risk. Ideal for athletes in sports requiring sprinting or explosive movements, it demands no equipment beyond a partner or anchor for the ankles.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
         "Glutes"
@@ -11254,7 +11254,7 @@
       "name": "Nordic Hamstring Eccentric",
       "description": "The Nordic Hamstring Eccentric is a bodyweight strength exercise where you kneel with ankles secured, then slowly lower your torso forward using controlled eccentric contraction of the hamstrings, emphasizing the lowering phase to build strength and resilience. It primarily targets the posterior thighs (hamstrings) while also engaging the glutes and lower back. Ideal for athletes in sports requiring explosive power and injury prevention, such as soccer or sprinting, it enhances hamstring length-tension relationship and reduces strain risk.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
         "Glutes"
@@ -11428,7 +11428,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Shoulders"
       ],
       "equipment": "Kettlebell",
@@ -11553,7 +11553,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "hinge",
@@ -11577,7 +11577,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Body weight",
@@ -11626,7 +11626,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Leg Press",
       "movement_pattern": "squat",
@@ -11649,7 +11649,7 @@
       "name": "One-Legged Lying Leg Curl",
       "description": "The One-Legged Lying Leg Curl is a unilateral strength exercise performed prone on a lying leg curl machine, curling one leg at a time against the machine's resistance pad. Its primary purpose is to isolate and strengthen the posterior thighs, particularly the hamstrings, while improving unilateral stability and balance. This exercise benefits athletes, beginners building single-leg strength, or anyone addressing muscle imbalances, and requires a lying leg curl machine.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -11671,7 +11671,7 @@
       "name": "One-Legged Seated Leg Curl",
       "description": "The One-Legged Seated Leg Curl is a unilateral strength exercise performed on a seated leg curl machine, curling one leg at a time against the machine's resistance pad to target the posterior thighs, primarily the hamstrings. It builds hamstring strength, improves knee stability, and corrects muscle imbalances by isolating one leg at a time. Ideal for beginners to advanced athletes seeking lower-body hypertrophy and injury prevention, it requires a seated leg curl machine.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -11697,7 +11697,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Leg Press",
       "movement_pattern": "squat",
@@ -11810,7 +11810,7 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Posterior thighs",
+        "Adductors",
         "Back"
       ],
       "secondary_muscles": [
@@ -11893,7 +11893,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Forearms"
       ],
@@ -11921,7 +11921,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs"
       ],
@@ -11949,7 +11949,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Barbell",
       "movement_pattern": "hinge",
@@ -12026,7 +12026,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Machine",
       "movement_pattern": "squat",
@@ -12147,7 +12147,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs"
       ],
@@ -12174,7 +12174,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -12349,7 +12349,7 @@
         "Quads"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs",
         "Forearms"
@@ -12440,7 +12440,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -12470,7 +12470,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -12528,7 +12528,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -12583,7 +12583,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Body weight",
@@ -12930,7 +12930,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Barbell",
@@ -13011,8 +13011,8 @@
         "Hip flexor"
       ],
       "secondary_muscles": [
-        "Lower legs",
-        "Posterior thighs"
+        "Calves",
+        "Hamstrings"
       ],
       "equipment": "Resistance band",
       "movement_pattern": "accessory",
@@ -13034,7 +13034,7 @@
       "name": "Resistance Band Calf Raise",
       "description": "Stand on the center of a looped band with both forefeet, holding the ends at your shoulders.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Resistance band",
@@ -13074,7 +13074,7 @@
       "name": "Resistance Band Good Morning",
       "description": "Stand on a looped band and rest the other end across your upper back.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Glutes"
       ],
       "secondary_muscles": [
@@ -13179,8 +13179,8 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Posterior thighs",
-        "Lower legs"
+        "Hamstrings",
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Resistance band",
@@ -13208,7 +13208,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Resistance band",
@@ -13276,7 +13276,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Barbell",
@@ -13421,7 +13421,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Dumbbell",
@@ -13494,7 +13494,7 @@
       "description": "The Reverse Hyperextension is a bodyweight strength exercise performed lying face down on a bench or stable surface, where you lift your legs and hips upward by extending at the hips to target the posterior chain. Its primary purpose is to strengthen and isolate the glutes, hamstrings (posterior thighs), and lower back while improving hip extension power and spinal stability. It benefits athletes, lifters recovering from lower back issues, and anyone seeking to enhance posterior chain development without equipment.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [],
@@ -13523,7 +13523,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -13715,7 +13715,7 @@
         "Quads",
         "Glutes",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Shoulders",
         "Back"
       ],
@@ -13819,7 +13819,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs"
       ],
@@ -13850,7 +13850,7 @@
         "Back"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
         "Forearms",
         "Biceps"
@@ -13873,7 +13873,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
         "Back"
       ],
@@ -13994,7 +13994,7 @@
         "Back"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Barbell",
@@ -14147,7 +14147,7 @@
       "name": "Seated Calf Raise",
       "description": "The Seated Calf Raise is a machine-based strength exercise that targets the soleus muscle in the lower legs, performed by sitting in a seated calf raise machine with knees pinned under a padded lever and pressing through the balls of your feet to lift the weight stack as high as possible before lowering slowly. Its primary purpose is to build calf endurance and size, particularly in the deeper soleus fibers that contribute to ankle stability and push-off power. Ideal for lifters of all levels wanting isolated lower-leg development, it requires a seated calf raise machine.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -14234,7 +14234,7 @@
       "name": "Seated Forward Fold",
       "description": "The Seated Forward Fold is a bodyweight stretching exercise where you sit with legs extended and hinge at the hips to fold forward, reaching toward your feet. Its primary purpose is to improve flexibility and elongate tight muscles after workouts or for daily mobility. It mainly targets the posterior thighs (hamstrings) and back, benefiting athletes, desk workers, or anyone seeking better hamstring length and lower back relief.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [],
@@ -14308,7 +14308,7 @@
       "name": "Seated Leg Curl",
       "description": "The Seated Leg Curl is a machine-based strength exercise performed seated in a leg curl machine, curling the lower leg pad toward your glutes by contracting the hamstrings, which are the primary muscles worked with secondary engagement of the calves. It strengthens the back of the legs, improves knee stability, and enhances hip extension power. Ideal for lifters at any level wanting isolated posterior chain development, it requires a seated leg curl machine and is typically performed for 2-3 sets of 10-15 reps.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -14334,7 +14334,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Leg Press",
       "movement_pattern": "squat",
@@ -14383,10 +14383,10 @@
       "name": "Seated Resistance Band Leg Curl",
       "description": "A one-leg hamstring curl using a stable bench and a resistance band fixed to a low anchor.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Resistance band",
       "movement_pattern": "isolation",
@@ -14452,7 +14452,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -14548,7 +14548,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -14570,7 +14570,7 @@
       "name": "Side Lunges Stretch",
       "description": "The Side Lunges Stretch is a bodyweight, unilateral exercise that involves stepping laterally into a deep lunge position while keeping one leg extended straight, then shifting weight to stretch the inner thigh and posterior chain. Its primary purpose is to improve hip mobility, flexibility in the posterior thighs (hamstrings), and groin muscles, enhancing lateral movement and reducing injury risk. Athletes, fitness enthusiasts, or anyone with tight hips benefit most from this simple, equipment-free stretch performed on one side at a time.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -14786,8 +14786,8 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs",
-        "Lower legs"
+        "Hamstrings",
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -14804,7 +14804,7 @@
       "description": "The Single Leg Deadlift with Kettlebell is a unilateral strength exercise that enhances balance, stability, and posterior chain power by hinging at the hips on one leg while holding a kettlebell. It primarily targets the glutes, hamstrings, and back muscles, improving unilateral strength and reducing imbalances. Ideal for athletes, runners, or anyone seeking functional lower body development, it requires only a kettlebell and demands proper form to avoid strain.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [
@@ -14834,10 +14834,10 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Body weight",
@@ -14856,11 +14856,11 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -14877,7 +14877,7 @@
       "description": "Single Leg Lifts is a bodyweight, unilateral exercise that involves lying on your back, lifting one straight leg upward to stretch and activate the glutes and posterior thighs (hamstrings), then lowering it with control. Its primary purpose is to improve hip mobility, strengthen the posterior chain, and enhance single-leg stability through a deep stretch. Beginners, runners, and those rehabbing hip or glute imbalances benefit most, as it corrects asymmetries without equipment.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -14899,7 +14899,7 @@
       "name": "Single Leg Romanian Deadlift",
       "description": "The Single Leg Romanian Deadlift is a bodyweight unilateral strength exercise that involves hinging at the hips on one leg while extending the other behind you, lowering your torso toward the ground before returning to standing. Its primary purpose is to build posterior chain strength, enhance balance, and correct muscle imbalances. It mainly targets the glutes, hamstrings (posterior thighs), and back, benefiting athletes, runners, and anyone seeking improved stability and unilateral power.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Glutes",
         "Back"
       ],
@@ -14983,7 +14983,7 @@
         "Triceps",
         "Shoulders",
         "Glutes",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Cardio",
       "movement_pattern": null,
@@ -15001,7 +15001,7 @@
       "primary_muscles": [
         "Abs",
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Triceps",
         "Shoulders",
         "Back"
@@ -15033,7 +15033,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Strongman",
       "movement_pattern": "pull",
@@ -15056,8 +15056,8 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Posterior thighs",
-        "Lower legs"
+        "Hamstrings",
+        "Calves"
       ],
       "secondary_muscles": [
         "Shoulders",
@@ -15092,7 +15092,7 @@
         "Biceps",
         "Forearms",
         "Shoulders",
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Strongman",
@@ -15133,11 +15133,11 @@
       "name": "Sliding Hamstring Curl",
       "description": "Lie on your back with heels on sliders or towels that glide.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
         "Glutes",
-        "Lower legs",
+        "Calves",
         "Abs"
       ],
       "equipment": "Other",
@@ -15208,7 +15208,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Smith Machine",
@@ -15233,7 +15233,7 @@
       "name": "Smith Machine Calf Raise",
       "description": "The Smith Machine Calf Raise is a strength exercise performed on a Smith machine, where you position your toes on a raised platform under the barbell and rise onto your calves by pushing through the balls of your feet. Its primary purpose is to build strength and size in the gastrocnemius and soleus muscles of the lower legs while minimizing balance demands due to the machine's fixed track. It benefits athletes, bodybuilders, and anyone seeking isolated calf development, requiring only a Smith machine and optional platform.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Smith Machine",
@@ -15290,7 +15290,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Smith Machine",
@@ -15342,7 +15342,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs"
       ],
@@ -15372,7 +15372,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Smith Machine",
@@ -15453,7 +15453,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Smith Machine",
@@ -15503,7 +15503,7 @@
       "name": "Smith Machine Reverse Calf Raise",
       "description": "Use a stable raised platform with heels supported and toes free.",
       "primary_muscles": [
-        "Lower legs"
+        "Shins"
       ],
       "secondary_muscles": [],
       "equipment": "Smith Machine",
@@ -15550,7 +15550,7 @@
       "description": "The Smith Machine Romanian Deadlift is a strength exercise performed on a guided barbell track, involving a hip hinge from standing to lower the bar toward the shins while keeping legs slightly bent and back straight. Its primary purpose is to build posterior chain power and hypertrophy by emphasizing the eccentric phase. It targets the glutes, hamstrings (posterior thighs), and back, making it ideal for intermediate lifters seeking safer deadlift variations with reduced balance demands; equipment needed is just a Smith machine and barbell.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [
@@ -15630,7 +15630,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs"
       ],
@@ -15685,7 +15685,7 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [
@@ -15715,7 +15715,7 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Posterior thighs",
+        "Adductors",
         "Back"
       ],
       "secondary_muscles": [
@@ -15777,7 +15777,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -15805,7 +15805,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -15987,7 +15987,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -16042,7 +16042,7 @@
       "secondary_muscles": [
         "Abs",
         "Forearms",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -16070,8 +16070,8 @@
         "Hip flexor"
       ],
       "secondary_muscles": [
-        "Lower legs",
-        "Posterior thighs"
+        "Calves",
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "accessory",
@@ -16102,7 +16102,7 @@
         "Abs",
         "Forearms",
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Barbell",
@@ -16187,7 +16187,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Stability Ball",
@@ -16271,10 +16271,10 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Body weight",
@@ -16363,7 +16363,7 @@
       "name": "Standing Calf Raise",
       "description": "The Standing Calf Raise is a machine-based strength exercise that involves rising onto the balls of your feet against loaded resistance to target the calves. Its primary purpose is to build strength, size, and endurance in the gastrocnemius and soleus muscles of the lower legs. Ideal for athletes, runners, or anyone seeking improved ankle stability and lower body power, it requires a standing calf raise machine with shoulder pads and a foot platform.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -16387,7 +16387,7 @@
       "name": "Standing Forward Fold",
       "description": "The Standing Forward Fold is a bodyweight stretch where you stand with feet hip-width apart, hinge at the hips, and let your upper body fold forward toward the floor with knees slightly bent as needed. Its primary purpose is to elongate and release tension in the posterior chain. It mainly targets the posterior thighs (hamstrings) and back muscles, benefiting anyone seeking improved flexibility, spinal decompression, or recovery from lower body workouts.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [],
@@ -16521,7 +16521,7 @@
       "name": "Standing Leg Curl",
       "description": "The Standing Leg Curl is a machine-based exercise that isolates the hamstrings by curling one leg's heel toward the glute against resistance from a padded lever. It primarily targets the hamstrings to build strength, improve knee stability, and enhance posterior chain power. Ideal for beginners, home trainers, or those rehabbing lower body injuries seeking unilateral balance and endurance, it requires a standing leg curl machine with an adjustable ankle pad.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -16593,7 +16593,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs"
       ],
       "equipment": "Resistance band",
@@ -16709,7 +16709,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -16739,8 +16739,8 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Lower legs",
-        "Posterior thighs"
+        "Calves",
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -16836,7 +16836,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Barbell",
       "movement_pattern": "hinge",
@@ -16860,7 +16860,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -16888,7 +16888,7 @@
         "Back"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Body weight",
       "movement_pattern": "isolation",
@@ -16909,10 +16909,10 @@
       "name": "Supine 90-90 Hamstring Stretch",
       "description": "Lie on your back and support one thigh with your hands so the hip and knee start bent at about ninety degrees.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": null,
@@ -16997,9 +16997,9 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Suspension Trainer",
       "movement_pattern": "squat",
@@ -17112,9 +17112,9 @@
         "Shoulders"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
-        "Lower legs",
+        "Calves",
         "Triceps"
       ],
       "equipment": "Barbell",
@@ -17142,9 +17142,9 @@
         "Shoulders"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Abs",
-        "Lower legs",
+        "Calves",
         "Triceps"
       ],
       "equipment": "Barbell",
@@ -17166,7 +17166,7 @@
       "name": "Tib Bar Raise",
       "description": "The Tib Bar Raise is a strength exercise performed on a dedicated tibialis machine, where you sit with your heels anchored on the machine's base and your toes hooked under a weighted lever bar, then lift the bar by dorsiflexing your ankles. It primarily strengthens the tibialis anterior in the front of the lower leg, improving ankle stability, dorsiflexion power, and resilience against shin splints and other lower-leg injuries. Ideal for runners, athletes, and lifters seeking balanced calf-to-shin development, it requires a tibialis raise machine loaded with the appropriate weight.",
       "primary_muscles": [
-        "Lower legs"
+        "Shins"
       ],
       "secondary_muscles": [],
       "equipment": "Machine",
@@ -17188,7 +17188,7 @@
       "name": "Tibialis Band Pull",
       "description": "The Tibialis Band Pull is a strength exercise that targets the tibialis anterior muscle in the lower legs by using a resistance band looped around the foot and anchored in front of you, pulling the toes upward against resistance while seated. Its primary purpose is to strengthen the shin muscles, improve ankle stability, and prevent imbalances that contribute to shin splints or foot drop. It's ideal for runners, athletes, and anyone seeking better lower leg resilience, requiring only a resistance band.",
       "primary_muscles": [
-        "Lower legs"
+        "Shins"
       ],
       "secondary_muscles": [],
       "equipment": "Resistance band",
@@ -17212,7 +17212,7 @@
       "name": "Tibialis Raise",
       "description": "The Tibialis Raise is a bodyweight strength exercise that targets the tibialis anterior muscle on the front of the lower leg by lifting the toes upward while keeping the heels grounded, often performed standing against a wall or seated with knees bent. Its primary purpose is to strengthen the shin muscles, improve ankle stability, and prevent imbalances that contribute to shin splints or foot drop. Ideal for runners, athletes, and anyone seeking better lower leg endurance and injury prevention, it requires no equipment beyond a stable surface.",
       "primary_muscles": [
-        "Lower legs"
+        "Shins"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -17241,7 +17241,7 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads"
       ],
       "equipment": "Strongman",
@@ -17266,7 +17266,7 @@
       "name": "Toe Touches",
       "description": "Toe Touches is a simple bodyweight stretching exercise where you stand with feet shoulder-width apart, hinge at the hips, and reach your hands toward your toes while keeping legs straight or slightly bent. Its primary purpose is to improve flexibility in the posterior chain by lengthening tight muscles after workouts or during warm-ups. It mainly targets the posterior thighs (hamstrings) and back, benefiting athletes, desk workers, or anyone with lower back stiffness seeking better mobility and reduced injury risk.",
       "primary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back"
       ],
       "secondary_muscles": [],
@@ -17395,7 +17395,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Trap Bar",
       "movement_pattern": "hinge",
@@ -17425,7 +17425,7 @@
       ],
       "secondary_muscles": [
         "Forearms",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Trap Bar",
       "movement_pattern": "hinge",
@@ -17646,7 +17646,7 @@
       "secondary_muscles": [
         "Back",
         "Forearms",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Strongman",
       "movement_pattern": "pull",
@@ -17697,7 +17697,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Lower legs",
+        "Calves",
         "Hip flexor",
         "Abs"
       ],
@@ -17723,7 +17723,7 @@
         "Quads",
         "Triceps",
         "Back",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Kettlebell",
       "movement_pattern": "accessory",
@@ -17752,7 +17752,7 @@
         "Biceps",
         "Forearms",
         "Shoulders",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Kettlebell",
       "movement_pattern": "pull",
@@ -17770,11 +17770,11 @@
       "primary_muscles": [
         "Quads",
         "Glutes",
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [
         "Abs",
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "equipment": "Other",
       "movement_pattern": "accessory",
@@ -17888,7 +17888,7 @@
       ],
       "secondary_muscles": [
         "Glutes",
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Machine",
       "movement_pattern": "squat",
@@ -17916,7 +17916,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs"
+        "Adductors"
       ],
       "equipment": "Leg Press",
       "movement_pattern": "squat",
@@ -18038,7 +18038,7 @@
       "name": "Wall Calf Stretch",
       "description": "The Wall Calf Stretch is a simple bodyweight exercise where you face a wall, place one foot back with the heel flat on the ground, and lean forward to stretch the calf. Its primary purpose is to improve flexibility and lengthen tight calf muscles, reducing strain on the Achilles tendon and enhancing ankle mobility. It primarily targets the gastrocnemius and soleus in the lower legs, benefiting runners, athletes, and anyone with tight calves from prolonged standing or high-impact activities.",
       "primary_muscles": [
-        "Lower legs"
+        "Calves"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -18064,7 +18064,7 @@
       "secondary_muscles": [
         "Abs",
         "Quads",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "accessory",
@@ -18130,8 +18130,8 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
-        "Lower legs"
+        "Hamstrings",
+        "Calves"
       ],
       "equipment": "Body weight",
       "movement_pattern": "squat",
@@ -18285,7 +18285,7 @@
       ],
       "secondary_muscles": [
         "Abs",
-        "Lower legs"
+        "Calves"
       ],
       "equipment": "Plates",
       "movement_pattern": "squat",
@@ -18348,7 +18348,7 @@
       "name": "Wide Leg Seated Forward Fold",
       "description": "The Wide Leg Seated Forward Fold is a bodyweight stretching exercise where you sit with legs extended wide apart and hinge forward from the hips to reach toward the floor, promoting flexibility in the posterior chain. Its primary purpose is to lengthen and improve mobility in the hamstrings, or posterior thighs, while also engaging the lower back and inner thighs. Ideal for athletes, yogis, or anyone seeking better hip and leg range of motion, it requires no equipment and helps counteract tightness from sitting or intense training.",
       "primary_muscles": [
-        "Posterior thighs"
+        "Hamstrings"
       ],
       "secondary_muscles": [],
       "equipment": "Body weight",
@@ -18374,7 +18374,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Quads"
       ],
@@ -18480,7 +18480,7 @@
       "description": "The Yoga Squat, or Malasana, is a deep bodyweight squat that lowers the hips toward the heels with feet flat on the floor and hands pressed together at the chest for balance. Its primary purpose is to stretch and mobilize the lower body, enhancing hip flexibility, ankle mobility, and squat depth. It mainly targets the glutes, posterior thighs (hamstrings), and hip flexors, benefiting yogis, athletes, and anyone improving functional movement or countering sedentary tightness.",
       "primary_muscles": [
         "Glutes",
-        "Posterior thighs",
+        "Adductors",
         "Hip flexor"
       ],
       "secondary_muscles": [],
@@ -18512,7 +18512,7 @@
       "secondary_muscles": [
         "Forearms",
         "Glutes",
-        "Posterior thighs",
+        "Hamstrings",
         "Quads",
         "Shoulders"
       ],
@@ -18564,7 +18564,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs"
       ],
@@ -18614,7 +18614,7 @@
         "Glutes"
       ],
       "secondary_muscles": [
-        "Posterior thighs",
+        "Hamstrings",
         "Back",
         "Abs"
       ],

@@ -123,7 +123,7 @@ export function createServer(library: ExerciseLibrary, version: string, skills: 
     {
       title: "Find a substitute",
       description:
-        "Exercises that work the same muscles as a given one, best match first. Optional equipment filter for when the original gear is missing.",
+        "Exercises that work the same muscles as a given one, best match first. Optional equipment filter for when the original gear is missing. truncated is true when there are more than were returned.",
       inputSchema: z.object({
         exercise: z.string().trim().min(1).max(120).describe("Exercise id, page slug or name to replace."),
         equipment: z.string().trim().min(1).max(40).optional().describe(EQUIPMENT),
@@ -132,6 +132,7 @@ export function createServer(library: ExerciseLibrary, version: string, skills: 
       outputSchema: z.object({
         original: z.object(exerciseShape),
         alternatives: z.array(z.object(exerciseShape)),
+        truncated: z.boolean(),
         ...sourceShape,
       }),
       annotations: { ...READ_ONLY, title: "Find a substitute" },
@@ -139,7 +140,8 @@ export function createServer(library: ExerciseLibrary, version: string, skills: 
     async ({ exercise, equipment, limit }) => {
       const original = library.find(exercise)
       if (!original) return notFound(exercise)
-      return result({ original: summary(original), alternatives: library.similar(original, equipment, limit).map(summary) })
+      const { exercises, truncated } = library.similar(original, equipment, limit)
+      return result({ original: summary(original), alternatives: exercises.map(summary), truncated })
     },
   )
 

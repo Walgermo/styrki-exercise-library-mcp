@@ -3,15 +3,20 @@
 export const MOVEMENT_PATTERNS = ["squat", "press", "hinge", "pull", "accessory", "isolation"] as const
 
 const ARMS = ["Biceps", "Triceps", "Forearms"]
-const LEGS = ["Quads", "Glutes", "Posterior thighs", "Lower legs", "Hip flexor"]
+const LEGS = ["Quads", "Glutes", "Hamstrings", "Adductors", "Calves", "Shins", "Hip flexor"]
 const UPPER_BODY = ["Chest", "Back", "Shoulders", ...ARMS, "Neck"]
 
 const MUSCLES: Record<string, string[]> = {
   quadriceps: ["Quads"],
-  hamstring: ["Posterior thighs"],
-  hamstrings: ["Posterior thighs"],
-  calf: ["Lower legs"],
-  calves: ["Lower legs"],
+  hamstring: ["Hamstrings"],
+  adductor: ["Adductors"],
+  "inner thigh": ["Adductors"],
+  "inner thighs": ["Adductors"],
+  "posterior thighs": ["Hamstrings", "Adductors"],
+  calf: ["Calves"],
+  shin: ["Shins"],
+  tibialis: ["Shins"],
+  "lower legs": ["Calves", "Shins"],
   core: ["Abs"],
   abdominals: ["Abs"],
   lats: ["Back"],
@@ -61,7 +66,7 @@ function lookUp<T>(table: Record<string, T>, key: string): T | undefined {
   return Object.hasOwn(table, key) ? table[key] : undefined
 }
 
-/** "hamstrings" → ["posterior thighs"], in lower case for comparing. */
+/** "inner thighs" → ["adductors"], in lower case for comparing. */
 export function muscleTargets(label: string): string[] {
   const key = normalize(label)
   return (lookUp(MUSCLES, key) ?? [key]).map((muscle) => muscle.toLowerCase())

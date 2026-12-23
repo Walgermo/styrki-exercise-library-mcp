@@ -17,7 +17,7 @@
       "type": "array",
       "uniqueItems": true,
       "items": {
-        "enum": ["Abs", "Back", "Biceps", "Chest", "Forearms", "Glutes", "Hip flexor", "Lower legs", "Neck", "Posterior thighs", "Quads", "Shoulders", "Triceps"]
+        "enum": ["Abs", "Adductors", "Back", "Biceps", "Calves", "Chest", "Forearms", "Glutes", "Hamstrings", "Hip flexor", "Neck", "Quads", "Shins", "Shoulders", "Triceps"]
       }
     },
     "exercise": {

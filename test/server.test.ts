@@ -29,9 +29,17 @@ test("search combines muscle and equipment", async () => {
   const { data } = await call("search_exercises", { muscle: "hamstrings", equipment: "Band" })
   expect(data.exercises.length).toBeGreaterThan(0)
   for (const e of data.exercises as Row[]) {
-    expect(e.primary_muscles).toContain("Posterior thighs")
+    expect(e.primary_muscles).toContain("Hamstrings")
     expect(e.equipment).toBe("Resistance band")
   }
+})
+
+test("hamstrings and inner thighs are two muscles, and the old group name finds both", async () => {
+  const ids = async (muscle: string) =>
+    ((await call("search_exercises", { muscle, equipment: "Machine", limit: 25 })).data.exercises as Row[]).map((e) => e.id)
+  expect(await ids("hamstrings")).not.toContain("hip-adduction-machine")
+  expect(await ids("inner thighs")).toContain("hip-adduction-machine")
+  expect(await ids("Posterior thighs")).toEqual(expect.arrayContaining(["hip-adduction-machine", "seated-leg-curl"]))
 })
 
 test("search puts the common lift first and reports a cut list", async () => {
@@ -66,6 +74,13 @@ test("find_similar_exercises respects the equipment and leaves out the original"
   expect((any.data.alternatives as Row[]).map((e) => e.id)).not.toContain("pull-ups")
 })
 
+test("find_similar_exercises says when the list is cut", async () => {
+  expect((await call("find_similar_exercises", { exercise: "Pull-ups", limit: 1 })).data.truncated).toBe(true)
+  const few = await call("find_similar_exercises", { exercise: "Pull-ups", equipment: "Kettlebell", limit: 20 })
+  expect(few.data.alternatives.length).toBeLessThan(20)
+  expect(few.data.truncated).toBe(false)
+})
+
 test("hands out one skill with every file it points to", async () => {
   const skills = new SkillsClient(client)
   const { skills: entries } = await skills.list()
@@ -81,6 +96,7 @@ test("the words in the skill are the words in the data", async () => {
   const words = JSON.parse(((await client.readResource({ uri: "styrki://exercises/filter-words" })).contents[0] as { text: string }).text)
   const uri = "skill://finding-exercises/references/vocabulary.md"
   const text = ((await client.readResource({ uri })).contents[0] as { text: string }).text
+  expect(words.muscles).toEqual(expect.arrayContaining(["Hamstrings", "Adductors", "Calves", "Shins"]))
   const known = ["Other", "Cardio"] // Too vague to be worth searching for.
   for (const word of [...words.muscles, ...words.equipment, ...words.movement_patterns]) if (!known.includes(word)) expect(text).toContain(word)
 })
