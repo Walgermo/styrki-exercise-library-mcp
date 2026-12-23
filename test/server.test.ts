@@ -1,4 +1,5 @@
 import { Client } from "@modelcontextprotocol/client"
+import { SkillsClient } from "@modelcontextprotocol/client/ext/skills"
 import { StdioClientTransport } from "@modelcontextprotocol/client/stdio"
 import { afterAll, beforeAll, expect, test } from "vitest"
 
@@ -60,4 +61,29 @@ test("find_similar_exercises respects the equipment and leaves out the original"
   for (const e of data.alternatives as Row[]) expect(e.equipment).toBe("Dumbbell")
   expect((any.data.alternatives as Row[]).length).toBeGreaterThan(0)
   expect((any.data.alternatives as Row[]).map((e) => e.id)).not.toContain("pull-ups")
+})
+
+test("hands out one skill with every file it points to", async () => {
+  const skills = new SkillsClient(client)
+  const { skills: entries } = await skills.list()
+  expect(entries.map((e) => e.frontmatter.name)).toEqual(["finding-exercises"])
+  const uris = (entries[0]!.resources as { uri: string }[]).map((r) => r.uri)
+  expect(uris.map((u) => u.split("finding-exercises/")[1]).sort()).toEqual(["SKILL.md", "references/vocabulary.md"])
+  const { tools } = await client.listTools()
+  const body = ((await client.readResource({ uri: entries[0]!.uri })).contents[0] as { text: string }).text
+  for (const { name } of tools) expect(body).toContain(name)
+})
+
+test("the words in the skill are the words in the data", async () => {
+  const words = JSON.parse(((await client.readResource({ uri: "styrki://exercises/filter-words" })).contents[0] as { text: string }).text)
+  const uri = "skill://finding-exercises/references/vocabulary.md"
+  const text = ((await client.readResource({ uri })).contents[0] as { text: string }).text
+  const known = ["Other", "Cardio"] // Too vague to be worth searching for.
+  for (const word of [...words.muscles, ...words.equipment, ...words.movement_patterns]) if (!known.includes(word)) expect(text).toContain(word)
+})
+
+test("an exercise can be read by its id, and an unknown id is an error", async () => {
+  const { contents } = await client.readResource({ uri: "styrki://exercises/by-id/barbell-deadlift" })
+  expect(JSON.parse((contents[0] as { text: string }).text).exercise.name).toBe("Barbell Deadlift")
+  await expect(client.readResource({ uri: "styrki://exercises/by-id/moon-walk" })).rejects.toThrow("No exercise has the id")
 })

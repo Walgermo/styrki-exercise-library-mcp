@@ -1,9 +1,10 @@
-import { McpServer } from "@modelcontextprotocol/server"
+import { McpServer, ProtocolError, ProtocolErrorCode, ResourceTemplate } from "@modelcontextprotocol/server"
+import type { SkillCatalog } from "@modelcontextprotocol/server/ext/skills"
 import * as z from "zod"
 import type { Exercise } from "./data.js"
 import type { ExerciseLibrary } from "./library.js"
 import { SOURCE, tagged } from "./links.js"
-import { MOVEMENT_PATTERNS } from "./vocabulary.js"
+import { MOVEMENT_PATTERNS, filterWords } from "./vocabulary.js"
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false }
 
@@ -55,12 +56,13 @@ function failure(text: string) {
 const notFound = (value: string) =>
   failure(`No single exercise matches "${value}". search_exercises lists the exact names.`)
 
-export function createServer(library: ExerciseLibrary, version: string): McpServer {
+export function createServer(library: ExerciseLibrary, version: string, skills: SkillCatalog): McpServer {
   const server = new McpServer(
     { name: "styrki-exercises", title: "Styrki Exercise Library", version, websiteUrl: "https://styrki.com/mcp" },
     {
       instructions:
         "Exercise library from Styrki: muscles worked, equipment, instructions and substitutes. Read-only. Every exercise has a page_url that can be linked as the source.",
+      extensions: [skills],
     },
   )
 
@@ -139,6 +141,35 @@ export function createServer(library: ExerciseLibrary, version: string): McpServ
       const original = library.find(exercise)
       if (!original) return notFound(exercise)
       return result({ original: summary(original), alternatives: library.similar(original, equipment, limit).map(summary) })
+    },
+  )
+
+  server.registerResource(
+    "filter-words",
+    "styrki://exercises/filter-words",
+    {
+      title: "Filter words",
+      description: "The muscles, equipment and movement patterns that search_exercises understands.",
+      mimeType: "application/json",
+    },
+    async (uri) => ({
+      contents: [{ uri: uri.href, mimeType: "application/json", text: JSON.stringify(filterWords(library.exercises)) }],
+    }),
+  )
+
+  server.registerResource(
+    "exercise",
+    new ResourceTemplate("styrki://exercises/by-id/{id}", { list: undefined }),
+    {
+      title: "Exercise",
+      description: "One exercise by its id, such as barbell-deadlift. Same content as get_exercise.",
+      mimeType: "application/json",
+    },
+    async (uri, { id }) => {
+      const entry = library.exercises.find((e) => e.slug === id)
+      if (!entry) throw new ProtocolError(ProtocolErrorCode.InvalidParams, `No exercise has the id "${id}".`)
+      const text = JSON.stringify({ exercise: detail(entry), ...SOURCE })
+      return { contents: [{ uri: uri.href, mimeType: "application/json", text }] }
     },
   )
 

@@ -1,0 +1,12 @@
+{
+  "name": "styrki-exercises",
+  "displayName": "Styrki Exercise Library",
+  "version": "1.1.0",
+  "description": "Look up strength exercises: muscles, equipment, how-to and substitutes. Free, read-only, no sign-in.",
+  "author": { "name": "Styrki", "url": "https://styrki.com" },
+  "homepage": "https://styrki.com/mcp",
+  "privacyPolicyUrl": "https://styrki.com/policy",
+  "repository": "https://github.com/Walgermo/styrki-exercise-library-mcp",
+  "license": "MIT",
+  "keywords": ["exercises", "fitness", "workout", "strength-training"]
+}

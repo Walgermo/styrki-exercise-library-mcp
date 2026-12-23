@@ -75,3 +75,14 @@ export function equipmentTarget(label: string): string {
 export function liftAlias(query: string): string | undefined {
   return lookUp(LIFTS, normalize(query))
 }
+
+/** Everything the search filters accept, for assistants that want to look before they search. */
+export function filterWords(exercises: { primary_muscles: string[]; equipment: string }[]) {
+  const sorted = (values: string[]) => [...new Set(values)].sort()
+  return {
+    muscles: sorted(exercises.flatMap((e) => e.primary_muscles)),
+    other_muscle_words: MUSCLES,
+    equipment: sorted(exercises.map((e) => e.equipment)),
+    movement_patterns: MOVEMENT_PATTERNS,
+  }
+}

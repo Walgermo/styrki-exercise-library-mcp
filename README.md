@@ -46,6 +46,15 @@ claude mcp add --transport http --scope user styrki-exercises https://styrki.com
 { "servers": { "styrki-exercises": { "type": "http", "url": "https://styrki.com/api/mcp/exercises" } } }
 ```
 
+## Install the Claude plugin
+
+The plugin connects the hosted server and adds a skill that teaches Claude how to search, choose a substitute and give
+credit. In Claude Code:
+
+```
+/plugin install styrki-exercises --marketplace Walgermo/styrki-exercise-library-mcp
+```
+
 ## Run it locally
 
 The local server reads the data file in this repository. It makes no network requests.
@@ -91,8 +100,20 @@ and [Hip Abduction Against Band](https://styrki.com/exercise-library/hip-abducti
 | `get_exercise` | One exercise in full. | `exercise` (id, page slug or name) |
 | `find_similar_exercises` | Substitutes, best match first. | `exercise`, `equipment`, `limit` |
 
-The hosted and local servers have the same tools and the same result fields. Use the page slug (`barbell-deadlift`) as the
+The hosted and local servers have the same tools. The hosted one also links to pictures and videos. Use the page slug (`barbell-deadlift`) as the
 id if you want it to work in both.
+
+## Resources and skill
+
+| What | Address |
+|---|---|
+| The words the filters understand | `styrki://exercises/filter-words` |
+| One exercise by its id | `styrki://exercises/by-id/{id}` |
+| The skill `finding-exercises` | `skill://finding-exercises/SKILL.md` |
+
+The skill is [one short text file](plugins/styrki-exercises/skills/finding-exercises/SKILL.md). Apps that support
+[skills over MCP](https://modelcontextprotocol.io/extensions/skills/overview) can load it from the server. Few do so
+yet, so for Claude, install the plugin.
 
 ## Use the data without MCP
 

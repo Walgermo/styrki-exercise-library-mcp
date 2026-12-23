@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.styrki/exercises",
   "title": "Styrki Exercise Library",
-  "description": "Look up exercises: muscles, equipment, how-to and substitutes. Free, read-only, no sign-in.",
-  "version": "1.0.0",
+  "description": "Look up exercises: muscles, how-to, substitutes, pictures and videos. Free, read-only, no sign-in.",
+  "version": "1.1.0",
   "websiteUrl": "https://styrki.com/mcp",
   "repository": {
     "url": "https://github.com/Walgermo/styrki-exercise-library-mcp",

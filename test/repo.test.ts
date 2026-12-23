@@ -26,6 +26,8 @@ test("package, data, changelog and registry file carry the same version and name
   expect(json("data/exercises.json").version).toBe(pkg.version)
   expect(server.version).toBe(pkg.version)
   expect(server.name).toBe(pkg.mcpName)
+  expect(server.description.length).toBeLessThanOrEqual(100)
+  expect(json("plugins/styrki-exercises/.claude-plugin/plugin.json").version).toBe(pkg.version)
   expect(read("CHANGELOG.md")).toContain(`## ${pkg.version} (${json("data/exercises.json").date})`)
 })
 

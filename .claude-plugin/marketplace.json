@@ -1,0 +1,12 @@
+{
+  "name": "styrki",
+  "description": "Exercise library from Styrki",
+  "owner": { "name": "Styrki", "url": "https://styrki.com" },
+  "plugins": [
+    {
+      "name": "styrki-exercises",
+      "source": "./plugins/styrki-exercises",
+      "description": "Look up strength exercises: muscles, equipment, how-to and substitutes."
+    }
+  ]
+}
