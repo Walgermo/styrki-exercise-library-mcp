@@ -1,17 +1,12 @@
 {
   "name": "styrki",
-  "description": "Plugins from Styrki: exercise library and your own training",
+  "description": "Exercise library from Styrki",
   "owner": { "name": "Styrki", "url": "https://styrki.com" },
   "plugins": [
     {
       "name": "styrki-exercises",
       "source": "./plugins/styrki-exercises",
       "description": "Look up strength exercises: muscles, equipment, how-to and substitutes."
-    },
-    {
-      "name": "styrki",
-      "source": "./plugins/styrki",
-      "description": "Plan, log and review your training in your own Styrki account. Needs sign-in."
     }
   ]
 }

@@ -1,5 +1,0 @@
-{
-  "mcpServers": {
-    "styrki": { "type": "http", "url": "https://styrki.com/api/mcp" }
-  }
-}
