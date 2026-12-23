@@ -39,3 +39,21 @@ test("the credit line is the same everywhere", () => {
 test("the exercise count in the README is right", () => {
   expect(read("README.md")).toContain(`${json("data/exercises.json").exercises.length} exercises`)
 })
+
+test("the skills in the member plugin only name tools that exist", () => {
+  const dir = "plugins/styrki/skills"
+  // Tools of https://styrki.com/api/mcp that the skills use. Update together with the server.
+  const tools = `activate_program cancel_planned_workout create_program generate_cardio_prescription generate_program_blueprint
+    generate_session_prescription get_active_program get_cardio_sessions get_exercise_history get_personal_best_history
+    get_personal_bests get_plan_workout_quota get_planned_workouts get_progression get_recent_sessions get_recovery_vitals
+    get_sleep_summary get_styrki_score get_training_profile get_volume_summary get_weekly_progress import_history
+    list_frequent_exercises log_cardio_session log_session pause_program plan_workout preview_history_import resume_program
+    search_exercises skip_program undo_skip_program update_planned_workout`.split(/\s+/)
+  const named = readdirSync(new URL(dir, root)).flatMap(
+    (skill) =>
+      read(`${dir}/${skill}/SKILL.md`).match(
+        /\b(?:get|list|search|log|plan|update|cancel|create|activate|pause|resume|skip|undo|generate|preview|import)_[a-z_]+\b/g,
+      ) ?? [],
+  )
+  expect([...new Set(named)].sort()).toEqual(tools.sort())
+})

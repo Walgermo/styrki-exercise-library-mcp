@@ -1,0 +1,12 @@
+{
+  "name": "styrki",
+  "displayName": "Styrki",
+  "version": "1.0.0",
+  "description": "Plan, log and review your training in your own Styrki account. Needs a free Styrki account and sign-in. AI-made workouts and programs need Styrki AI (paid).",
+  "author": { "name": "Styrki", "url": "https://styrki.com" },
+  "homepage": "https://styrki.com/help/mcp",
+  "privacyPolicyUrl": "https://styrki.com/policy",
+  "repository": "https://github.com/Walgermo/styrki-exercise-library-mcp",
+  "license": "MIT",
+  "keywords": ["fitness", "workout", "strength-training", "running", "training-log"]
+}
