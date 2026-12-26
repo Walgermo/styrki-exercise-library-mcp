@@ -20,6 +20,9 @@ npm test
 npm run typecheck
 ```
 
+To compare common searches against the hosted server, run `STYRKI_CHECK_HOSTED=1 npm test` in a POSIX shell.
+This sends only the fixed exercise queries in the test file. The default tests work offline.
+
 The tool names, inputs and result fields match the hosted server at `https://styrki.com/api/mcp/exercises`, so that
 people can switch between them. Open an issue before you change any of them.
 

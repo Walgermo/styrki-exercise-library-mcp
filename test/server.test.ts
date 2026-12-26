@@ -49,6 +49,54 @@ test("search puts the common lift first and reports a cut list", async () => {
   expect(chest.data.truncated).toBe(true)
 })
 
+const commonLifts = [
+  ["flat bench", "Barbell Bench Press"],
+  ["flat bench press", "Barbell Bench Press"],
+  ["barbell back squat", "Barbell Squat"],
+  ["shoulder press", "Barbell Overhead Press"],
+  ["back squat", "Barbell Squat"],
+  ["bench press", "Barbell Bench Press"],
+  ["pullup", "Pull-ups"],
+  ["pull up", "Pull-ups"],
+  ["pull-ups", "Pull-ups"],
+  ["pushups", "Push-Up"],
+  ["chin up", "Chin-Up"],
+] as const
+
+test.each(commonLifts)("search and details agree on %s", async (query, expected) => {
+  const { data } = await call("search_exercises", { query, limit: 1 })
+  const first = data.exercises[0] as Row
+  expect(first.name).toBe(expected)
+  const detail = await call("get_exercise", { exercise: query })
+  expect(detail.data.exercise.id).toBe(first.id)
+})
+
+test("pullup still finds variants and respects equipment filters", async () => {
+  const { data } = await call("search_exercises", { query: "pullup", limit: 1 })
+  expect(data.truncated).toBe(true)
+  const filtered = await call("search_exercises", { query: "flat bench", equipment: "Dumbbell" })
+  expect(filtered.data.exercises.some((e: Row) => e.name === "Barbell Bench Press")).toBe(false)
+})
+
+// The normal test suite stays offline. Compare public page slugs since server IDs differ.
+if (process.env.STYRKI_CHECK_HOSTED === "1") {
+  test.each(commonLifts)("hosted search agrees with the local first choice for %s", async (query) => {
+    const args = { query, limit: 1 }
+    const local = await call("search_exercises", args)
+    const response = await fetch("https://styrki.com/api/mcp/exercises", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream" },
+      body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "search_exercises", arguments: args } }),
+      signal: AbortSignal.timeout(15000),
+    })
+    expect(response.status).toBe(200)
+    const body = await response.json() as { result?: { structuredContent?: { exercises: Row[] } } }
+    const hosted = body.result?.structuredContent?.exercises[0]
+    expect(hosted?.name).toBe(local.data.exercises[0].name)
+    expect(new URL(hosted!.page_url).pathname).toBe(new URL(local.data.exercises[0].page_url).pathname)
+  }, 20000)
+}
+
 test("search needs a filter", async () => {
   expect((await call("search_exercises", {})).isError).toBe(true)
 })
