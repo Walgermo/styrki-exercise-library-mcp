@@ -44,13 +44,20 @@ const EQUIPMENT: Record<string, string> = {
 const LIFTS: Record<string, string> = {
   squat: "Barbell Squat",
   "back squat": "Barbell Squat",
+  "barbell back squat": "Barbell Squat",
   bench: "Barbell Bench Press",
   "bench press": "Barbell Bench Press",
+  "flat bench": "Barbell Bench Press",
+  "flat bench press": "Barbell Bench Press",
   deadlift: "Barbell Deadlift",
   "conventional deadlift": "Barbell Deadlift",
   ohp: "Barbell Overhead Press",
   "overhead press": "Barbell Overhead Press",
   "military press": "Barbell Overhead Press",
+  "shoulder press": "Barbell Overhead Press",
+  "pull up": "Pull-ups",
+  "push up": "Push-Up",
+  "chin up": "Chin-Up",
   rdl: "Barbell Romanian Deadlift",
   "romanian deadlift": "Barbell Romanian Deadlift",
   "barbell row": "Barbell Bent Over Row",
@@ -77,8 +84,13 @@ export function equipmentTarget(label: string): string {
   return lookUp(EQUIPMENT, key) ?? key
 }
 
+/** Keep the entire family searchable for spellings like "pullup" and "pull ups". */
+export function liftTerm(query: string): string {
+  return normalize(query).replace(/^(pull|push|chin) ?ups?$/, "$1 up")
+}
+
 export function liftAlias(query: string): string | undefined {
-  return lookUp(LIFTS, normalize(query))
+  return lookUp(LIFTS, liftTerm(query))
 }
 
 /** Everything the search filters accept, for assistants that want to look before they search. */

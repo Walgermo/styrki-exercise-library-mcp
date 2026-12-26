@@ -106,6 +106,9 @@ and [Hip Abduction Against Band](https://styrki.com/exercise-library/hip-abducti
 The hosted and local servers have the same tools. The hosted one also links to pictures and videos. Use the page slug (`barbell-deadlift`) as the
 id if you want it to work in both.
 
+Common names work across search, details and substitutes. For example, `flat bench` finds Barbell Bench Press,
+`barbell back squat` finds Barbell Squat and `pullup` finds Pull-ups. Equipment and muscle filters still apply.
+
 ## Resources and skill
 
 | What | Address |

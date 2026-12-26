@@ -1,5 +1,5 @@
 import type { Exercise } from "./data.js"
-import { equipmentTarget, liftAlias, muscleTargets, normalize } from "./vocabulary.js"
+import { equipmentTarget, liftAlias, liftTerm, muscleTargets, normalize } from "./vocabulary.js"
 
 export type SearchFilters = {
   query?: string
@@ -10,70 +10,101 @@ export type SearchFilters = {
   limit?: number
 }
 
-const hasAny = (muscles: string[], targets: string[]) => muscles.some((m) => targets.includes(m.toLowerCase()))
-const shared = (a: string[], b: string[]) => a.filter((m) => b.includes(m)).length
-
-function matchesEquipment(exercise: Exercise, label: string | undefined): boolean {
-  return !label || normalize(exercise.equipment) === equipmentTarget(label)
+function prepare(exercise: Exercise) {
+  const name = normalize(exercise.name)
+  return {
+    exercise,
+    name,
+    words: name.split(" "),
+    compact: name.replaceAll(" ", ""),
+    equipment: normalize(exercise.equipment),
+    primary: exercise.primary_muscles.map((m) => m.toLowerCase()),
+    secondary: exercise.secondary_muscles.map((m) => m.toLowerCase()),
+  }
 }
 
-/** 0 is no match. Higher is closer. */
-function nameScore(query: string, name: string): number {
-  const wanted = normalize(query)
-  const actual = normalize(name)
-  if (!wanted) return 0
-  if (actual === wanted) return 100
-  if (liftAlias(query) === name) return 90
-  const words = actual.split(" ")
-  if (actual.startsWith(`${wanted} `)) return 70
-  if (wanted.split(" ").every((word) => words.includes(word))) return 60
-  // "pullup" finds "Pull-ups".
-  return actual.replaceAll(" ", "").includes(wanted.replaceAll(" ", "")) ? 40 : 0
+type Entry = ReturnType<typeof prepare>
+type Hit = { exercise: Exercise; score: number }
+
+function page(hits: Hit[], limit: number) {
+  hits.sort((a, b) => b.score - a.score || a.exercise.name.localeCompare(b.exercise.name))
+  return { exercises: hits.slice(0, limit).map(({ exercise }) => exercise), truncated: hits.length > limit }
+}
+
+function nameScorer(query: string) {
+  const wanted = liftTerm(query)
+  const alias = liftAlias(query)
+  const words = wanted.split(" ")
+  const compact = wanted.replaceAll(" ", "")
+  return (entry: Entry) => {
+    if (!wanted) return 0
+    if (entry.name === wanted) return 100
+    if (entry.exercise.name === alias) return 90
+    if (entry.name.startsWith(`${wanted} `)) return 70
+    if (words.every((word) => entry.words.includes(word))) return 60
+    return entry.compact.includes(compact) ? 40 : 0
+  }
 }
 
 export class ExerciseLibrary {
-  constructor(readonly exercises: Exercise[]) {}
+  private readonly entries: Entry[]
+  private readonly exact = new Map<string, Exercise>()
 
-  search(filters: SearchFilters): { exercises: Exercise[]; truncated: boolean } {
+  constructor(readonly exercises: Exercise[]) {
+    this.entries = exercises.map(prepare)
+    for (const { exercise, name } of this.entries) {
+      // Keep the first match when punctuation makes two keys identical.
+      for (const key of [name, normalize(exercise.slug)]) {
+        if (!this.exact.has(key)) this.exact.set(key, exercise)
+      }
+    }
+  }
+
+  search(filters: SearchFilters) {
     const { query, muscle, include_secondary, equipment, movement_pattern, limit = 10 } = filters
     const targets = muscle ? muscleTargets(muscle) : null
-    const hits = this.exercises
-      .filter(
-        (e) =>
-          (!targets || hasAny(e.primary_muscles, targets) || (include_secondary && hasAny(e.secondary_muscles, targets))) &&
-          matchesEquipment(e, equipment) &&
-          (!movement_pattern || e.movement_pattern === movement_pattern),
-      )
-      .map((exercise) => ({ exercise, score: query ? nameScore(query, exercise.name) : 1 }))
-      .filter(({ score }) => score > 0)
-      .sort((a, b) => b.score - a.score || a.exercise.name.localeCompare(b.exercise.name))
-    return { exercises: hits.slice(0, limit).map(({ exercise }) => exercise), truncated: hits.length > limit }
+    const gear = equipment ? equipmentTarget(equipment) : null
+    const rank = query ? nameScorer(query) : null
+    const hits: Hit[] = []
+    for (const entry of this.entries) {
+      if (gear !== null && entry.equipment !== gear) continue
+      if (movement_pattern && entry.exercise.movement_pattern !== movement_pattern) continue
+      if (targets && !targets.some((m) => entry.primary.includes(m) || (include_secondary && entry.secondary.includes(m)))) continue
+      const score = rank ? rank(entry) : 1
+      if (score > 0) hits.push({ exercise: entry.exercise, score })
+    }
+    return page(hits, limit)
   }
 
   /** By slug, by exact name, by common lift name, or by a name that only one exercise matches. */
   find(value: string): Exercise | null {
-    const wanted = normalize(value)
-    const name = liftAlias(value)
-    const exact = this.exercises.find((e) => normalize(e.slug) === wanted || normalize(e.name) === wanted)
+    const exact = this.exact.get(normalize(value))
     if (exact) return exact
-    const known = this.exercises.find((e) => e.name === name)
+    const alias = liftAlias(value)
+    const known = alias && this.exact.get(normalize(alias))
     if (known) return known
     const { exercises, truncated } = this.search({ query: value, limit: 1 })
     return truncated ? null : (exercises[0] ?? null)
   }
 
-  /** Exercises that share a main muscle, best match first. */
-  similar(original: Exercise, equipment?: string, limit = 8): { exercises: Exercise[]; truncated: boolean } {
-    const score = (e: Exercise) =>
-      100 * shared(e.primary_muscles, original.primary_muscles) +
-      25 * shared(e.secondary_muscles, original.primary_muscles) +
-      40 * shared(e.primary_muscles, original.secondary_muscles) +
-      (e.movement_pattern === original.movement_pattern ? 50 : 0) +
-      (e.equipment === original.equipment ? 10 : 0) +
-      (e.is_unilateral === original.is_unilateral ? 5 : 0)
-    const hits = this.exercises
-      .filter((e) => e !== original && shared(e.primary_muscles, original.primary_muscles) > 0 && matchesEquipment(e, equipment))
-      .sort((a, b) => score(b) - score(a) || a.name.localeCompare(b.name))
-    return { exercises: hits.slice(0, limit), truncated: hits.length > limit }
+  /** Score each eligible exercise once, before sorting the substitutes. */
+  similar(original: Exercise, equipment?: string, limit = 8) {
+    const gear = equipment ? equipmentTarget(equipment) : null
+    const primary = new Set(original.primary_muscles)
+    const secondary = new Set(original.secondary_muscles)
+    const hits: Hit[] = []
+    for (const { exercise, equipment: label } of this.entries) {
+      if (exercise === original || (gear !== null && label !== gear)) continue
+      let score = 0
+      for (const muscle of exercise.primary_muscles) if (primary.has(muscle)) score += 100
+      if (!score) continue
+      for (const muscle of exercise.secondary_muscles) if (primary.has(muscle)) score += 25
+      for (const muscle of exercise.primary_muscles) if (secondary.has(muscle)) score += 40
+      if (exercise.movement_pattern === original.movement_pattern) score += 50
+      if (exercise.equipment === original.equipment) score += 10
+      if (exercise.is_unilateral === original.is_unilateral) score += 5
+      hits.push({ exercise, score })
+    }
+    return page(hits, limit)
   }
 }
